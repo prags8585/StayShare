@@ -1,0 +1,10 @@
+{
+  "entity_type": "property",
+  "entity_id": "88ffbd40-3b72-486d-92fa-675fa6fd0cb1",
+  "actor_id": "guest:10714d51-36c5-4dac-b4d7-e28e271e3ee2",
+  "payload": {
+    "property_id": "88ffbd40-3b72-486d-92fa-675fa6fd0cb1",
+    "guest_id": "10714d51-36c5-4dac-b4d7-e28e271e3ee2",
+    "source": "detail"
+  }
+}

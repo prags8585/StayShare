@@ -1,0 +1,13 @@
+{
+  "entity_type": "message",
+  "entity_id": "22222222-2222-4222-8222-222222222222",
+  "actor_id": "guest:10714d51-36c5-4dac-b4d7-e28e271e3ee2",
+  "payload": {
+    "message_id": "22222222-2222-4222-8222-222222222222",
+    "thread_id": "33333333-3333-4333-8333-333333333333",
+    "sender_id": "guest:10714d51-36c5-4dac-b4d7-e28e271e3ee2",
+    "receiver_id": "host:bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "preview": "Hi! Is early check-in possible?",
+    "sent_at": "2026-11-01T18:00:00.000Z"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "entity_type": "ai_task",
+  "entity_id": "33333333-3333-4333-8333-333333333333",
+  "actor_id": "guest:10714d51-36c5-4dac-b4d7-e28e271e3ee2",
+  "payload": {
+    "task_id": "33333333-3333-4333-8333-333333333333",
+    "decision": "APPROVED",
+    "by_actor": "guest:10714d51-36c5-4dac-b4d7-e28e271e3ee2"
+  }
+}

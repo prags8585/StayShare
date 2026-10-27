@@ -1,0 +1,21 @@
+{
+ "availability_blocks": 53,
+ "guests": 150,
+ "hosts": 60,
+ "properties": 240,
+ "reservations": 969,
+ "reservations_by_status": {
+  "CANCELLED": 86,
+  "COMPLETED": 827,
+  "CONFIRMED": 56
+ },
+ "reviews": 716,
+ "saved_properties": 271,
+ "traps": {
+  "cleanliness_risk": 12,
+  "hidden_gem": 12,
+  "low_response_host": 20,
+  "popular_expensive": 12,
+  "price_outlier": 6
+ }
+}

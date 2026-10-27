@@ -1,0 +1,10 @@
+{
+  "entity_type": "review",
+  "entity_id": "22222222-2222-4222-8222-222222222222",
+  "actor_id": "host:bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+  "payload": {
+    "review_id": "22222222-2222-4222-8222-222222222222",
+    "property_id": "88ffbd40-3b72-486d-92fa-675fa6fd0cb1",
+    "host_id": "bdd640fb-0667-4ad1-9c80-317fa3b1799d"
+  }
+}

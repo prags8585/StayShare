@@ -1,0 +1,1 @@
+# Runtime deps beyond stayshare_common (shared/pyproject.toml). Pin versions.

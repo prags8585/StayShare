@@ -1,0 +1,13 @@
+{
+  "entity_type": "property",
+  "entity_id": "88ffbd40-3b72-486d-92fa-675fa6fd0cb1",
+  "actor_id": "host:bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+  "payload": {
+    "property_id": "88ffbd40-3b72-486d-92fa-675fa6fd0cb1",
+    "host_id": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+    "changed_fields": [],
+    "nightly_price": 107.82,
+    "status": "ACTIVE",
+    "version": 1
+  }
+}

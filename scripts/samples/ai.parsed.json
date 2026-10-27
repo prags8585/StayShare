@@ -1,0 +1,25 @@
+{
+  "entity_type": "ai_task",
+  "entity_id": "33333333-3333-4333-8333-333333333333",
+  "actor_id": "service:ai-parser",
+  "payload": {
+    "task_id": "33333333-3333-4333-8333-333333333333",
+    "parser_method": "llm",
+    "confidence": 0.92,
+    "requirements": {
+      "city": "San Jose",
+      "check_in": "2026-11-20",
+      "check_out": "2026-11-22",
+      "nights": 2,
+      "guests": 2,
+      "max_nightly_price": 250,
+      "required_amenities": [
+        "parking",
+        "kitchen"
+      ],
+      "min_rating": 4.5,
+      "property_types": [],
+      "purpose": "couple"
+    }
+  }
+}

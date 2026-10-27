@@ -1,0 +1,26 @@
+{
+  "entity_type": "ai_task",
+  "entity_id": "33333333-3333-4333-8333-333333333333",
+  "actor_id": "service:ai-chair",
+  "payload": {
+    "task_id": "33333333-3333-4333-8333-333333333333",
+    "disagreement": {
+      "metric": "top5_jaccard",
+      "value": 0.55,
+      "top1_by_agent": {
+        "matcher": "88ffbd40-3b72-486d-92fa-675fa6fd0cb1"
+      }
+    },
+    "challenges": [
+      {
+        "challenge_id": "c1",
+        "to_agent": "fairness",
+        "kind": "FAIRNESS",
+        "question": "Was a good property ignored?",
+        "about_property_ids": [
+          "88ffbd40-3b72-486d-92fa-675fa6fd0cb1"
+        ]
+      }
+    ]
+  }
+}

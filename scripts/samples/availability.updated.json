@@ -1,0 +1,13 @@
+{
+  "entity_type": "availability",
+  "entity_id": "22222222-2222-4222-8222-222222222222",
+  "actor_id": "host:bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+  "payload": {
+    "property_id": "88ffbd40-3b72-486d-92fa-675fa6fd0cb1",
+    "availability_id": "22222222-2222-4222-8222-222222222222",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-04",
+    "status": "BLOCKED",
+    "version": 1
+  }
+}

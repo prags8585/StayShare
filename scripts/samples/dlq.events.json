@@ -1,0 +1,12 @@
+{
+  "entity_type": "dlq",
+  "entity_id": "booking.requested:0:42",
+  "actor_id": "service:booking-worker",
+  "payload": {
+    "original_topic": "booking.requested",
+    "consumer_group": "booking-worker",
+    "reason": "INVALID_ENVELOPE",
+    "error": "trace_id must be a UUID",
+    "raw": "{}"
+  }
+}

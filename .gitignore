@@ -24,3 +24,4 @@ frontend/dist/
 # Perf / eval outputs that get large
 perf/results/*.jtl
 perf/results/**/report/
+.claude/

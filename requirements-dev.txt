@@ -1,0 +1,2 @@
+# Local test/lint environment: `make venv`
+-e ./shared[dev]

@@ -1,0 +1,238 @@
+# StayShare: every service is declared here (Phase 1). Owners fill in their service code;
+# this file is PROTECTED (contract PR only). See main.md Section 3.2.
+
+x-app-env: &app-env
+  env_file: .env
+  extra_hosts:
+    - "host.docker.internal:host-gateway"
+  restart: unless-stopped
+
+x-app-deps: &app-deps
+  depends_on:
+    mysql:
+      condition: service_healthy
+    mongo:
+      condition: service_healthy
+    redis:
+      condition: service_healthy
+    kafka-init:
+      condition: service_completed_successfully
+
+services:
+  # ---------------------------------------------------------------- infrastructure
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-rootpass}
+      MYSQL_DATABASE: stayshare
+      MYSQL_USER: stayshare
+      MYSQL_PASSWORD: stayshare
+    command: ["--max-connections=500"]
+    ports: ["${MYSQL_HOST_PORT:-13306}:3306"]   # host port avoids clashing with other local MySQLs
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./db/mysql/001_schema.sql:/docker-entrypoint-initdb.d/001_schema.sql:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-ustayshare", "-pstayshare"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+
+  mongo:
+    image: mongo:7
+    ports: ["${MONGO_HOST_PORT:-27027}:27017"]
+    volumes:
+      - mongo-data:/data/db
+      - ./db/mongo/001_init.js:/docker-entrypoint-initdb.d/001_init.js:ro
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 10s
+
+  redis:
+    image: redis:7-alpine
+    ports: ["${REDIS_HOST_PORT:-16379}:6379"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  kafka:
+    image: apache/kafka:3.8.0
+    hostname: kafka
+    ports: ["9094:9094"]
+    environment:
+      CLUSTER_ID: "c3RheXNoYXJlLWthZmthMQ"
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093,EXTERNAL://:9094
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,EXTERNAL://localhost:9094
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT,EXTERNAL:PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_NUM_PARTITIONS: 3
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+    volumes:
+      - kafka-data:/var/lib/kafka/data
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-broker-api-versions.sh --bootstrap-server localhost:9092 > /dev/null 2>&1"]
+      interval: 5s
+      timeout: 10s
+      retries: 30
+      start_period: 15s
+
+  kafka-init:
+    image: apache/kafka:3.8.0
+    depends_on:
+      kafka:
+        condition: service_healthy
+    volumes:
+      - ./infra/kafka/create_topics.sh:/create_topics.sh:ro
+    entrypoint: ["bash", "/create_topics.sh"]
+    restart: "no"
+
+  kafka-ui:
+    image: provectuslabs/kafka-ui:v0.7.2
+    ports: ["8090:8080"]
+    environment:
+      KAFKA_CLUSTERS_0_NAME: stayshare
+      KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka:9092
+    depends_on:
+      kafka:
+        condition: service_healthy
+
+  # ---------------------------------------------------------------- gateway (A)
+  gateway:
+    image: nginx:1.27-alpine
+    ports: ["8080:8080"]
+    volumes:
+      - ./gateway/nginx.conf:/etc/nginx/nginx.conf:ro
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/health"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  # ---------------------------------------------------------------- services
+  user-service:                        # B
+    <<: [*app-env, *app-deps]
+    build: { context: ., dockerfile: services/user/Dockerfile }
+    environment: { SERVICE_NAME: user-service }
+    ports: ["8001:8001"]
+    healthcheck: &health
+      test: ["CMD", "python", "-c", "import os,urllib.request; urllib.request.urlopen('http://127.0.0.1:%s/health' % os.environ['PORT'])"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+
+  property-service:                    # B
+    <<: [*app-env, *app-deps]
+    build: { context: ., dockerfile: services/property/Dockerfile }
+    environment: { SERVICE_NAME: property-service }
+    ports: ["8002:8002"]
+    healthcheck: *health
+
+  booking-service:                     # C
+    <<: [*app-env, *app-deps]
+    build: { context: ., dockerfile: services/booking/Dockerfile }
+    environment: { SERVICE_NAME: booking-service }
+    ports: ["8003:8003"]
+    healthcheck: *health
+
+  booking-worker:                      # C (scale with: docker compose up -d --scale booking-worker=3)
+    <<: [*app-env, *app-deps]
+    build: { context: ., dockerfile: services/booking/Dockerfile }
+    environment: { SERVICE_NAME: booking-worker }
+    command: ["python", "-m", "app.worker"]
+
+  messaging-service:                   # D
+    <<: [*app-env, *app-deps]
+    build: { context: ., dockerfile: services/messaging/Dockerfile }
+    environment: { SERVICE_NAME: messaging-service }
+    ports: ["8004:8004"]
+    healthcheck: *health
+
+  review-service:                      # D
+    <<: [*app-env, *app-deps]
+    build: { context: ., dockerfile: services/review/Dockerfile }
+    environment: { SERVICE_NAME: review-service }
+    ports: ["8005:8005"]
+    healthcheck: *health
+
+  notification-service:                # D
+    <<: [*app-env, *app-deps]
+    build: { context: ., dockerfile: services/notification/Dockerfile }
+    environment: { SERVICE_NAME: notification-service }
+    ports: ["8006:8006"]
+    healthcheck: *health
+
+  analytics-service:                   # A
+    <<: [*app-env, *app-deps]
+    build: { context: ., dockerfile: services/analytics/Dockerfile }
+    environment: { SERVICE_NAME: analytics-service }
+    ports: ["8007:8007"]
+    healthcheck: *health
+
+  analytics-worker:                    # A
+    <<: [*app-env, *app-deps]
+    build: { context: ., dockerfile: services/analytics/Dockerfile }
+    environment: { SERVICE_NAME: analytics-worker }
+    command: ["python", "-m", "app.worker"]
+
+  ai-service:                          # E
+    <<: [*app-env, *app-deps]
+    build: { context: ., dockerfile: services/ai/Dockerfile }
+    environment: { SERVICE_NAME: ai-service }
+    ports: ["8008:8008"]
+    healthcheck: *health
+
+  ai-parser:                           # E
+    <<: [*app-env, *app-deps]
+    build: { context: ., dockerfile: services/ai/Dockerfile }
+    environment: { SERVICE_NAME: ai-parser }
+    command: ["python", "-m", "app.agents.run", "--agent", "parser"]
+
+  ai-matcher:                          # E
+    <<: [*app-env, *app-deps]
+    build: { context: ., dockerfile: services/ai/Dockerfile }
+    environment: { SERVICE_NAME: ai-matcher }
+    command: ["python", "-m", "app.agents.run", "--agent", "matcher"]
+
+  ai-risk:                             # E
+    <<: [*app-env, *app-deps]
+    build: { context: ., dockerfile: services/ai/Dockerfile }
+    environment: { SERVICE_NAME: ai-risk }
+    command: ["python", "-m", "app.agents.run", "--agent", "risk"]
+
+  ai-fairness:                         # E
+    <<: [*app-env, *app-deps]
+    build: { context: ., dockerfile: services/ai/Dockerfile }
+    environment: { SERVICE_NAME: ai-fairness }
+    command: ["python", "-m", "app.agents.run", "--agent", "fairness"]
+
+  ai-explainer:                        # E
+    <<: [*app-env, *app-deps]
+    build: { context: ., dockerfile: services/ai/Dockerfile }
+    environment: { SERVICE_NAME: ai-explainer }
+    command: ["python", "-m", "app.agents.run", "--agent", "explainer"]
+
+  ai-chair:                            # E
+    <<: [*app-env, *app-deps]
+    build: { context: ., dockerfile: services/ai/Dockerfile }
+    environment: { SERVICE_NAME: ai-chair }
+    command: ["python", "-m", "app.agents.run", "--agent", "chair"]
+
+volumes:
+  mysql-data:
+  mongo-data:
+  kafka-data:

@@ -72,7 +72,7 @@ These are **final**. Changing any of them needs a contract PR approved by the wh
 | Frontend | React + Vite + TypeScript, Tailwind CSS, React Router, TanStack Query, Recharts, axios | React 18, Node 20 LTS |
 | Gateway | Nginx reverse proxy, the single entry point for browser traffic | nginx:1.27-alpine |
 | Backend services | Python + FastAPI + Pydantic v2 + Uvicorn | Python 3.11 |
-| MySQL driver/ORM | SQLAlchemy 2.0 async + `asyncmy` | MySQL 8.4 |
+| MySQL driver/ORM | SQLAlchemy 2.0 async + `aiomysql` (pure Python, no compiler needed) | MySQL 8.4 |
 | MongoDB driver | Motor (async) | MongoDB 7 |
 | Kafka | Apache Kafka in **KRaft** mode (no Zookeeper); Python client `aiokafka` | apache/kafka:3.8.0 |
 | Kafka UI | provectuslabs/kafka-ui (for demos and debugging) | latest stable pinned in compose |
@@ -137,9 +137,9 @@ These are **final**. Changing any of them needs a contract PR approved by the wh
 | `ai-parser`, `ai-matcher`, `ai-risk`, `ai-fairness`, `ai-explainer`, `ai-chair` | none | n/a | E | Mongo `debate_messages`, `ai_plans` (chair), `ai_tasks` (chair) |
 | `kafka` | 9092 inside Docker, **9094** from host | n/a | A | n/a |
 | `kafka-ui` | 8090 | n/a | A | n/a |
-| `mysql` | 3306 | n/a | A | n/a |
-| `mongo` | 27017 | n/a | A | n/a |
-| `redis` | 6379 | n/a | A | n/a |
+| `mysql` | 3306 inside Docker, **13306** from host | n/a | A | n/a |
+| `mongo` | 27017 inside Docker, **27027** from host | n/a | A | n/a |
+| `redis` | 6379 inside Docker, **16379** from host | n/a | A | n/a |
 | Ollama (host) | 11434 | n/a | E | n/a |
 
 **Golden rule: one writer per table or collection.** Only the listed service writes. Any service may **read** any table or collection (for example, the AI agents read `properties` and `reviews` directly). Exceptions everyone may write: `traces`, `dlq_messages` and `processed_events` (append-only, each service only touches its own rows, via the shared library).
@@ -294,7 +294,7 @@ git push -u origin feat/booking-worker
 ### 5.2 CI (`.github/workflows/ci.yml`)
 
 1. `lint`: `ruff check .`
-2. `unit`: `pytest shared/tests services/*/tests` (no Docker needed; tests that need DB/Kafka are marked `@pytest.mark.integration` and skipped here)
+2. `unit`: `make test` runs `pytest` in `shared/` and then separately inside each `services/<name>/` (each service has its own `app` package and `pytest.ini`, so they cannot share one pytest run). No Docker needed; cross-service tests live in `tests/e2e/` and run with `make itest`
 3. `frontend`: `cd frontend && npm ci && npm run build`
 4. `smoke`: `docker compose up -d --wait` → `make seed` → `scripts/smoke.sh` (every `/health` returns 200, one valid event is consumed, one malformed event lands in `dlq.events`) → `pytest -m integration`
 
@@ -337,7 +337,7 @@ Everyone pulls `main`, runs `make reset up seed`, and walks through the demo scr
 | `trace_id` | UUID; created at the first HTTP request (gateway `X-Trace-Id`) and **never changes** across the workflow, including every debate round |
 | `timestamp` | UTC ISO-8601 with `Z`, millisecond precision |
 | `actor_id` | `guest:<uuid>`, `host:<uuid>`, `service:<service-name>` or `system` |
-| `entity` | `{entity_type, entity_id}`; entity_type ∈ `guest, host, property, availability, reservation, thread, message, review, ai_task, dlq` |
+| `entity` | `{entity_type, entity_id}`; entity_type ∈ `guest, host, property, availability, reservation, thread, message, review, ai_task, dlq, metric` |
 | `payload` | topic-specific object (Section 6.3) |
 | `idempotency_key` | non-empty string; consumers use it to skip duplicates. Default `<event_type>:<entity_id>:<version-or-action>` unless a client `Idempotency-Key` header exists |
 
@@ -356,6 +356,9 @@ from stayshare_common.auth import Actor, get_current_actor, require_role, create
 from stayshare_common.errors import ApiError, install_error_handlers
 from stayshare_common.db import get_mysql_sessionmaker, get_mongo_db, get_redis
 from stayshare_common.ids import new_id                      # uuid4 str
+from stayshare_common.app import create_service_app         # FastAPI app with /health, tracing, error handlers
+from stayshare_common.kafka import current_record           # inside a handler: topic/partition/offset
+from stayshare_common.log import setup_logging               # log lines carry trace=<id>
 ```
 
 Behaviour:
@@ -641,7 +644,7 @@ Invalidation: after any committed write to a property, its amenities or its avai
 
 - **240 properties** across 6 cities (San Jose, San Francisco, Oakland, Santa Cruz, Los Angeles, San Diego), 6 property types, prices $60 to $900, varied amenities, plus lat/long.
 - **60 hosts** (mix of response rates and host_since dates), **150 guests**.
-- **600 past reservations** (including ~10% cancellations, some host-cancelled) and **900 reviews** in Mongo, rated 1 to 5.
+- **969 reservations** (827 completed, 86 cancelled with some host-cancelled, 56 upcoming confirmed in Nov 2026 to Jan 2027), **716 reviews** in Mongo rated 1 to 5 (one per completed stay at most), **53 host availability blocks**, **271 saved properties**. Exact counts: `db/seed/data/summary.json`; trap property ids for the AI team: `db/seed/data/traps.json`.
 - **Deliberate debate traps** so agents disagree: cheap, well-located properties with recent cleanliness or cancellation complaints; high-rated properties with very few reviews (fairness); expensive "popular" properties with many reviews; price outliers; hosts with low response rates.
 - **Dev accounts:** `guest1@stayshare.dev` … `guest150@stayshare.dev`, `host1@stayshare.dev` … `host60@stayshare.dev`, all with password `password123`.
 - Property pool id: `seed-v1`. **The benchmark always uses this exact pool**, so don't change the generator after Oct 24 without a contract PR.
@@ -678,6 +681,7 @@ Invalidation: after any committed write to a property, its amenities or its avai
 | 409 | `VERSION_CONFLICT` | optimistic-lock version mismatch |
 | 422 | `UNPROCESSABLE` | well-formed but business-invalid (for example reviewing a stay that wasn't confirmed) |
 | 429 | `RATE_LIMITED` | optional |
+| 500 | `INTERNAL_ERROR` | unexpected server error (a bug: never raise this on purpose) |
 | 503 | `SERVICE_UNAVAILABLE` | dependency down (Kafka or DB) after retries |
 | 504 | `TIMEOUT` | dependency too slow |
 
@@ -800,7 +804,7 @@ Invalidation: after any committed write to a property, its amenities or its avai
 ### 9.1 `.env.example`
 
 ```
-MYSQL_URL=mysql+asyncmy://stayshare:stayshare@mysql:3306/stayshare
+MYSQL_URL=mysql+aiomysql://stayshare:stayshare@mysql:3306/stayshare
 MYSQL_ROOT_PASSWORD=rootpass
 MONGO_URL=mongodb://mongo:27017
 MONGO_DB=stayshare
@@ -818,7 +822,12 @@ AI_EXPLAIN_TIMEOUT_S=30
 AI_REFLECTION=on
 SEARCH_CACHE_TTL_S=120
 PROPERTY_CACHE_TTL_S=600
+TRACING_ENABLED=true
 LOG_LEVEL=INFO
+# host-side ports for DB tools (non-default so they never clash with other local databases)
+MYSQL_HOST_PORT=13306
+MONGO_HOST_PORT=27027
+REDIS_HOST_PORT=16379
 ```
 
 Every service also gets `SERVICE_NAME=<compose service name>`. Compose adds `extra_hosts: ["host.docker.internal:host-gateway"]` so Linux machines can reach Ollama too.
@@ -872,7 +881,8 @@ Every phase below lists **Owns** (folders it may edit), **Inputs** (what already
 ### Phase 0: Setup (All, Oct 21–22)
 
 - [ ] Everyone installs the tools from 9.3 and runs `ollama run llama3.1:8b "hi"` successfully.
-- [ ] A creates the GitHub repo (private), adds teammates, pushes this folder, and turns on branch protection for `main` (PR + 1 review + CI).
+- [x] A creates the GitHub repo (private): https://github.com/prags8585/airbnb-project
+- [ ] A adds teammates as collaborators and turns on branch protection for `main` (PR + 1 review + CI).
 - [ ] Assign letters A to E to people and write them into the table below via PR.
 
 | Letter | Name | GitHub |
