@@ -17,6 +17,7 @@ venv/
 # Node
 node_modules/
 frontend/dist/
+frontend/.vite/
 
 # Env
 .env
