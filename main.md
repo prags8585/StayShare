@@ -1185,6 +1185,8 @@ These are **placeholders to start the brainstorm**. The PDF requires features th
 
 ## 14. Prompt template for your AI assistant
 
+**Ready-made prompts per teammate live in [`docs/prompts/`](docs/prompts/README.md)** (Vedant, Sreeram, Poushali, Sanjana). The generic template below is for anyone else or for a new phase.
+
 Give the AI: **the PDF**, **this `main.md`**, and **the repo at the latest `main`** (zip, or point it at the cloned folder). Then paste:
 
 ```text
