@@ -1,0 +1,3452 @@
+[
+ {
+  "booking_count": 7,
+  "email": "guest1@stayshare.dev",
+  "first_name": "Grace",
+  "guest_id": "10714d51-36c5-4dac-b4d7-e28e271e3ee2",
+  "last_name": "Lee",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2001",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "Oakland",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "workspace",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2024-07-30T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest1/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 7,
+  "email": "guest2@stayshare.dev",
+  "first_name": "Alex",
+  "guest_id": "95863a76-c511-45ff-a7a3-7e8163b4c08b",
+  "last_name": "Ito",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2002",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "Santa Cruz",
+    "San Diego"
+   ],
+   "must_have": [
+    "wifi",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2025-02-03T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest2/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 4,
+  "email": "guest3@stayshare.dev",
+  "first_name": "Chloe",
+  "guest_id": "8bcf53a1-bc10-4a52-bf5d-2fdf89c8d2ab",
+  "last_name": "Singh",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2003",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Santa Cruz",
+    "San Francisco"
+   ],
+   "must_have": [
+    "parking",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2024-01-30T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest3/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 2,
+  "email": "guest4@stayshare.dev",
+  "first_name": "Omar",
+  "guest_id": "cc530e36-addc-4e13-ab3b-4d37560c95ee",
+  "last_name": "Chen",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2004",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Santa Cruz",
+    "San Francisco"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-07-31T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest4/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 9,
+  "email": "guest5@stayshare.dev",
+  "first_name": "Carlos",
+  "guest_id": "6db99102-a48b-4dbe-957d-94a106f028ff",
+  "last_name": "Khan",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2005",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "San Francisco",
+    "San Jose"
+   ],
+   "must_have": [
+    "parking",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2024-08-04T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest5/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 11,
+  "email": "guest6@stayshare.dev",
+  "first_name": "Omar",
+  "guest_id": "e1301617-c2df-4335-9666-6f9f53ac2ab9",
+  "last_name": "Lopez",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2006",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "Santa Cruz",
+    "Oakland"
+   ],
+   "must_have": [
+    "wifi",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2025-07-06T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest6/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 13,
+  "email": "guest7@stayshare.dev",
+  "first_name": "Arjun",
+  "guest_id": "39669fa7-5997-4043-b3b1-025bfff9f585",
+  "last_name": "Garcia",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2007",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "San Diego",
+    "San Jose"
+   ],
+   "must_have": [
+    "wifi",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2024-01-21T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest7/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 4,
+  "email": "guest8@stayshare.dev",
+  "first_name": "Zoe",
+  "guest_id": "793b4c32-2050-4494-bd11-48022702878b",
+  "last_name": "Kim",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2008",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Francisco"
+   ],
+   "must_have": [
+    "workspace",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2024-06-20T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest8/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 4,
+  "email": "guest9@stayshare.dev",
+  "first_name": "Mei",
+  "guest_id": "b7e6427c-bf78-4e3f-b6b7-51f79b749245",
+  "last_name": "Chen",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2009",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "Oakland",
+    "San Jose"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-08-12T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest9/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 7,
+  "email": "guest10@stayshare.dev",
+  "first_name": "Sam",
+  "guest_id": "658b2523-6014-4de9-b54a-d0a2e87466d7",
+  "last_name": "Garcia",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2010",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Francisco"
+   ],
+   "must_have": [
+    "wifi",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2024-05-03T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest10/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 10,
+  "email": "guest11@stayshare.dev",
+  "first_name": "Grace",
+  "guest_id": "8861fe18-58e2-4888-8a83-81bec85aca46",
+  "last_name": "Davis",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2011",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "San Jose",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "parking",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-05-16T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest11/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 7,
+  "email": "guest12@stayshare.dev",
+  "first_name": "Liam",
+  "guest_id": "a2b5b498-5cb8-4aed-b5f6-2c976efb63b1",
+  "last_name": "Smith",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2012",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "Santa Cruz",
+    "San Francisco"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2025-07-05T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest12/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 7,
+  "email": "guest13@stayshare.dev",
+  "first_name": "Mateo",
+  "guest_id": "bb2488a3-d363-47b6-af81-cf4f7701f7bb",
+  "last_name": "Lopez",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2013",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Oakland",
+    "San Francisco"
+   ],
+   "must_have": [
+    "wifi",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2024-09-06T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest13/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 7,
+  "email": "guest14@stayshare.dev",
+  "first_name": "Diego",
+  "guest_id": "6105716b-ab0e-464e-9c3e-b2d591e1aa96",
+  "last_name": "Patel",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2014",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Santa Cruz",
+    "Oakland"
+   ],
+   "must_have": [
+    "kitchen",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2024-12-29T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest14/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 2,
+  "email": "guest15@stayshare.dev",
+  "first_name": "Ravi",
+  "guest_id": "989d9d4a-e15c-4666-8797-b2c957207246",
+  "last_name": "Clark",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2015",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "San Jose",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "kitchen",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-02-20T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest15/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 7,
+  "email": "guest16@stayshare.dev",
+  "first_name": "Sofia",
+  "guest_id": "b0cbc61f-3d85-4e89-8217-14298e200724",
+  "last_name": "Wilson",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2016",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Santa Cruz",
+    "San Jose"
+   ],
+   "must_have": [
+    "wifi",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2025-02-18T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest16/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 8,
+  "email": "guest17@stayshare.dev",
+  "first_name": "Yuki",
+  "guest_id": "94e0d3ba-a9f9-48b2-8e63-84bb3e493f43",
+  "last_name": "Wilson",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2017",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Diego"
+   ],
+   "must_have": [
+    "parking",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2024-12-04T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest17/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 8,
+  "email": "guest18@stayshare.dev",
+  "first_name": "Ravi",
+  "guest_id": "4e7ed827-455a-4762-b428-a656b3ee4d3b",
+  "last_name": "Singh",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2018",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "San Jose",
+    "San Francisco"
+   ],
+   "must_have": [
+    "parking",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-07-08T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest18/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 5,
+  "email": "guest19@stayshare.dev",
+  "first_name": "Mateo",
+  "guest_id": "46c8adfe-7bf4-4042-bd15-31c83764fbda",
+  "last_name": "Rao",
+  "location": "San Francisco, CA",
+  "phone": "+1-650-555-2019",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "Los Angeles",
+    "Oakland"
+   ],
+   "must_have": [
+    "wifi",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2024-08-20T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest19/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 5,
+  "email": "guest20@stayshare.dev",
+  "first_name": "Ananya",
+  "guest_id": "b540b30e-039f-4a25-8d61-68bd2defe193",
+  "last_name": "Smith",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2020",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Oakland",
+    "San Jose"
+   ],
+   "must_have": [
+    "wifi",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2025-05-17T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest20/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 9,
+  "email": "guest21@stayshare.dev",
+  "first_name": "Sofia",
+  "guest_id": "48ca7651-92f5-4f7b-8323-d342df6a8f93",
+  "last_name": "Wilson",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2021",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "Santa Cruz",
+    "Oakland"
+   ],
+   "must_have": [
+    "kitchen",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-05-04T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest21/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 3,
+  "email": "guest22@stayshare.dev",
+  "first_name": "Jordan",
+  "guest_id": "7de31a51-6694-4343-90ba-58e3d2762bdc",
+  "last_name": "Ito",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2022",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "San Diego",
+    "San Jose"
+   ],
+   "must_have": [
+    "kitchen",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2024-11-07T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest22/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 7,
+  "email": "guest23@stayshare.dev",
+  "first_name": "Grace",
+  "guest_id": "8edddfcd-1e52-4770-bf89-7142fe716b14",
+  "last_name": "Lewis",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2023",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Diego"
+   ],
+   "must_have": [
+    "kitchen",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2025-03-29T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest23/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 1,
+  "email": "guest24@stayshare.dev",
+  "first_name": "Hannah",
+  "guest_id": "6dc7cac7-fd72-4050-96a9-954fdc33e1f9",
+  "last_name": "Ito",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2024",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Jose"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-08-04T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest24/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 6,
+  "email": "guest25@stayshare.dev",
+  "first_name": "Aisha",
+  "guest_id": "3d67cde9-2834-44c0-94c8-b3b4a911d192",
+  "last_name": "Clark",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2025",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "San Jose",
+    "San Francisco"
+   ],
+   "must_have": [
+    "wifi",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2025-04-26T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest25/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 8,
+  "email": "guest26@stayshare.dev",
+  "first_name": "Hannah",
+  "guest_id": "b4fb0eb9-49c1-4de7-bb42-06c5085b15fb",
+  "last_name": "Khan",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2026",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "San Jose",
+    "San Francisco"
+   ],
+   "must_have": [
+    "parking",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2024-04-27T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest26/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 4,
+  "email": "guest27@stayshare.dev",
+  "first_name": "Ravi",
+  "guest_id": "e88da719-2624-4b40-a5cb-63a2398d1ca6",
+  "last_name": "Smith",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2027",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "San Jose",
+    "San Diego"
+   ],
+   "must_have": [
+    "kitchen",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2025-08-05T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest27/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 12,
+  "email": "guest28@stayshare.dev",
+  "first_name": "Hannah",
+  "guest_id": "b04d3376-77fc-4703-9fd5-a423706c5c56",
+  "last_name": "Martinez",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2028",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Oakland",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2024-03-23T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest28/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 9,
+  "email": "guest29@stayshare.dev",
+  "first_name": "Diego",
+  "guest_id": "bc0a6a5d-6e99-4e3e-a3b1-37fc0a3450fc",
+  "last_name": "Lewis",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2029",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "Oakland",
+    "San Jose"
+   ],
+   "must_have": [
+    "wifi",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2024-01-22T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest29/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 4,
+  "email": "guest30@stayshare.dev",
+  "first_name": "Aisha",
+  "guest_id": "0a4c9f7f-9384-4c2b-84fe-acaed248a9a7",
+  "last_name": "Wilson",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2030",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "Los Angeles",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "parking",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2025-03-22T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest30/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 8,
+  "email": "guest31@stayshare.dev",
+  "first_name": "Sofia",
+  "guest_id": "175ba98d-f814-4102-bde1-bdfed0725b5c",
+  "last_name": "Davis",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2031",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Santa Cruz",
+    "Oakland"
+   ],
+   "must_have": [
+    "parking",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-12-03T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest31/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 3,
+  "email": "guest32@stayshare.dev",
+  "first_name": "Omar",
+  "guest_id": "a99f1318-49c8-443f-bed7-0ed7b194990b",
+  "last_name": "Clark",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2032",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "San Jose",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "wifi",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2024-11-27T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest32/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 3,
+  "email": "guest33@stayshare.dev",
+  "first_name": "Noah",
+  "guest_id": "dd6ac7b8-6778-443b-85c5-b37af85e06a1",
+  "last_name": "Patel",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2033",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "San Diego",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "workspace",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2024-07-11T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest33/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 6,
+  "email": "guest34@stayshare.dev",
+  "first_name": "Arjun",
+  "guest_id": "7f9d3e64-c1a6-423b-9f64-eeed5c9d927d",
+  "last_name": "Khan",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2034",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "San Jose",
+    "San Francisco"
+   ],
+   "must_have": [
+    "parking",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2025-03-24T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest34/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 4,
+  "email": "guest35@stayshare.dev",
+  "first_name": "Arjun",
+  "guest_id": "f920264c-0763-4cd0-9f15-c7b67c16128d",
+  "last_name": "Lewis",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2035",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "San Francisco",
+    "San Diego"
+   ],
+   "must_have": [
+    "parking",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-02-21T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest35/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 4,
+  "email": "guest36@stayshare.dev",
+  "first_name": "Mei",
+  "guest_id": "e9b5c5cf-d766-4cda-be04-90593985fb62",
+  "last_name": "Khan",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2036",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "San Jose",
+    "San Francisco"
+   ],
+   "must_have": [
+    "workspace",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2024-10-06T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest36/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 5,
+  "email": "guest37@stayshare.dev",
+  "first_name": "Elena",
+  "guest_id": "78e3654b-faf1-4ff0-bb85-179ad5b077e0",
+  "last_name": "Khan",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2037",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Francisco"
+   ],
+   "must_have": [
+    "workspace",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2025-06-04T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest37/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 10,
+  "email": "guest38@stayshare.dev",
+  "first_name": "Ravi",
+  "guest_id": "11df12d7-dd30-4e89-a2f2-35f2e11b868d",
+  "last_name": "Lee",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2038",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "Oakland",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "parking",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-11-01T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest38/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 11,
+  "email": "guest39@stayshare.dev",
+  "first_name": "Carlos",
+  "guest_id": "7d5911c6-a8f1-4091-bfb8-102d9475dbc9",
+  "last_name": "Khan",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2039",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "Los Angeles",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "parking",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2025-07-10T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest39/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 4,
+  "email": "guest40@stayshare.dev",
+  "first_name": "Sam",
+  "guest_id": "de9e3757-5260-401e-aecf-67d2749176f4",
+  "last_name": "Singh",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2040",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "Los Angeles",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "kitchen",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2024-11-21T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest40/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 7,
+  "email": "guest41@stayshare.dev",
+  "first_name": "Omar",
+  "guest_id": "cfb87e6f-e9d6-4f23-b489-d0707914f8a8",
+  "last_name": "Martinez",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2041",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "San Diego",
+    "San Francisco"
+   ],
+   "must_have": [
+    "workspace",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-05-29T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest41/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 5,
+  "email": "guest42@stayshare.dev",
+  "first_name": "Liam",
+  "guest_id": "dfcaf0b7-19b1-4e80-9ea4-ae1754fd9ad3",
+  "last_name": "Kim",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2042",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Los Angeles",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "wifi",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2024-06-07T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest42/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 5,
+  "email": "guest43@stayshare.dev",
+  "first_name": "Diego",
+  "guest_id": "43d88870-f81d-4aa1-8812-0a8e78308930",
+  "last_name": "Lewis",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2043",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "San Diego",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "wifi",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2025-01-24T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest43/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 5,
+  "email": "guest44@stayshare.dev",
+  "first_name": "Sofia",
+  "guest_id": "c268283e-e32f-4e63-b7fd-dd71a075e927",
+  "last_name": "Clark",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2044",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "San Jose",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "wifi",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2024-08-20T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest44/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 0,
+  "email": "guest45@stayshare.dev",
+  "first_name": "Arjun",
+  "guest_id": "1933918c-fa74-4761-af18-c1081723199d",
+  "last_name": "Kim",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2045",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "Santa Cruz",
+    "San Francisco"
+   ],
+   "must_have": [
+    "parking",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-11-28T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest45/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 5,
+  "email": "guest46@stayshare.dev",
+  "first_name": "Carlos",
+  "guest_id": "6e417d47-5ff5-45ea-9bc4-40f14b1a269b",
+  "last_name": "Singh",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2046",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Los Angeles",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2024-06-28T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest46/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 7,
+  "email": "guest47@stayshare.dev",
+  "first_name": "Zoe",
+  "guest_id": "9ea556aa-61ee-4c5b-9eef-580f9c07a751",
+  "last_name": "Singh",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2047",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Santa Cruz",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "kitchen",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2024-09-17T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest47/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 6,
+  "email": "guest48@stayshare.dev",
+  "first_name": "Liam",
+  "guest_id": "e61ede90-0267-4eb3-aab6-12c9415d174a",
+  "last_name": "Brown",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2048",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "San Diego",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "kitchen",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-12-19T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest48/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 5,
+  "email": "guest49@stayshare.dev",
+  "first_name": "Ravi",
+  "guest_id": "6c9f82b9-f647-4986-a391-7c994c955f6a",
+  "last_name": "Khan",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2049",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "Oakland",
+    "San Francisco"
+   ],
+   "must_have": [
+    "workspace",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2024-08-30T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest49/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 11,
+  "email": "guest50@stayshare.dev",
+  "first_name": "Hannah",
+  "guest_id": "4bbe4aff-9326-4ffd-9be4-bf5192698698",
+  "last_name": "Patel",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2050",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "San Diego",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "parking",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-02-20T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest50/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 6,
+  "email": "guest51@stayshare.dev",
+  "first_name": "Hannah",
+  "guest_id": "e776b886-d534-4e1d-bf29-84f5bec39a37",
+  "last_name": "Singh",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2051",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "Los Angeles",
+    "Oakland"
+   ],
+   "must_have": [
+    "kitchen",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2024-09-13T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest51/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 8,
+  "email": "guest52@stayshare.dev",
+  "first_name": "Zoe",
+  "guest_id": "a8c01f05-c478-46f1-b88e-c318c16d83ed",
+  "last_name": "Smith",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2052",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "San Diego",
+    "San Jose"
+   ],
+   "must_have": [
+    "wifi",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2024-02-04T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest52/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 6,
+  "email": "guest53@stayshare.dev",
+  "first_name": "Hannah",
+  "guest_id": "1712fb16-21a4-444f-bb7b-ee035d678bb1",
+  "last_name": "Wang",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2053",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "San Diego",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "kitchen",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2025-07-06T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest53/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 2,
+  "email": "guest54@stayshare.dev",
+  "first_name": "Aisha",
+  "guest_id": "45c45a3e-e9da-484a-8075-9f1f87e5f0fe",
+  "last_name": "Lopez",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2054",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Santa Cruz",
+    "Oakland"
+   ],
+   "must_have": [
+    "parking",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-03-18T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest54/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 5,
+  "email": "guest55@stayshare.dev",
+  "first_name": "Zoe",
+  "guest_id": "dc322c97-39c1-4262-b76c-8edec1101266",
+  "last_name": "Martinez",
+  "location": "San Francisco, CA",
+  "phone": "+1-650-555-2055",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "Los Angeles",
+    "Oakland"
+   ],
+   "must_have": [
+    "wifi",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2024-09-27T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest55/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 9,
+  "email": "guest56@stayshare.dev",
+  "first_name": "Zoe",
+  "guest_id": "ac3e7b0d-5e5b-413d-b46c-db771fa382e8",
+  "last_name": "Lopez",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2056",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Los Angeles",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "parking",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-04-27T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest56/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 6,
+  "email": "guest57@stayshare.dev",
+  "first_name": "Diego",
+  "guest_id": "8fb864e4-f173-4856-a25d-36eb9e9a9f83",
+  "last_name": "Lewis",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2057",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "San Francisco",
+    "San Jose"
+   ],
+   "must_have": [
+    "workspace",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2024-04-29T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest57/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 6,
+  "email": "guest58@stayshare.dev",
+  "first_name": "Sofia",
+  "guest_id": "4dead645-0986-4beb-b23e-323d0b9bd934",
+  "last_name": "Kim",
+  "location": "San Francisco, CA",
+  "phone": "+1-650-555-2058",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "San Jose",
+    "San Francisco"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2025-04-09T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest58/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 3,
+  "email": "guest59@stayshare.dev",
+  "first_name": "Ananya",
+  "guest_id": "b24cc64f-be3e-4e57-b30a-9e32aba4fc03",
+  "last_name": "Lee",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2059",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Francisco"
+   ],
+   "must_have": [
+    "workspace",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-02-21T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest59/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 5,
+  "email": "guest60@stayshare.dev",
+  "first_name": "Liam",
+  "guest_id": "379efc6e-5edb-4d3c-b0b6-3bcf08601833",
+  "last_name": "Khan",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2060",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "San Francisco",
+    "Oakland"
+   ],
+   "must_have": [
+    "wifi",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2025-01-02T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest60/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 5,
+  "email": "guest61@stayshare.dev",
+  "first_name": "Mei",
+  "guest_id": "f7dc67e0-3097-4b2b-86a0-2a9b65ec7acd",
+  "last_name": "Khan",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2061",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "San Jose",
+    "San Francisco"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-12-07T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest61/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 2,
+  "email": "guest62@stayshare.dev",
+  "first_name": "Sam",
+  "guest_id": "90882eaf-c977-4598-a03c-8c25fd235def",
+  "last_name": "Garcia",
+  "location": "San Francisco, CA",
+  "phone": "+1-650-555-2062",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Francisco"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2024-12-02T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest62/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 5,
+  "email": "guest63@stayshare.dev",
+  "first_name": "Ravi",
+  "guest_id": "00b9d4a3-9892-40ac-a689-33a9c9e48e8c",
+  "last_name": "Smith",
+  "location": "San Francisco, CA",
+  "phone": "+1-650-555-2063",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "San Francisco",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "parking",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2024-01-27T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest63/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 6,
+  "email": "guest64@stayshare.dev",
+  "first_name": "Elena",
+  "guest_id": "c9d6a63b-ca3c-4f5f-9bb5-c40c03cde2e3",
+  "last_name": "Ito",
+  "location": "San Francisco, CA",
+  "phone": "+1-650-555-2064",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "Oakland",
+    "San Jose"
+   ],
+   "must_have": [
+    "kitchen",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2024-05-09T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest64/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 9,
+  "email": "guest65@stayshare.dev",
+  "first_name": "Jordan",
+  "guest_id": "bee3eb79-1d18-4ee9-86ad-8a8c6bc4123e",
+  "last_name": "Wilson",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2065",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Santa Cruz",
+    "Oakland"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-05-30T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest65/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 6,
+  "email": "guest66@stayshare.dev",
+  "first_name": "Zoe",
+  "guest_id": "ba2c98ce-0b19-488e-9d77-a45ef206c269",
+  "last_name": "Rao",
+  "location": "San Francisco, CA",
+  "phone": "+1-650-555-2066",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Oakland",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "wifi",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2025-02-15T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest66/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 6,
+  "email": "guest67@stayshare.dev",
+  "first_name": "Liam",
+  "guest_id": "b65feea9-7d82-4264-9ba3-62e7afa415e5",
+  "last_name": "Garcia",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2067",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "San Jose",
+    "Oakland"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2024-05-09T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest67/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 7,
+  "email": "guest68@stayshare.dev",
+  "first_name": "Diego",
+  "guest_id": "8c611654-95da-45c1-a211-50f99fd34579",
+  "last_name": "Martinez",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2068",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Diego"
+   ],
+   "must_have": [
+    "parking",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2025-03-16T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest68/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 8,
+  "email": "guest69@stayshare.dev",
+  "first_name": "Arjun",
+  "guest_id": "da509fed-1d4a-4d81-b3a7-d0e0cb08587d",
+  "last_name": "Clark",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2069",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "San Diego",
+    "San Francisco"
+   ],
+   "must_have": [
+    "workspace",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2025-02-27T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest69/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 9,
+  "email": "guest70@stayshare.dev",
+  "first_name": "Mei",
+  "guest_id": "6a7e4c36-6613-4e69-b418-8109d3d1bf0f",
+  "last_name": "Wang",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2070",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Santa Cruz",
+    "Oakland"
+   ],
+   "must_have": [
+    "parking",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2025-04-30T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest70/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 8,
+  "email": "guest71@stayshare.dev",
+  "first_name": "Grace",
+  "guest_id": "17dded81-15da-405c-94ef-00aa175a81ec",
+  "last_name": "Kim",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2071",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "San Diego",
+    "Oakland"
+   ],
+   "must_have": [
+    "kitchen",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-07-29T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest71/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 4,
+  "email": "guest72@stayshare.dev",
+  "first_name": "Yuki",
+  "guest_id": "692ac139-1f4a-4ca1-ab85-fd595463adc7",
+  "last_name": "Lee",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2072",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "San Diego",
+    "San Jose"
+   ],
+   "must_have": [
+    "parking",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2024-04-16T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest72/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 5,
+  "email": "guest73@stayshare.dev",
+  "first_name": "Sofia",
+  "guest_id": "a81fdec3-279c-458a-b676-0ce581e5c9f6",
+  "last_name": "Singh",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2073",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "San Jose",
+    "Oakland"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2024-10-12T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest73/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 4,
+  "email": "guest74@stayshare.dev",
+  "first_name": "Ananya",
+  "guest_id": "d85c16bd-6dda-4f8d-8ea6-0f4c39e58ff0",
+  "last_name": "Lewis",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2074",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Diego"
+   ],
+   "must_have": [
+    "wifi",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2024-07-03T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest74/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 14,
+  "email": "guest75@stayshare.dev",
+  "first_name": "Diego",
+  "guest_id": "ebe9e207-4f19-4ec0-832d-4526b3e4110a",
+  "last_name": "Davis",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2075",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "San Jose",
+    "San Francisco"
+   ],
+   "must_have": [
+    "kitchen",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2024-05-25T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest75/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 5,
+  "email": "guest76@stayshare.dev",
+  "first_name": "Noah",
+  "guest_id": "177d6e7e-07d9-44ce-b8c8-8faea2178f84",
+  "last_name": "Johnson",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2076",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Santa Cruz",
+    "San Diego"
+   ],
+   "must_have": [
+    "workspace",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2025-01-13T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest76/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 1,
+  "email": "guest77@stayshare.dev",
+  "first_name": "Mateo",
+  "guest_id": "f10013a7-c6de-42f0-930a-c1c7b8ba8368",
+  "last_name": "Lewis",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2077",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "San Jose",
+    "San Diego"
+   ],
+   "must_have": [
+    "kitchen",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2024-02-20T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest77/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 2,
+  "email": "guest78@stayshare.dev",
+  "first_name": "Grace",
+  "guest_id": "a974d079-716f-4a0a-85a8-882914e286e5",
+  "last_name": "Wilson",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2078",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Los Angeles",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "workspace",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2025-06-08T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest78/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 6,
+  "email": "guest79@stayshare.dev",
+  "first_name": "Zoe",
+  "guest_id": "4882d73c-1c63-45ab-ae0e-d1e8585d3f86",
+  "last_name": "Ito",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2079",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Santa Cruz",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "parking",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-02-08T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest79/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 3,
+  "email": "guest80@stayshare.dev",
+  "first_name": "Sam",
+  "guest_id": "4d29d1ab-3455-42f7-81f7-c7ec0e0630cd",
+  "last_name": "Smith",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2080",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "Oakland",
+    "San Diego"
+   ],
+   "must_have": [
+    "parking",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-05-24T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest80/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 5,
+  "email": "guest81@stayshare.dev",
+  "first_name": "Ananya",
+  "guest_id": "61554667-2112-407c-acfa-55b06e3f683a",
+  "last_name": "Singh",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2081",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Diego"
+   ],
+   "must_have": [
+    "parking",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-02-13T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest81/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 7,
+  "email": "guest82@stayshare.dev",
+  "first_name": "Diego",
+  "guest_id": "13eecdc6-ebd1-4d2c-b5b2-745504cc3ede",
+  "last_name": "Ito",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2082",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "Santa Cruz",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "workspace",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2024-04-27T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest82/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 4,
+  "email": "guest83@stayshare.dev",
+  "first_name": "Chloe",
+  "guest_id": "2bffe17b-5324-41fc-b758-dce20556daea",
+  "last_name": "Khan",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2083",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "San Diego",
+    "Oakland"
+   ],
+   "must_have": [
+    "wifi",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2024-09-06T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest83/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 8,
+  "email": "guest84@stayshare.dev",
+  "first_name": "Omar",
+  "guest_id": "1422373f-8622-48d1-a683-e10796c044d0",
+  "last_name": "Brown",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2084",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "San Diego",
+    "Oakland"
+   ],
+   "must_have": [
+    "kitchen",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2024-03-19T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest84/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 4,
+  "email": "guest85@stayshare.dev",
+  "first_name": "Sam",
+  "guest_id": "828c37e7-87d5-47be-9d30-d990a21b0307",
+  "last_name": "Davis",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2085",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Oakland",
+    "San Francisco"
+   ],
+   "must_have": [
+    "kitchen",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-09-19T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest85/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 6,
+  "email": "guest86@stayshare.dev",
+  "first_name": "Arjun",
+  "guest_id": "c29d782b-2722-496e-9a36-d1ec2c6a6e9a",
+  "last_name": "Garcia",
+  "location": "San Francisco, CA",
+  "phone": "+1-650-555-2086",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "San Francisco",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "workspace",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2024-11-26T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest86/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 5,
+  "email": "guest87@stayshare.dev",
+  "first_name": "Sofia",
+  "guest_id": "117b355b-7094-4bdb-a6a5-24e350ee7a92",
+  "last_name": "Khan",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2087",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "San Diego",
+    "Oakland"
+   ],
+   "must_have": [
+    "parking",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-06-03T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest87/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 5,
+  "email": "guest88@stayshare.dev",
+  "first_name": "Priya",
+  "guest_id": "09a0a0f6-73b0-4091-b634-c1694f76e388",
+  "last_name": "Davis",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2088",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Oakland",
+    "San Jose"
+   ],
+   "must_have": [
+    "wifi",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2025-08-17T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest88/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 3,
+  "email": "guest89@stayshare.dev",
+  "first_name": "Priya",
+  "guest_id": "e5582e16-bd29-4de9-8ab4-923bf4488385",
+  "last_name": "Khan",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2089",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Francisco"
+   ],
+   "must_have": [
+    "parking",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2024-06-03T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest89/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 8,
+  "email": "guest90@stayshare.dev",
+  "first_name": "Diego",
+  "guest_id": "e62d2d06-cf9b-4558-9a7f-195b73557b9d",
+  "last_name": "Garcia",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2090",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Francisco"
+   ],
+   "must_have": [
+    "wifi",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2025-03-25T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest90/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 5,
+  "email": "guest91@stayshare.dev",
+  "first_name": "Yuki",
+  "guest_id": "5d286aa4-28a3-4779-9c1c-351785d2d0a6",
+  "last_name": "Brown",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2091",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "Santa Cruz",
+    "San Diego"
+   ],
+   "must_have": [
+    "parking",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-03-08T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest91/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 4,
+  "email": "guest92@stayshare.dev",
+  "first_name": "Hannah",
+  "guest_id": "62f5df2b-adaa-44ca-8ed6-ad5e18318aa3",
+  "last_name": "Lopez",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2092",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "San Diego",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "kitchen",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2025-08-19T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest92/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 6,
+  "email": "guest93@stayshare.dev",
+  "first_name": "Arjun",
+  "guest_id": "4f6b58c8-598d-4aec-aaaf-e5432434a678",
+  "last_name": "Martinez",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2093",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "San Francisco",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "wifi",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2025-01-20T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest93/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 6,
+  "email": "guest94@stayshare.dev",
+  "first_name": "Zoe",
+  "guest_id": "20b71785-d02c-40c1-9417-0a17caaa5bbe",
+  "last_name": "Rao",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2094",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "San Jose",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2025-01-06T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest94/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 6,
+  "email": "guest95@stayshare.dev",
+  "first_name": "Sofia",
+  "guest_id": "577bc55a-36d5-4494-b37f-d50d2e25b5ee",
+  "last_name": "Johnson",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2095",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "San Francisco",
+    "San Diego"
+   ],
+   "must_have": [
+    "kitchen",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-04-13T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest95/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 3,
+  "email": "guest96@stayshare.dev",
+  "first_name": "Noah",
+  "guest_id": "bd17c5e8-d5ca-49ab-8a2e-6a93c5580bb2",
+  "last_name": "Nguyen",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2096",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "San Diego",
+    "Oakland"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2025-01-20T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest96/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 9,
+  "email": "guest97@stayshare.dev",
+  "first_name": "Chloe",
+  "guest_id": "b15e54f6-d4d3-4795-ae4b-ebc429890880",
+  "last_name": "Chen",
+  "location": "San Francisco, CA",
+  "phone": "+1-650-555-2097",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "San Diego",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "wifi",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2024-08-31T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest97/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 5,
+  "email": "guest98@stayshare.dev",
+  "first_name": "Liam",
+  "guest_id": "bfa016c2-c09c-4506-88f1-096d9c4ffb46",
+  "last_name": "Singh",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2098",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Francisco"
+   ],
+   "must_have": [
+    "parking",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2025-01-11T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest98/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 3,
+  "email": "guest99@stayshare.dev",
+  "first_name": "Liam",
+  "guest_id": "70cafdd8-fc04-4f08-9207-0158f2771f63",
+  "last_name": "Brown",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2099",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Santa Cruz",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2024-07-23T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest99/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 8,
+  "email": "guest100@stayshare.dev",
+  "first_name": "Arjun",
+  "guest_id": "0d5ba7cd-4000-45f0-9f7d-0dd7236e1608",
+  "last_name": "Wilson",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2100",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "Oakland",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "wifi",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2024-03-26T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest100/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 4,
+  "email": "guest101@stayshare.dev",
+  "first_name": "Carlos",
+  "guest_id": "836b15c7-e7c2-45da-b306-958845d5a68d",
+  "last_name": "Lee",
+  "location": "San Francisco, CA",
+  "phone": "+1-650-555-2101",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "San Jose",
+    "San Francisco"
+   ],
+   "must_have": [
+    "workspace",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2025-02-28T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest101/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 5,
+  "email": "guest102@stayshare.dev",
+  "first_name": "Omar",
+  "guest_id": "3c5bf3a7-5fbb-40b1-8083-89c8657e01c9",
+  "last_name": "Garcia",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2102",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "Oakland",
+    "San Francisco"
+   ],
+   "must_have": [
+    "wifi",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2024-12-09T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest102/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 5,
+  "email": "guest103@stayshare.dev",
+  "first_name": "Sofia",
+  "guest_id": "eada79a3-4970-4d9a-89ce-3cfb2339ba19",
+  "last_name": "Smith",
+  "location": "San Francisco, CA",
+  "phone": "+1-650-555-2103",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "San Diego",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "workspace",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-01-20T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest103/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 7,
+  "email": "guest104@stayshare.dev",
+  "first_name": "Chloe",
+  "guest_id": "8c7e6f42-2646-4af9-95c0-244d3735262d",
+  "last_name": "Rao",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2104",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "Santa Cruz",
+    "San Jose"
+   ],
+   "must_have": [
+    "parking",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2024-05-04T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest104/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 6,
+  "email": "guest105@stayshare.dev",
+  "first_name": "Chloe",
+  "guest_id": "cb3cf8ca-a392-4731-ab79-afcc3d0a5f0c",
+  "last_name": "Khan",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2105",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "San Jose",
+    "San Diego"
+   ],
+   "must_have": [
+    "workspace",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-08-11T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest105/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 9,
+  "email": "guest106@stayshare.dev",
+  "first_name": "Alex",
+  "guest_id": "6de299a1-4a90-4d0c-a4c1-73b9b7f28572",
+  "last_name": "Lewis",
+  "location": "San Francisco, CA",
+  "phone": "+1-650-555-2106",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Oakland",
+    "San Francisco"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2024-03-28T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest106/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 5,
+  "email": "guest107@stayshare.dev",
+  "first_name": "Noah",
+  "guest_id": "f4124360-1153-4e99-9c50-8720f982f4e0",
+  "last_name": "Clark",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2107",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Diego"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-04-26T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest107/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 5,
+  "email": "guest108@stayshare.dev",
+  "first_name": "Ravi",
+  "guest_id": "5f90bed6-fb25-464d-a30a-a767a2bb522b",
+  "last_name": "Patel",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2108",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "Oakland",
+    "San Jose"
+   ],
+   "must_have": [
+    "parking",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2025-08-18T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest108/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 7,
+  "email": "guest109@stayshare.dev",
+  "first_name": "Yuki",
+  "guest_id": "0b599562-2227-419f-951f-f086c1b5b5ca",
+  "last_name": "Clark",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2109",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Oakland",
+    "San Francisco"
+   ],
+   "must_have": [
+    "workspace",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2024-05-18T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest109/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 8,
+  "email": "guest110@stayshare.dev",
+  "first_name": "Priya",
+  "guest_id": "752a7d25-f190-4b7e-86b4-69efb74eba93",
+  "last_name": "Brown",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2110",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "San Francisco",
+    "San Jose"
+   ],
+   "must_have": [
+    "kitchen",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-11-13T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest110/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 6,
+  "email": "guest111@stayshare.dev",
+  "first_name": "Sofia",
+  "guest_id": "8b040f49-d0be-43ee-bd37-253965f202f9",
+  "last_name": "Lopez",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2111",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "San Jose",
+    "San Francisco"
+   ],
+   "must_have": [
+    "parking",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2024-12-05T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest111/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 8,
+  "email": "guest112@stayshare.dev",
+  "first_name": "Omar",
+  "guest_id": "6fdc0bad-5e36-4127-8ca1-b45c1fdd980a",
+  "last_name": "Khan",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2112",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Santa Cruz",
+    "Oakland"
+   ],
+   "must_have": [
+    "kitchen",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2025-01-11T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest112/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 8,
+  "email": "guest113@stayshare.dev",
+  "first_name": "Grace",
+  "guest_id": "ba220065-1526-4718-8d18-0a824447ceab",
+  "last_name": "Garcia",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2113",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "Santa Cruz",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "kitchen",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2024-04-15T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest113/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 8,
+  "email": "guest114@stayshare.dev",
+  "first_name": "Liam",
+  "guest_id": "4e76833a-4baf-4f5e-a932-009453f28f11",
+  "last_name": "Lewis",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2114",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "San Diego",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "kitchen",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2025-04-02T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest114/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 3,
+  "email": "guest115@stayshare.dev",
+  "first_name": "Chloe",
+  "guest_id": "5a4153b3-e95f-476c-9eba-c186ba108217",
+  "last_name": "Lee",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2115",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "Oakland",
+    "San Jose"
+   ],
+   "must_have": [
+    "wifi",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2025-06-09T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest115/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 8,
+  "email": "guest116@stayshare.dev",
+  "first_name": "Carlos",
+  "guest_id": "07f8d4f0-f3ea-4184-a8f4-e3ceadedda80",
+  "last_name": "Lewis",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2116",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "San Diego",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "wifi",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2024-08-29T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest116/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 6,
+  "email": "guest117@stayshare.dev",
+  "first_name": "Mateo",
+  "guest_id": "f31046dc-6202-4ee6-9cb5-e69c5dc7b3e6",
+  "last_name": "Nguyen",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2117",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Francisco"
+   ],
+   "must_have": [
+    "workspace",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2025-03-30T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest117/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 7,
+  "email": "guest118@stayshare.dev",
+  "first_name": "Omar",
+  "guest_id": "5df06e8c-878a-4ed9-a33f-fc8292ec89af",
+  "last_name": "Wang",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2118",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "San Diego",
+    "Oakland"
+   ],
+   "must_have": [
+    "kitchen",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-07-09T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest118/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 6,
+  "email": "guest119@stayshare.dev",
+  "first_name": "Mei",
+  "guest_id": "8fc9c86b-e9dd-4bf5-a311-9aca848af440",
+  "last_name": "Lopez",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2119",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Oakland",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "kitchen",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2024-07-23T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest119/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 4,
+  "email": "guest120@stayshare.dev",
+  "first_name": "Aisha",
+  "guest_id": "73b911d8-12f5-431a-9a52-d2ee22bf18f5",
+  "last_name": "Khan",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2120",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "San Jose",
+    "Oakland"
+   ],
+   "must_have": [
+    "parking",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-07-09T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest120/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 6,
+  "email": "guest121@stayshare.dev",
+  "first_name": "Arjun",
+  "guest_id": "28524385-d9f2-4d0d-8cc9-f5f2e42e5037",
+  "last_name": "Chen",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2121",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Oakland",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "kitchen",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-05-22T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest121/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 7,
+  "email": "guest122@stayshare.dev",
+  "first_name": "Ananya",
+  "guest_id": "5c63b6f3-06ba-4cd3-be78-38c9ca55e38b",
+  "last_name": "Ito",
+  "location": "San Francisco, CA",
+  "phone": "+1-650-555-2122",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "Oakland",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2024-03-29T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest122/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 6,
+  "email": "guest123@stayshare.dev",
+  "first_name": "Sofia",
+  "guest_id": "b788f5d1-ffe5-45f6-a5ed-cfe34f2dad3f",
+  "last_name": "Rao",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2123",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Santa Cruz",
+    "San Diego"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-11-20T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest123/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 3,
+  "email": "guest124@stayshare.dev",
+  "first_name": "Noah",
+  "guest_id": "ae1b9f69-7740-4831-b331-874912fc7a87",
+  "last_name": "Davis",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2124",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "San Francisco",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2025-03-19T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest124/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 5,
+  "email": "guest125@stayshare.dev",
+  "first_name": "Mei",
+  "guest_id": "d4d60735-0e2f-4958-9e43-1e06e9247069",
+  "last_name": "Rao",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2125",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "San Francisco",
+    "Oakland"
+   ],
+   "must_have": [
+    "kitchen",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2024-08-18T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest125/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 3,
+  "email": "guest126@stayshare.dev",
+  "first_name": "Hannah",
+  "guest_id": "e519dd7e-84d6-4c4f-b0df-1684f28e4122",
+  "last_name": "Garcia",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2126",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Oakland",
+    "San Francisco"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2024-11-06T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest126/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 7,
+  "email": "guest127@stayshare.dev",
+  "first_name": "Aisha",
+  "guest_id": "a417c093-80a8-423d-97ea-ec838892042f",
+  "last_name": "Ito",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2127",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Francisco"
+   ],
+   "must_have": [
+    "kitchen",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2024-02-12T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest127/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 6,
+  "email": "guest128@stayshare.dev",
+  "first_name": "Mateo",
+  "guest_id": "a4364fcd-f2d3-4761-8ba3-627914cb0564",
+  "last_name": "Lopez",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2128",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "San Diego",
+    "San Francisco"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2024-02-01T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest128/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 8,
+  "email": "guest129@stayshare.dev",
+  "first_name": "Arjun",
+  "guest_id": "4a27ebf2-8baa-4744-a08d-d21be3954cb1",
+  "last_name": "Brown",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2129",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Santa Cruz",
+    "San Francisco"
+   ],
+   "must_have": [
+    "workspace",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2024-03-15T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest129/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 5,
+  "email": "guest130@stayshare.dev",
+  "first_name": "Sofia",
+  "guest_id": "6a662fce-7089-4c6d-a877-f5d90f5675f8",
+  "last_name": "Khan",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2130",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "San Francisco",
+    "Oakland"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2024-11-22T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest130/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 4,
+  "email": "guest131@stayshare.dev",
+  "first_name": "Omar",
+  "guest_id": "f9b21e6e-586a-446a-9c5b-e7d1fcef1972",
+  "last_name": "Smith",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2131",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "Oakland",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-09-04T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest131/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 10,
+  "email": "guest132@stayshare.dev",
+  "first_name": "Carlos",
+  "guest_id": "3f779cae-7318-496d-8479-06121f5d988f",
+  "last_name": "Kim",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2132",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "San Jose",
+    "Oakland"
+   ],
+   "must_have": [
+    "workspace",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2024-06-12T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest132/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 8,
+  "email": "guest133@stayshare.dev",
+  "first_name": "Sam",
+  "guest_id": "500e15c0-b89b-4f7f-93e3-4c35ef0a573d",
+  "last_name": "Chen",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2133",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "Santa Cruz",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "workspace",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2025-05-24T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest133/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 7,
+  "email": "guest134@stayshare.dev",
+  "first_name": "Liam",
+  "guest_id": "8164ceec-64ab-451b-b1fa-c6e7170d7507",
+  "last_name": "Singh",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2134",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "San Francisco",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "parking",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2024-10-15T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest134/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 1,
+  "email": "guest135@stayshare.dev",
+  "first_name": "Zoe",
+  "guest_id": "a77d95f1-d7c4-4e9c-a1e0-fffc98f6fd7f",
+  "last_name": "Wilson",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2135",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "Oakland",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "wifi",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2024-05-17T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest135/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 3,
+  "email": "guest136@stayshare.dev",
+  "first_name": "Yuki",
+  "guest_id": "673ba8bd-c38c-4dec-9da3-9a73ba3df7ff",
+  "last_name": "Nguyen",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2136",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "Santa Cruz",
+    "San Jose"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2025-07-20T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest136/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 3,
+  "email": "guest137@stayshare.dev",
+  "first_name": "Ananya",
+  "guest_id": "734a6ca3-8116-43fc-a2e7-c1a612d2fa06",
+  "last_name": "Lopez",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2137",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Diego"
+   ],
+   "must_have": [
+    "wifi",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2025-02-07T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest137/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 7,
+  "email": "guest138@stayshare.dev",
+  "first_name": "Yuki",
+  "guest_id": "8ece1128-56ce-4b42-bc9e-1dcbcb7e6268",
+  "last_name": "Smith",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2138",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "San Francisco",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2024-02-11T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest138/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 7,
+  "email": "guest139@stayshare.dev",
+  "first_name": "Sofia",
+  "guest_id": "554227de-b6ad-448b-a314-d0c809f64405",
+  "last_name": "Rao",
+  "location": "San Jose, CA",
+  "phone": "+1-650-555-2139",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "Santa Cruz",
+    "San Francisco"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2024-11-22T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest139/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 6,
+  "email": "guest140@stayshare.dev",
+  "first_name": "Hannah",
+  "guest_id": "bd44089d-9dd2-49de-bd98-fe336498abe9",
+  "last_name": "Ito",
+  "location": "San Francisco, CA",
+  "phone": "+1-650-555-2140",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "Oakland",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2024-11-02T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest140/200",
+  "saved_properties_count": 2
+ },
+ {
+  "booking_count": 10,
+  "email": "guest141@stayshare.dev",
+  "first_name": "Zoe",
+  "guest_id": "54cc1e2a-5e4c-4287-8442-51dbd0d4ea67",
+  "last_name": "Kim",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2141",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "Santa Cruz",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "parking",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-04-30T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest141/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 7,
+  "email": "guest142@stayshare.dev",
+  "first_name": "Mateo",
+  "guest_id": "f8d8b7f1-c86c-4544-a7d4-cf50f791f1e5",
+  "last_name": "Ito",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2142",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "San Francisco",
+    "San Jose"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2025-06-20T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest142/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 9,
+  "email": "guest143@stayshare.dev",
+  "first_name": "Omar",
+  "guest_id": "d756ba9c-c64c-4647-9ea7-017cb89f7039",
+  "last_name": "Smith",
+  "location": "San Diego, CA",
+  "phone": "+1-650-555-2143",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "San Diego",
+    "San Francisco"
+   ],
+   "must_have": [
+    "wifi",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2024-01-20T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest143/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 2,
+  "email": "guest144@stayshare.dev",
+  "first_name": "Sam",
+  "guest_id": "69b7c0fa-26c4-42f6-ab35-2f85504e2687",
+  "last_name": "Lee",
+  "location": "Santa Cruz, CA",
+  "phone": "+1-650-555-2144",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Diego"
+   ],
+   "must_have": [
+    "workspace",
+    "wifi"
+   ]
+  },
+  "profile_created_datetime": "2025-06-15T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest144/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 4,
+  "email": "guest145@stayshare.dev",
+  "first_name": "Sofia",
+  "guest_id": "a987b218-ff84-4aef-9336-723b8f964685",
+  "last_name": "Rao",
+  "location": "San Francisco, CA",
+  "phone": "+1-650-555-2145",
+  "preferences": {
+   "budget_per_night": 500,
+   "favorite_cities": [
+    "Santa Cruz",
+    "Oakland"
+   ],
+   "must_have": [
+    "kitchen",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2024-12-16T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest145/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 4,
+  "email": "guest146@stayshare.dev",
+  "first_name": "Zoe",
+  "guest_id": "de1e994a-c5a1-4f5c-ad05-b9125ab28d4a",
+  "last_name": "Lopez",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2146",
+  "preferences": {
+   "budget_per_night": 250,
+   "favorite_cities": [
+    "Los Angeles",
+    "Santa Cruz"
+   ],
+   "must_have": [
+    "kitchen",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2025-07-25T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest146/200",
+  "saved_properties_count": 4
+ },
+ {
+  "booking_count": 7,
+  "email": "guest147@stayshare.dev",
+  "first_name": "Hannah",
+  "guest_id": "fb756923-f910-4bb3-b105-32523990e2c9",
+  "last_name": "Brown",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2147",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "San Diego",
+    "San Francisco"
+   ],
+   "must_have": [
+    "workspace",
+    "parking"
+   ]
+  },
+  "profile_created_datetime": "2024-12-23T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest147/200",
+  "saved_properties_count": 0
+ },
+ {
+  "booking_count": 3,
+  "email": "guest148@stayshare.dev",
+  "first_name": "Ravi",
+  "guest_id": "b8beff3d-cb9f-4f6d-af3a-6f27ef06fccb",
+  "last_name": "Brown",
+  "location": "Los Angeles, CA",
+  "phone": "+1-650-555-2148",
+  "preferences": {
+   "budget_per_night": 350,
+   "favorite_cities": [
+    "San Jose",
+    "Los Angeles"
+   ],
+   "must_have": [
+    "pet_friendly",
+    "workspace"
+   ]
+  },
+  "profile_created_datetime": "2024-12-19T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest148/200",
+  "saved_properties_count": 3
+ },
+ {
+  "booking_count": 5,
+  "email": "guest149@stayshare.dev",
+  "first_name": "Jordan",
+  "guest_id": "f48f709c-49a2-4441-8ac4-de854a5b1aff",
+  "last_name": "Davis",
+  "location": "San Francisco, CA",
+  "phone": "+1-650-555-2149",
+  "preferences": {
+   "budget_per_night": 180,
+   "favorite_cities": [
+    "Santa Cruz",
+    "Oakland"
+   ],
+   "must_have": [
+    "workspace",
+    "kitchen"
+   ]
+  },
+  "profile_created_datetime": "2025-07-05T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest149/200",
+  "saved_properties_count": 1
+ },
+ {
+  "booking_count": 3,
+  "email": "guest150@stayshare.dev",
+  "first_name": "Carlos",
+  "guest_id": "4588fc1b-b238-4849-8fe0-69b6eedaa802",
+  "last_name": "Kim",
+  "location": "Oakland, CA",
+  "phone": "+1-650-555-2150",
+  "preferences": {
+   "budget_per_night": 120,
+   "favorite_cities": [
+    "Los Angeles",
+    "San Diego"
+   ],
+   "must_have": [
+    "kitchen",
+    "pet_friendly"
+   ]
+  },
+  "profile_created_datetime": "2025-06-27T00:00:00.000",
+  "profile_photo_url": "https://picsum.photos/seed/guest150/200",
+  "saved_properties_count": 1
+ }
+]

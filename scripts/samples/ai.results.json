@@ -1,0 +1,32 @@
+{
+  "entity_type": "ai_task",
+  "entity_id": "33333333-3333-4333-8333-333333333333",
+  "actor_id": "service:ai-chair",
+  "payload": {
+    "task_id": "33333333-3333-4333-8333-333333333333",
+    "outcome": "CONSENSUS",
+    "recommended_property_id": "88ffbd40-3b72-486d-92fa-675fa6fd0cb1",
+    "top10": [
+      "88ffbd40-3b72-486d-92fa-675fa6fd0cb1"
+    ],
+    "vote_tally": {
+      "88ffbd40-3b72-486d-92fa-675fa6fd0cb1": 3
+    },
+    "decision_rule": "majority",
+    "dissent": [],
+    "missing_agents": [],
+    "rejected_alternative": {
+      "property_id": "705fddf5-66fa-4ca0-8b53-1932bd9419aa",
+      "why_lower": "recent complaints"
+    },
+    "confidence": 0.82,
+    "reasons": [
+      "fits budget"
+    ],
+    "risks": [
+      "street parking only"
+    ],
+    "explanation_text": "We picked this home because...",
+    "status": "AWAITING_APPROVAL"
+  }
+}

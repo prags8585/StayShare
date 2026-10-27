@@ -1,0 +1,479 @@
+[
+ {
+  "availability_id": "32ab0e22-a813-411b-9404-0039d26c8105",
+  "end_date": "2027-01-01",
+  "note": "Owner using the place",
+  "property_id": "c9912032-df85-4777-9887-4bfec1369c65",
+  "source": "HOST",
+  "start_date": "2026-12-29",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "31fb18bc-2f47-480c-8d83-e591088270ec",
+  "end_date": "2026-12-28",
+  "note": "Owner using the place",
+  "property_id": "ea11905b-51fa-4efa-96f8-9f7ac2fa1da8",
+  "source": "HOST",
+  "start_date": "2026-12-26",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "fa1002b7-55d2-4466-9fd0-bb066e86546f",
+  "end_date": "2027-01-15",
+  "note": "Owner using the place",
+  "property_id": "8ac97b01-e3ad-44d4-aab9-eb022f1dc121",
+  "source": "HOST",
+  "start_date": "2027-01-08",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "4a0dff8a-1888-40b8-9877-b282bdaba6d8",
+  "end_date": "2026-12-14",
+  "note": "Owner using the place",
+  "property_id": "a6aa59e5-dc08-4f29-92d3-3488d0c30018",
+  "source": "HOST",
+  "start_date": "2026-12-11",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "50a64568-1a64-4d30-8963-161c7afb7830",
+  "end_date": "2026-12-29",
+  "note": "Owner using the place",
+  "property_id": "d4cee27c-4a94-4e9f-8c35-1e4f703e957f",
+  "source": "HOST",
+  "start_date": "2026-12-27",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "34afbec4-3ff6-46da-a490-ee096ca67438",
+  "end_date": "2027-01-02",
+  "note": "Owner using the place",
+  "property_id": "63725424-82c5-4b21-a430-12dab1850eb8",
+  "source": "HOST",
+  "start_date": "2026-12-26",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "fdc03004-0810-4a56-8990-4f9b4722d6d9",
+  "end_date": "2026-11-26",
+  "note": "Owner using the place",
+  "property_id": "1e0d02b5-fe74-42cd-9d83-ad037066e289",
+  "source": "HOST",
+  "start_date": "2026-11-22",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "23cc6ecc-60b6-4cc6-9f58-1cc50c14bea9",
+  "end_date": "2026-12-04",
+  "note": "Owner using the place",
+  "property_id": "e0688849-eec7-4a30-9fda-35b228b2bf21",
+  "source": "HOST",
+  "start_date": "2026-11-27",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "c2171498-1d26-439d-9355-a620d9afa521",
+  "end_date": "2026-11-13",
+  "note": "Owner using the place",
+  "property_id": "1a38aad6-ce53-4ffd-bb13-4f0216de66c9",
+  "source": "HOST",
+  "start_date": "2026-11-10",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "2e791bbb-5d16-4453-ac9f-8912a4493a03",
+  "end_date": "2026-12-10",
+  "note": "Owner using the place",
+  "property_id": "45a08539-6de8-470a-8e9e-9ebd55c34853",
+  "source": "HOST",
+  "start_date": "2026-12-04",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "696682a8-dc23-4ca9-9518-6ad455e5a023",
+  "end_date": "2026-12-14",
+  "note": "Owner using the place",
+  "property_id": "43d78f2b-769d-41e3-8eed-412473b0d676",
+  "source": "HOST",
+  "start_date": "2026-12-07",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "4c640286-6654-4fd6-8027-25052f88198b",
+  "end_date": "2026-12-17",
+  "note": "Owner using the place",
+  "property_id": "08dec921-260c-4547-a228-0fe3722dce13",
+  "source": "HOST",
+  "start_date": "2026-12-13",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "6ded13fe-6e17-4778-8312-5afa956a1351",
+  "end_date": "2026-12-11",
+  "note": "Owner using the place",
+  "property_id": "a981fa54-f121-4129-b45c-9a545fa3a531",
+  "source": "HOST",
+  "start_date": "2026-12-08",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "679ebc27-5b30-4b41-bb67-d90cd4939e89",
+  "end_date": "2027-01-06",
+  "note": "Owner using the place",
+  "property_id": "3610901c-2196-43b5-bc21-109bba27bc64",
+  "source": "HOST",
+  "start_date": "2027-01-04",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "5ef506de-677f-4b3b-b5b6-80f9fb59a25b",
+  "end_date": "2026-12-28",
+  "note": "Owner using the place",
+  "property_id": "c78f07cf-170f-487b-b30e-e4fe262e5559",
+  "source": "HOST",
+  "start_date": "2026-12-24",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "f5df7921-63dc-4932-a5b0-9143c3978273",
+  "end_date": "2027-01-09",
+  "note": "Owner using the place",
+  "property_id": "e3395b1a-1ce9-4871-bcf5-9d5feb9f33cb",
+  "source": "HOST",
+  "start_date": "2027-01-06",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "443ff733-1af0-4dd6-8cd6-63786a9f07d4",
+  "end_date": "2027-01-02",
+  "note": "Owner using the place",
+  "property_id": "52645a59-e1f8-4b33-9b2d-5a2a99bd6240",
+  "source": "HOST",
+  "start_date": "2026-12-28",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "4552d0d2-f2ef-480a-be0f-d9ecc7074546",
+  "end_date": "2027-01-05",
+  "note": "Owner using the place",
+  "property_id": "c673f2e0-bdca-410f-b9e9-cf93e0ee5e8a",
+  "source": "HOST",
+  "start_date": "2026-12-31",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "3ff59f4e-bf78-47c8-96ce-3395e362cf12",
+  "end_date": "2027-01-17",
+  "note": "Owner using the place",
+  "property_id": "fe268e77-9b45-47e0-b2fe-fdc23772aa97",
+  "source": "HOST",
+  "start_date": "2027-01-14",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "ef1b64cb-b2a5-485b-a515-a145dd0885b1",
+  "end_date": "2027-01-07",
+  "note": "Owner using the place",
+  "property_id": "5f4faf10-c08f-46d7-b361-e70a6b49acc6",
+  "source": "HOST",
+  "start_date": "2027-01-02",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "25a953e1-89d4-4382-bb11-0f4b64af1247",
+  "end_date": "2026-11-21",
+  "note": "Owner using the place",
+  "property_id": "1204f4d6-bbfb-4b71-8a68-3eb8876de8c5",
+  "source": "HOST",
+  "start_date": "2026-11-17",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "a7e11cb7-83e8-4c28-8817-b181e59dad4d",
+  "end_date": "2026-12-28",
+  "note": "Owner using the place",
+  "property_id": "eb45bc38-9cf6-4e33-8b5f-174b6c267b56",
+  "source": "HOST",
+  "start_date": "2026-12-25",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "354ddb65-ce70-4e5a-bf42-20cb05eb4925",
+  "end_date": "2026-12-11",
+  "note": "Owner using the place",
+  "property_id": "3ce5988c-7e53-4702-a1f8-d1929ba4d5a6",
+  "source": "HOST",
+  "start_date": "2026-12-06",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "c6676b08-2a82-407a-b0ee-1d5478b63685",
+  "end_date": "2026-11-14",
+  "note": "Owner using the place",
+  "property_id": "92811c92-984f-4323-b329-2925b107094e",
+  "source": "HOST",
+  "start_date": "2026-11-12",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "92e73ba5-466c-4add-bb5e-d05462f80d94",
+  "end_date": "2026-11-25",
+  "note": "Owner using the place",
+  "property_id": "c1785e77-ec3b-4258-b943-375e141b9098",
+  "source": "HOST",
+  "start_date": "2026-11-22",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "c8a41ff0-65f2-4679-8914-e34efaa2bdc6",
+  "end_date": "2026-11-23",
+  "note": "Owner using the place",
+  "property_id": "8208fd42-209c-44a5-931e-1d4d9abc9859",
+  "source": "HOST",
+  "start_date": "2026-11-20",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "4be9e5d7-b3d9-46f2-97aa-abb2637b510c",
+  "end_date": "2026-11-30",
+  "note": "Owner using the place",
+  "property_id": "b9db1388-70af-46eb-a921-7ddc3cea1f89",
+  "source": "HOST",
+  "start_date": "2026-11-26",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "b3d8149e-69e2-4089-a45c-26e92e783af9",
+  "end_date": "2026-11-24",
+  "note": "Owner using the place",
+  "property_id": "7c795dd9-73d1-4f3e-9860-c4f45f70b951",
+  "source": "HOST",
+  "start_date": "2026-11-19",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "068c1237-ac17-46a6-bd54-c0c973955c95",
+  "end_date": "2027-01-01",
+  "note": "Owner using the place",
+  "property_id": "75422851-f2a2-4da4-a537-e0d6c4bd9b59",
+  "source": "HOST",
+  "start_date": "2026-12-27",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "2b788de2-1b80-4ffc-a3be-c0cff4b7ff1f",
+  "end_date": "2026-11-22",
+  "note": "Owner using the place",
+  "property_id": "af793d4a-457e-45cb-8d13-1338ccc4c0a9",
+  "source": "HOST",
+  "start_date": "2026-11-18",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "bb3bd320-45a8-49ac-9a04-8d5b9153e6a0",
+  "end_date": "2026-12-12",
+  "note": "Owner using the place",
+  "property_id": "31094211-b73f-4e64-b78d-2f8d8761f9da",
+  "source": "HOST",
+  "start_date": "2026-12-06",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "45ad48ed-3b4b-42ab-b9f6-c0f731d708f2",
+  "end_date": "2026-11-19",
+  "note": "Owner using the place",
+  "property_id": "7e63f654-53ff-4f1f-950e-33880a6552a5",
+  "source": "HOST",
+  "start_date": "2026-11-15",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "6f25222d-dd6f-4420-9237-7609f47bc25b",
+  "end_date": "2026-11-17",
+  "note": "Owner using the place",
+  "property_id": "60980b94-e05b-4892-a4bc-08cf2e904b5c",
+  "source": "HOST",
+  "start_date": "2026-11-12",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "1a8e041a-1755-428b-8b5e-0d91e8a13331",
+  "end_date": "2026-12-12",
+  "note": "Owner using the place",
+  "property_id": "bc715183-6c5c-4ba7-b55d-2fc1622cc212",
+  "source": "HOST",
+  "start_date": "2026-12-07",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "971ee001-b5db-4827-a78a-380b940e370f",
+  "end_date": "2026-12-18",
+  "note": "Owner using the place",
+  "property_id": "42a9f7e5-244c-49a8-aed4-7a6d87c9daac",
+  "source": "HOST",
+  "start_date": "2026-12-11",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "295b5073-ec36-4fe5-a622-24bea7f9ead2",
+  "end_date": "2026-12-16",
+  "note": "Owner using the place",
+  "property_id": "0e378b07-cc53-4c3e-92bb-530d486fac8f",
+  "source": "HOST",
+  "start_date": "2026-12-14",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "1e7b5e00-ed03-4b70-aac0-1a5cda6c59b2",
+  "end_date": "2027-01-02",
+  "note": "Owner using the place",
+  "property_id": "6359d5ce-e2aa-4dc7-b208-838e7d57ef69",
+  "source": "HOST",
+  "start_date": "2026-12-28",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "1f3afde8-24f6-4d62-8abf-132d3f173407",
+  "end_date": "2026-11-13",
+  "note": "Owner using the place",
+  "property_id": "7ee667de-d93e-4a4d-aa6a-642bfabfa7ef",
+  "source": "HOST",
+  "start_date": "2026-11-10",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "131eb238-328e-4a64-91ba-772535a3bfe3",
+  "end_date": "2026-11-17",
+  "note": "Owner using the place",
+  "property_id": "0976e09f-1593-4f42-8d31-29b3e1878e93",
+  "source": "HOST",
+  "start_date": "2026-11-12",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "189e7d6e-abda-4e04-bbff-a9e390c2ebf0",
+  "end_date": "2027-01-10",
+  "note": "Owner using the place",
+  "property_id": "0155aa51-bca2-4581-928b-1e4b4c472ded",
+  "source": "HOST",
+  "start_date": "2027-01-05",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "52ecc7ed-1470-4aa5-8f0a-f0b761d51454",
+  "end_date": "2027-01-18",
+  "note": "Owner using the place",
+  "property_id": "d56c478f-b854-4d6a-959f-2b6979a8832f",
+  "source": "HOST",
+  "start_date": "2027-01-13",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "340a09db-1db2-43e7-bed9-e689ca6c57e0",
+  "end_date": "2026-11-19",
+  "note": "Owner using the place",
+  "property_id": "0d892ced-c1f3-4143-93ac-ceb88ab5a799",
+  "source": "HOST",
+  "start_date": "2026-11-16",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "04273ece-d121-4c1b-98fc-0b1eed1cf073",
+  "end_date": "2026-12-17",
+  "note": "Owner using the place",
+  "property_id": "10c1de9c-6836-49ce-8d99-57fa76feacd6",
+  "source": "HOST",
+  "start_date": "2026-12-14",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "1698875d-a7bb-4caa-8d91-afe38e3ec6ee",
+  "end_date": "2027-01-14",
+  "note": "Owner using the place",
+  "property_id": "80155756-91b0-4f07-8700-3fcfdeb2d490",
+  "source": "HOST",
+  "start_date": "2027-01-10",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "d9e0aaa9-7599-43df-889b-2b65d72352ce",
+  "end_date": "2026-11-28",
+  "note": "Owner using the place",
+  "property_id": "682904ca-febf-4c56-9826-c4966ebb7a17",
+  "source": "HOST",
+  "start_date": "2026-11-21",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "c5c99369-1338-4251-b27b-b97aef13319e",
+  "end_date": "2027-01-12",
+  "note": "Owner using the place",
+  "property_id": "8f2b892b-0e48-4034-ad74-dd431a115f59",
+  "source": "HOST",
+  "start_date": "2027-01-06",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "f6c7a1c1-c9e2-4ec1-8dda-01243d24c1c1",
+  "end_date": "2026-11-16",
+  "note": "Owner using the place",
+  "property_id": "5c387c2a-1243-4838-9e5b-c68b193156f5",
+  "source": "HOST",
+  "start_date": "2026-11-14",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "1c77857a-f87a-4edb-9d5a-c3804d39f29f",
+  "end_date": "2027-01-14",
+  "note": "Owner using the place",
+  "property_id": "840d214b-3bd5-4863-b974-c90b35ba5e93",
+  "source": "HOST",
+  "start_date": "2027-01-07",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "26d93400-a433-4e4e-bfdf-77a22b5881f8",
+  "end_date": "2026-12-13",
+  "note": "Owner using the place",
+  "property_id": "4a85e443-3ba8-48d9-b4b5-5b8648a84587",
+  "source": "HOST",
+  "start_date": "2026-12-11",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "37c16995-55e4-46f0-ab8a-720715183e2c",
+  "end_date": "2026-12-09",
+  "note": "Owner using the place",
+  "property_id": "09ab99a3-658c-42ee-b1c4-6ef9db13f2ec",
+  "source": "HOST",
+  "start_date": "2026-12-05",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "63771964-2f7f-430b-a971-98e4f73f707d",
+  "end_date": "2027-01-01",
+  "note": "Owner using the place",
+  "property_id": "3756b005-8844-4c0c-accf-b130e4872e77",
+  "source": "HOST",
+  "start_date": "2026-12-30",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "7f317011-a7ee-452d-81f6-00272ced976e",
+  "end_date": "2026-12-23",
+  "note": "Owner using the place",
+  "property_id": "108abb5c-018c-4313-a139-6d49713e9035",
+  "source": "HOST",
+  "start_date": "2026-12-16",
+  "status": "BLOCKED"
+ },
+ {
+  "availability_id": "7c8f1e1a-4872-4803-9d00-3081a20c1072",
+  "end_date": "2026-11-29",
+  "note": "Owner using the place",
+  "property_id": "6507c321-f0b6-444f-aa73-30b3ecfa1700",
+  "source": "HOST",
+  "start_date": "2026-11-22",
+  "status": "BLOCKED"
+ }
+]

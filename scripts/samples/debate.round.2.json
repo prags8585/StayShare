@@ -1,0 +1,21 @@
+{
+  "entity_type": "ai_task",
+  "entity_id": "33333333-3333-4333-8333-333333333333",
+  "actor_id": "service:ai-risk",
+  "payload": {
+    "task_id": "33333333-3333-4333-8333-333333333333",
+    "agent": "risk",
+    "responses": [
+      {
+        "challenge_id": "c1",
+        "answer": "No recent complaints",
+        "evidence": []
+      }
+    ],
+    "vote": {
+      "choice": "KEEP",
+      "property_id": "88ffbd40-3b72-486d-92fa-675fa6fd0cb1",
+      "reason": "lowest risk"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "entity_type": "ai_task",
+  "entity_id": "33333333-3333-4333-8333-333333333333",
+  "actor_id": "guest:10714d51-36c5-4dac-b4d7-e28e271e3ee2",
+  "payload": {
+    "task_id": "33333333-3333-4333-8333-333333333333",
+    "guest_id": "10714d51-36c5-4dac-b4d7-e28e271e3ee2",
+    "request_text": "Two nights in San Jose for two people under $250 per night with parking and a kitchen, rating 4.5+",
+    "check_in": "2026-11-20",
+    "check_out": "2026-11-22",
+    "property_pool": "seed-v1",
+    "agent_versions": {
+      "matcher": "matcher-v1"
+    }
+  }
+}

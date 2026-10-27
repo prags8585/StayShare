@@ -1,0 +1,12 @@
+{
+  "entity_type": "metric",
+  "entity_id": "notification_latency_ms",
+  "actor_id": "guest:10714d51-36c5-4dac-b4d7-e28e271e3ee2",
+  "payload": {
+    "metric": "notification_latency_ms",
+    "value": 142,
+    "context": {
+      "channel": "user:guest:10714d51-36c5-4dac-b4d7-e28e271e3ee2"
+    }
+  }
+}

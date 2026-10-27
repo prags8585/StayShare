@@ -1,0 +1,12 @@
+{
+  "entity_type": "guest",
+  "entity_id": "10714d51-36c5-4dac-b4d7-e28e271e3ee2",
+  "actor_id": "guest:10714d51-36c5-4dac-b4d7-e28e271e3ee2",
+  "payload": {
+    "user_id": "10714d51-36c5-4dac-b4d7-e28e271e3ee2",
+    "role": "guest",
+    "changed_fields": [
+      "phone"
+    ]
+  }
+}
