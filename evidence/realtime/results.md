@@ -1,11 +1,11 @@
 | what | n | p50 ms | p95 ms | max ms |
 |---|---|---|---|---|
-| request -> second browser sees the dates (booking through Kafka and the worker) | 20 | 93.5 | 136.0 | 136.0 |
-| event produced -> frame written to the socket (server side, same VM clock) | 20 | 10.0 | 18.0 | 18.0 |
-| message send (HTTP) -> receiver's thread frame | 40 | 58.3 | 69.0 | 69.2 |
-| message event produced -> frame written (server side) | 40 | 5.0 | 8.0 | 10.0 |
+| request -> second browser sees the dates (booking through Kafka and the worker) | 20 | 329.0 | 534.5 | 534.5 |
+| event produced -> frame written to the socket (server side, same VM clock) | 20 | 42.0 | 83.0 | 83.0 |
+| message send (HTTP) -> receiver's thread frame | 40 | 99.2 | 205.5 | 423.9 |
+| message event produced -> frame written (server side) | 40 | 37.0 | 117.0 | 358.0 |
 
-Reconnect (open + resubscribe): 13.9 ms
+Reconnect (open + resubscribe): 37.5 ms
 
 | check | result |
 |---|---|

@@ -23,7 +23,7 @@ Phases 2 to 4 were implemented in one working session on `main` (not on feature 
 | **Karthik (A)** | Phase 1, Phase 6 | Phase 1 done. Phase 6 done (2026-11-29): analytics API + worker, consumer lag, trace explorer, guest / host / platform / AI dashboards, all PDF Section 9 experiments and the slide 5-6 AI comparison run with JMeter; see `docs/report/performance.md`. | Rehearse the dashboards for the demo. |
 | **Vedant (B)** | Phase 2 | Merged to main (PR #2): user + property services, search, cache, frontend pages. | Review the Phase 2 PR. Re-run `evidence/properties/bench_search.py`. Confirm cache and index numbers for the report. |
 | **Sreeram (C)** | Phase 3 | Merged to main (PR #2): booking API, worker, expiry, UI. | Run `scripts/demo_consumer_crash.sh` for the demo. |
-| **Poushali (D)** | Phase 4 | Merged to main (PR #2): messaging, review, notification, UI. | Review the Phase 4 PR. Try the pages in two real browsers (never done). |
+| **Poushali (D)** | Phase 4 | Merged to main (PR #2). Verified in real browsers (`evidence/realtime/ui_two_browsers.py`, screenshots in `evidence/realtime/ui/`); fixed personal live updates (`user:` channel name) never reaching the browser. | Phase 7: adjudicate B/C benchmark labels; rehearse a live change request. |
 | **Sanjana (E)** | Phase 5 | Built: ai-service, 6 agents, harness, live debate UI, eval scripts. See `docs/report/evaluation.md`. | Review the code and `docs/report/evaluation.md`. Optional: a second human labeler to replace the LLM / rule-completed labels. |
 
 ## 3. Done and verified
@@ -54,7 +54,7 @@ Phases 2 to 4 were implemented in one working session on `main` (not on feature 
 5. **Placeholders:** `docs/contributions.md`, `docs/original-features.md`.
 
 **Known gaps**
-- React pages for Phases 2-4 are verified by type-check and build only, not by a scripted browser test.
+- React pages for Phases 2-3 are verified by type-check and build only, not by a scripted browser test (Phase 4 pages now have one).
 - User and property consumers run inside their API processes (the compose file has no worker for them).
 - One slow booking (about 1.2 s) appeared in one real-time run and was not investigated.
 

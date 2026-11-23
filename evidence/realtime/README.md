@@ -28,15 +28,15 @@ row lock (`REJECTED`, reason `DATE_CONFLICT`; Phase 3 evidence `evidence/booking
 
 | measure | p50 | p95 |
 |---|---|---|
-| booking request sent -> other browser has the frame (HTTP, Kafka, worker, DB, Kafka, push) | 94 ms | 136 ms |
-| `booking.pending` produced -> frame written to the socket (server side) | 10 ms | 18 ms |
-| message send (HTTP) -> receiver's frame | 58 ms | 69 ms |
-| `message.sent` produced -> frame written (server side) | 5 ms | 8 ms |
+| booking request sent -> other browser has the frame (HTTP, Kafka, worker, DB, Kafka, push) | 329 ms | 535 ms |
+| `booking.pending` produced -> frame written to the socket (server side) | 42 ms | 83 ms |
+| message send (HTTP) -> receiver's frame | 99 ms | 206 ms |
+| `message.sent` produced -> frame written (server side) | 37 ms | 117 ms |
 
-Numbers are from the last run (`results.md`). A first run of the same script had one slow booking (1173 ms, the p95 of
-that run with 20 samples) and otherwise the same medians (88 ms and 59 ms); it was not investigated, so treat the tail as
-"usually under 150 ms, occasionally about 1 s". The server-side rows use event timestamps from containers in the same VM,
-so they have no clock skew; the other rows use one clock (the test machine).
+Numbers are from the last run (`results.md`, Windows laptop, Docker Desktop, the whole stack of 23 containers running).
+An earlier run on a faster machine gave 94 ms / 136 ms for the booking row and 58 ms / 69 ms for messages, so most of the
+difference is the machine, not the code. The server-side rows use event timestamps from containers in the same VM, so
+they have no clock skew; the other rows use one clock (the test machine).
 The browsers' own `ui.metrics notification_latency_ms` reports go to analytics-service (Phase 6, not built yet).
 
 **Duplicates.** The same `Idempotency-Key` sent 3 times: 1 message stored, 1 frame on the thread, 1 on the user channel.
@@ -48,8 +48,24 @@ A `/reviews/create` retried 3 times: 1 document, 1 `review.created` notification
 
 **Privacy.** A guest outside a thread gets `403` from `/messages/list` and `FORBIDDEN` when subscribing to `thread:<id>`.
 
-## Not covered by this script
+## The same thing in real browsers (`ui_two_browsers.py`, screenshots in `ui/`)
 
-The React pages (inbox, thread, review form, live toast and badge) are covered by `tsc` and the production build, not by a
-scripted browser run. `docs/api/notifications.md` describes the protocol; `services/notification/tests` has 20 unit tests
-and 12 real-WebSocket tests.
+Four separate Chromium sessions drive the React pages through the gateway: guest1 watches the property, guest2 books,
+guest3 has its live connection cut and submits the same dates, host11 answers a message and approves. Results in
+`ui/results.txt`: guest1's calendar strikes out the nights and its button turns off about 1.1 s after guest2 clicks
+(click, HTTP, Kafka, worker, push, then the page re-fetches availability and redraws), with no reload; guest3 is refused
+with "Those dates were just taken by another booking. Pick other dates."; the host sees the message without a refresh;
+guest2 gets a live "Booking confirmed" toast when the host approves.
+
+This run found two bugs that the type-check and build could not:
+
+- `ThreadPage` crashed ("destroy is not a function") in current Chrome: an effect returned the value of
+  `scrollIntoView()`, which is now a Promise, and React called it as a cleanup. Fixed with a block body (landed on main in #3).
+- Personal live updates never reached the browser. Pages subscribe to `user:<JWT sub>` = `user:guest:<uuid>`, the server
+  routed to `user:<uuid>` and refused the other name. Toasts, the live inbox, live host reservations and review alerts
+  were all silent (booking status still looked live only because `BookingForm` also polls). notification-service now
+  accepts `user:guest:<uuid>` / `user:host:<uuid>` as names of your own channel and pushes to them
+  (`services/notification/tests/test_ws.py` covers it, including that nobody can use an alias of another id).
+
+`docs/api/notifications.md` describes the protocol; `services/notification/tests` has 20 unit tests and 18
+real-WebSocket tests.
