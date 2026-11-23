@@ -1,0 +1,71 @@
+
+== Setup: a host with a property, and a fresh guest
+property 40a81535-0a59-48f7-8c62-450cd8b9f01f
+
+== CASE A: stop the worker, send a booking request
+{"reservation_id":"e5f311aa-223a-5676-bd58-75c75c265b2a","status":"PROCESSING","trace_id":"35dc7a9e-dfb4-755b-bd36-7af0aa62db4a"}
+-- consumer group (LAG should be 1, nobody is consuming):
+GROUP           TOPIC             PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+booking-worker  booking.requested 0          9               9               0               -               -               -
+booking-worker  booking.requested 2          11              12              1               -               -               -
+booking-worker  booking.requested 1          27              27              0               -               -               -
+-- reservation rows for e5f311aa-223a-5676-bd58-75c75c265b2a (expected 0):
+count = 0
+-- /bookings/get answers PROCESSING from Redis:
+{"reservation_id":"e5f311aa-223a-5676-bd58-75c75c265b2a","status":"PROCESSING"}
+
+== CASE A: start the worker again
+-- consumer group (LAG 0):
+GROUP           TOPIC             PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                         HOST            CLIENT-ID
+booking-worker  booking.requested 0          9               9               0               booking-worker-d3c368e8-23cf-47fe-8ad7-9a3bbdfcf7f1 /172.28.0.8     booking-worker
+booking-worker  booking.requested 2          12              12              0               booking-worker-d3c368e8-23cf-47fe-8ad7-9a3bbdfcf7f1 /172.28.0.8     booking-worker
+booking-worker  booking.requested 1          27              27              0               booking-worker-d3c368e8-23cf-47fe-8ad7-9a3bbdfcf7f1 /172.28.0.8     booking-worker
+-- reservation (exactly one):
++--------------------------------------+---------+---------+
+| reservation_id                       | status  | version |
++--------------------------------------+---------+---------+
+| e5f311aa-223a-5676-bd58-75c75c265b2a | PENDING |       1 |
++--------------------------------------+---------+---------+
+-- trace 35dc7a9e-dfb4-755b-bd36-7af0aa62db4a end to end: request -> queue -> worker -> database
+
+== CASE B: run a worker that dies AFTER the DB commit and BEFORE the offset commit (CRASH_AFTER_COMMIT=1)
+{"reservation_id":"e44a91cb-d148-5f99-b5bf-0356d158197d","status":"PROCESSING","trace_id":"6a539245-6ff2-266f-2696-1ff27c25570d"}
+-- crash worker state:
+exited exit code 137
+-- reservation row (committed before the crash):
++--------------------------------------+---------+---------+
+| reservation_id                       | status  | version |
++--------------------------------------+---------+---------+
+| e44a91cb-d148-5f99-b5bf-0356d158197d | PENDING |       1 |
++--------------------------------------+---------+---------+
+-- processed_events (written in the SAME transaction):
++----------------+-----------------+---------+
+| consumer_group | idempotency_key | result  |
++----------------+-----------------+---------+
+| booking-worker | demo-B-16091    | PENDING |
++----------------+-----------------+---------+
+-- booking.pending events for this reservation (expected 0: nobody was notified): 0
+-- consumer group (LAG stays 1: the offset was never committed):
+GROUP           TOPIC             PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+booking-worker  booking.requested 0          9               9               0               -               -               -
+booking-worker  booking.requested 2          12              13              1               -               -               -
+booking-worker  booking.requested 1          27              27              0               -               -               -
+
+== CASE B: restart the worker (without the crash flag): Kafka redelivers the message
+-- consumer group (LAG 0):
+GROUP           TOPIC             PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                         HOST            CLIENT-ID
+booking-worker  booking.requested 0          9               9               0               booking-worker-a82ab37f-84e7-4546-9ba7-48e8f88ecaec /172.28.0.8     booking-worker
+booking-worker  booking.requested 2          13              13              0               booking-worker-a82ab37f-84e7-4546-9ba7-48e8f88ecaec /172.28.0.8     booking-worker
+booking-worker  booking.requested 1          27              27              0               booking-worker-a82ab37f-84e7-4546-9ba7-48e8f88ecaec /172.28.0.8     booking-worker
+-- reservations with this id (expected exactly 1, no duplicate):
+count = 1
++--------------------------------------+---------+---------+
+| reservation_id                       | status  | version |
++--------------------------------------+---------+---------+
+| e44a91cb-d148-5f99-b5bf-0356d158197d | PENDING |       1 |
++--------------------------------------+---------+---------+
+-- booking.pending events for it (expected 1: re-published from the stored outcome): 1
+-- worker log:
+booking-worker-1  | 2026-11-17 10:50:37,717 INFO booking-worker trace=6a539245-6ff2-266f-2696-1ff27c25570d booking-worker: reservation e44a91cb-d148-5f99-b5bf-0356d158197d -> PENDING (redelivery: outcome re-published)
+
+== DONE: no lost reservation, no duplicate reservation, no lost notification

@@ -1,0 +1,83 @@
+{
+  "scale_extra_rows": 20000,
+  "requests": 600,
+  "concurrency": 16,
+  "runs": {
+    "mysql | cache ON | idx_prop_search on": {
+      "requests": 600,
+      "errors": 0,
+      "p50_ms": 128.8,
+      "p95_ms": 352.0,
+      "p99_ms": 462.0,
+      "mean_ms": 158.6,
+      "throughput_rps": 96.8,
+      "x_cache": {
+        "HIT": 600
+      }
+    },
+    "mongo | cache ON | idx_prop_search on": {
+      "requests": 600,
+      "errors": 0,
+      "p50_ms": 132.6,
+      "p95_ms": 374.9,
+      "p99_ms": 553.3,
+      "mean_ms": 163.9,
+      "throughput_rps": 94.1,
+      "x_cache": {
+        "HIT": 600
+      }
+    },
+    "mysql | cache DOWN | idx_prop_search on": {
+      "requests": 600,
+      "errors": 0,
+      "p50_ms": 458.5,
+      "p95_ms": 980.1,
+      "p99_ms": 1396.5,
+      "mean_ms": 504.3,
+      "throughput_rps": 31.0,
+      "x_cache": {
+        "BYPASS": 600
+      }
+    },
+    "mysql | cache OFF | idx_prop_search on": {
+      "requests": 600,
+      "errors": 0,
+      "p50_ms": 462.6,
+      "p95_ms": 1007.7,
+      "p99_ms": 1257.9,
+      "mean_ms": 515.7,
+      "throughput_rps": 30.8,
+      "x_cache": {
+        "BYPASS": 600
+      }
+    },
+    "mysql | cache OFF | idx_prop_search OFF": {
+      "requests": 600,
+      "errors": 0,
+      "p50_ms": 691.2,
+      "p95_ms": 1414.4,
+      "p99_ms": 1766.0,
+      "mean_ms": 746.4,
+      "throughput_rps": 21.3,
+      "x_cache": {
+        "BYPASS": 600
+      }
+    },
+    "mongo | cache OFF | idx_prop_search on": {
+      "requests": 600,
+      "errors": 0,
+      "p50_ms": 424.6,
+      "p95_ms": 861.6,
+      "p99_ms": 1120.2,
+      "mean_ms": 464.9,
+      "throughput_rps": 34.2,
+      "x_cache": {
+        "BYPASS": 600
+      }
+    }
+  },
+  "explain": {
+    "index on": "type=range key=idx_prop_search rows~1408",
+    "index OFF": "type=ALL key=None rows~18868"
+  }
+}

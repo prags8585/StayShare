@@ -1,0 +1,35 @@
+-- 3 guests request the same property and dates at the same time. The API pre-check turned one away with a fast 409 (never queued); of the two queued, the worker accepted one and rejected the other; the host then approved the winner
+
+-- reservations (a loser that got past the API pre-check is kept as REJECTED with the reason: audit trail)
++----------+-----------+------------+------------+-------------+---------+----------+------------------------------------------------------+----------+
+| id       | status    | check_in   | check_out  | total_price | version | has_hold | reason                                               | trace    |
++----------+-----------+------------+------------+-------------+---------+----------+------------------------------------------------------+----------+
+| 80f36aa9 | CONFIRMED | 2029-01-25 | 2029-01-28 |      535.00 |       2 |        1 | NULL                                                 | 0b3c506c |
+| 0cc34240 | REJECTED  | 2029-01-25 | 2029-01-28 |      535.00 |       1 |        0 | Dates 2029-01-25..2029-01-28 are no longer available | 022cc48d |
++----------+-----------+------------+------------+-------------+---------+----------+------------------------------------------------------+----------+
+
+-- reservation_status_history
++----------+-------------+-----------+----------------+---------------+----------+
+| id       | from_status | to_status | actor          | reason        | trace    |
++----------+-------------+-----------+----------------+---------------+----------+
+| 0cc34240 | NULL        | REJECTED  | guest:1fa1255c | DATE_CONFLICT | 022cc48d |
+| 80f36aa9 | NULL        | PENDING   | guest:1e1247b5 | NULL          | 0b3c506c |
+| 80f36aa9 | PENDING     | CONFIRMED | host:27cd8130- | NULL          | 9073867d |
++----------+-------------+-----------+----------------+---------------+----------+
+
+-- processed_events: consumer dedupe row, written in the SAME transaction as the reservation
++----------------+-----------------+------------------------+
+| consumer_group | idempotency_key | result                 |
++----------------+-----------------+------------------------+
+| booking-worker | dump-1-2adfc6   | PENDING                |
+| booking-worker | dump-0-3bf330   | REJECTED:DATE_CONFLICT |
++----------------+-----------------+------------------------+
+
+-- http_idempotency: stored replies for repeated Idempotency-Keys
++-------------------+---------------------+-----------------+
+| endpoint          | idempotency_key     | response_status |
++-------------------+---------------------+-----------------+
+| /bookings/request | dump-1-2adfc6       |             202 |
+| /bookings/request | dump-0-3bf330       |             202 |
+| /bookings/approve | dump-approve-9a4b9d |             200 |
++-------------------+---------------------+-----------------+

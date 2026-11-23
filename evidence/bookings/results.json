@@ -1,0 +1,32 @@
+{
+  "1 worker(s)": {
+    "requests": 300,
+    "accepted": 300,
+    "errors": 0,
+    "rows_created": 300,
+    "ack_p50_ms": 807.8,
+    "ack_p95_ms": 1266.2,
+    "ack_p99_ms": 1376.9,
+    "e2e_p50_ms": 7946.0,
+    "e2e_p95_ms": 11126.8,
+    "e2e_p99_ms": 11597.3,
+    "e2e_mean_ms": 7855.6,
+    "drain_seconds": 18.25,
+    "throughput_per_s": 16.4
+  },
+  "3 worker(s)": {
+    "requests": 300,
+    "accepted": 300,
+    "errors": 0,
+    "rows_created": 300,
+    "ack_p50_ms": 993.2,
+    "ack_p95_ms": 1586.0,
+    "ack_p99_ms": 1727.2,
+    "e2e_p50_ms": 6073.0,
+    "e2e_p95_ms": 10169.5,
+    "e2e_p99_ms": 10195.8,
+    "e2e_mean_ms": 5963.3,
+    "drain_seconds": 12.32,
+    "throughput_per_s": 24.4
+  }
+}

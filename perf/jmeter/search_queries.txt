@@ -1,0 +1,24 @@
+{"city":"Santa Cruz","guests":5,"min_price":100,"max_price":450,"amenities":["ev_charger","gym","washer"],"sort":"price_desc","page_size":20}
+{"city":"Los Angeles","guests":4,"min_price":150,"max_price":700,"amenities":["kitchen"],"sort":"relevance","page_size":20}
+{"city":"Oakland","guests":2,"min_price":60,"max_price":700,"amenities":["gym","pet_friendly","wifi"],"sort":"relevance","page_size":20}
+{"city":"Santa Cruz","guests":6,"min_price":150,"max_price":700,"amenities":["gym","parking","wifi"],"sort":"price_asc","page_size":20}
+{"city":"San Jose","guests":1,"min_price":60,"max_price":300,"amenities":["pool","tv","wifi"],"sort":"rating","page_size":20}
+{"city":"Santa Cruz","guests":5,"min_price":60,"max_price":700,"amenities":["pet_friendly"],"sort":"rating","page_size":20}
+{"city":"Santa Cruz","guests":1,"min_price":150,"max_price":300,"amenities":["dryer","pet_friendly"],"sort":"relevance","page_size":20}
+{"city":"Los Angeles","guests":1,"min_price":150,"max_price":450,"amenities":["tv","washer"],"sort":"rating","page_size":20}
+{"city":"San Jose","guests":1,"min_price":150,"max_price":300,"amenities":["ev_charger","kitchen"],"sort":"rating","page_size":20}
+{"city":"Santa Cruz","guests":1,"min_price":60,"max_price":700,"amenities":["washer"],"sort":"price_desc","page_size":20}
+{"city":"San Jose","guests":4,"min_price":100,"max_price":700,"amenities":["heating","kitchen"],"sort":"price_desc","page_size":20}
+{"city":"San Diego","guests":3,"min_price":100,"max_price":300,"amenities":["air_conditioning","wifi"],"sort":"relevance","page_size":20}
+{"city":"San Jose","guests":2,"min_price":60,"max_price":700,"amenities":["wifi"],"sort":"price_asc","page_size":20}
+{"city":"Santa Cruz","guests":4,"min_price":60,"max_price":700,"amenities":["hot_tub","pool","washer"],"sort":"price_desc","page_size":20}
+{"city":"San Diego","guests":2,"min_price":100,"max_price":700,"amenities":["heating","kitchen"],"sort":"relevance","page_size":20}
+{"city":"San Francisco","guests":1,"min_price":100,"max_price":700,"amenities":["self_check_in","wifi"],"sort":"price_desc","page_size":20}
+{"city":"San Francisco","guests":4,"min_price":150,"max_price":700,"amenities":["kitchen","parking","wifi"],"sort":"price_desc","page_size":20}
+{"city":"Santa Cruz","guests":3,"min_price":60,"max_price":700,"amenities":["dryer","ev_charger"],"sort":"relevance","page_size":20}
+{"city":"San Jose","guests":1,"min_price":60,"max_price":300,"amenities":["pet_friendly","washer","wifi"],"sort":"rating","page_size":20}
+{"city":"Oakland","guests":5,"min_price":100,"max_price":300,"amenities":["ev_charger","gym","pool"],"sort":"price_desc","page_size":20}
+{"city":"Santa Cruz","guests":2,"min_price":150,"max_price":300,"amenities":["self_check_in","washer"],"sort":"price_desc","page_size":20}
+{"city":"San Diego","guests":2,"min_price":60,"max_price":700,"amenities":["hot_tub","pet_friendly","washer"],"sort":"relevance","page_size":20}
+{"city":"Santa Cruz","guests":5,"min_price":60,"max_price":450,"amenities":["kitchen"],"sort":"price_asc","page_size":20}
+{"city":"San Jose","guests":5,"min_price":100,"max_price":300,"amenities":["dryer","heating","workspace"],"sort":"relevance","page_size":20}

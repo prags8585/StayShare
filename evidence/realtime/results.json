@@ -1,0 +1,87 @@
+{
+  "checks": {
+    "watcher_saw_dates_without_refresh": true,
+    "property_channel_hides_who_and_price": true,
+    "availability_lists_booked_dates": true,
+    "stale_submit_rejected_409_with_message": true,
+    "duplicate_send_one_message_stored": true,
+    "duplicate_send_one_notification": true,
+    "outsider_cannot_read_thread": true,
+    "outsider_cannot_listen_to_thread": true,
+    "duplicate_review_create_one_document": true,
+    "duplicate_review_create_one_notification": true,
+    "second_review_409": true,
+    "non_guest_403": true,
+    "rating_6_is_400": true,
+    "rating_updater_applied_review_once": true,
+    "host_can_respond": true,
+    "no_replay_of_old_events_on_reconnect": true,
+    "state_refetch_shows_missed_booking": true,
+    "pushes_resume_after_reconnect": true
+  },
+  "stale_submit": {
+    "status": 409,
+    "message": "Dates 2029-05-10..2029-05-13 are no longer available"
+  },
+  "booking_to_watcher_ms": {
+    "n": 20,
+    "p50_ms": 93.5,
+    "p95_ms": 136.0,
+    "max_ms": 136.0,
+    "mean_ms": 91.9
+  },
+  "server_event_to_push_ms": {
+    "n": 20,
+    "p50_ms": 10.0,
+    "p95_ms": 18.0,
+    "max_ms": 18.0,
+    "mean_ms": 10.2
+  },
+  "message_send_to_receiver_ms": {
+    "n": 40,
+    "p50_ms": 58.3,
+    "p95_ms": 69.0,
+    "max_ms": 69.2,
+    "mean_ms": 58.5
+  },
+  "message_event_to_push_ms": {
+    "n": 40,
+    "p50_ms": 5.0,
+    "p95_ms": 8.0,
+    "max_ms": 10.0,
+    "mean_ms": 5.0
+  },
+  "duplicate_message": {
+    "sends": 3,
+    "stored": 1,
+    "thread_frames": 1,
+    "user_frames": 1
+  },
+  "review": {
+    "create_status_codes": [
+      201,
+      201,
+      201
+    ],
+    "review_notifications": 1
+  },
+  "reconnect_ms": 13.9,
+  "notification_service_stats": {
+    "uptime_s": 372,
+    "connections": 4,
+    "connections_total": 10,
+    "channels": 6,
+    "events_received": 837,
+    "events_stale_skipped": 709,
+    "pushes": 296,
+    "push_errors": 0,
+    "latency_ms": {
+      "samples": 296,
+      "p50": 6.3,
+      "p95": 18.1,
+      "p99": 59.3,
+      "max": 60.2
+    }
+  },
+  "all_checks_passed": true
+}
