@@ -70,6 +70,25 @@ def routes_for(event_type: str, payload: dict[str, Any]) -> list[tuple[str, dict
     return out
 
 
+ROLE_PREFIXES = ("guest", "host")
+
+
+def user_aliases(channel: str) -> list[str]:
+    """Personal events are routed to user:<uuid>. The browser names its own channel after the JWT `sub`, which is
+    the full actor id (user:guest:<uuid>), so a push also goes to those names. Only the owner can subscribe to
+    them (see routes.can_subscribe), and ids are UUIDs, so this never reaches anyone else."""
+    kind, _, ident = channel.partition(":")
+    if kind != "user" or ":" in ident:
+        return []
+    return [f"user:{role}:{ident}" for role in ROLE_PREFIXES]
+
+
+def own_user_channel(ident: str, actor_id: str) -> bool:
+    """`ident` of a user:<ident> channel names this actor: '<uuid>', 'guest:<uuid>' or 'host:<uuid>'."""
+    prefix, _, rest = ident.rpartition(":")
+    return rest == actor_id and prefix in ("", *ROLE_PREFIXES)
+
+
 def parse_channel(channel: str) -> tuple[str, str] | None:
     kind, _, ident = channel.partition(":")
     if kind in ("user", "property", "thread") and 0 < len(ident) <= 64:
@@ -237,7 +256,8 @@ class Hub:
         """Route one Kafka event to its channels (main.md 8.5)."""
         total = 0
         for channel, payload in routes_for(event.event_type, event.payload):
-            total += await self.push(channel, event, payload)
+            for name in (channel, *user_aliases(channel)):
+                total += await self.push(name, event, payload)
         return total
 
 

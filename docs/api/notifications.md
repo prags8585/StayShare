@@ -22,6 +22,11 @@ Anything else gets `{"type": "error", "code": "VALIDATION_ERROR" | "FORBIDDEN" |
 connection stays open. Rules: `property:<id>` is open to any logged-in user; `thread:<id>` only to the two participants
 (checked in Mongo; unknown thread = `FORBIDDEN`); `user:<id>` only your own. At most 100 channels per connection.
 
+Your own user channel has two accepted names: `user:<uuid>` (the routing name, auto-subscribed) and `user:<actor_id>`
+(`user:guest:<uuid>` / `user:host:<uuid>`, the JWT `sub`, which is what `frontend/src/shared/ws.ts` callers use). A
+personal event is pushed under every name you subscribed to, so the frame's `channel` always matches what you asked for.
+Asking for an alias of somebody else's id is `FORBIDDEN`.
+
 ## Server to client
 
 A **push** (always has `channel`):
