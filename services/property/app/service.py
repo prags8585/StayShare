@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from datetime import timedelta
 from typing import Any
 
 from app import cache, dal, events
@@ -99,12 +100,58 @@ async def search(actor: Actor, req: SearchRequest) -> tuple[dict[str, Any], str]
     if slot.state == "HIT":
         return slot.payload, "HIT"
 
-    q = req.model_dump()
     statuses = ["ACTIVE", "INACTIVE"] if own else ["ACTIVE"]
     engine = dal.search_mongo if req.strategy == "mongo" else dal.search_mysql
-    items, total = await engine(q, statuses)
+    if req.flexible_days:
+        items, total = await _search_flexible(engine, req, statuses)
+    else:
+        q = req.model_dump()
+        items, total = await engine(q, statuses)
     payload = {"items": items, "total": total, "page": req.page, "page_size": req.page_size}
     return payload, await cache.search_store(slot, payload)
+
+
+def _shift_order(days: int) -> list[int]:
+    """Nearest dates first; prefer an earlier stay when two shifts are equally close."""
+    return [0, *(shift for distance in range(1, days + 1) for shift in (-distance, distance))]
+
+
+async def _search_flexible(engine, req: SearchRequest, statuses: list[str]) -> tuple[list[dict[str, Any]], int]:
+    """Return each property once at its nearest available date window.
+
+    Search engines already implement availability and ordering correctly.  Reusing
+    them for the seven possible windows keeps MySQL and Mongo semantics identical.
+    Results are grouped by date distance (exact, -1, +1, ...) and retain the
+    selected engine's ordering inside each group.  Aggregation happens before
+    pagination so totals and page boundaries remain stable.
+    """
+    assert req.check_in is not None and req.check_out is not None
+    found: dict[str, dict[str, Any]] = {}
+
+    for shift in _shift_order(req.flexible_days):
+        check_in = req.check_in + timedelta(days=shift)
+        check_out = req.check_out + timedelta(days=shift)
+        page = 1
+        while True:
+            q = req.model_dump()
+            q.update(check_in=check_in, check_out=check_out, flexible_days=0, page=page, page_size=50)
+            rows, total = await engine(q, statuses)
+            for row in rows:
+                pid = row["property_id"]
+                if pid not in found:
+                    found[pid] = {
+                        **row,
+                        "available_check_in": check_in,
+                        "available_check_out": check_out,
+                        "date_shift_days": shift,
+                    }
+            if page * 50 >= total:
+                break
+            page += 1
+
+    all_items = list(found.values())
+    start = (req.page - 1) * req.page_size
+    return all_items[start:start + req.page_size], len(all_items)
 
 
 async def set_saved(actor: Actor, pid: str, saved: bool) -> bool:

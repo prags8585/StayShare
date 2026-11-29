@@ -128,12 +128,18 @@ class PropertySummary(BaseModel):
     review_count: int
     amenities: list[str]
     status: str = "ACTIVE"
+    # Present only for a flexible-date search.  The requested dates stay in the
+    # request; these fields say which nearby window is actually available.
+    available_check_in: date | None = None
+    available_check_out: date | None = None
+    date_shift_days: int | None = None
 
 
 class SearchRequest(BaseModel):
     city: str | None = Field(default=None, max_length=100)
     check_in: date | None = None
     check_out: date | None = None
+    flexible_days: int = Field(default=0, ge=0, le=3)
     guests: int | None = Field(default=None, ge=1, le=50)
     min_price: float | None = Field(default=None, ge=0)
     max_price: float | None = Field(default=None, ge=0)
@@ -155,6 +161,8 @@ class SearchRequest(BaseModel):
             raise ValueError("check_in and check_out must be given together")
         if self.check_in and self.check_out and self.check_out <= self.check_in:
             raise ValueError("check_out must be after check_in")
+        if self.flexible_days and not (self.check_in and self.check_out):
+            raise ValueError("flexible_days requires check_in and check_out")
         if self.min_price is not None and self.max_price is not None and self.min_price > self.max_price:
             raise ValueError("min_price must not exceed max_price")
         return self

@@ -22,6 +22,9 @@ export interface PropertySummary {
   review_count: number;
   amenities: string[];
   status: string;
+  available_check_in?: ISODate | null;
+  available_check_out?: ISODate | null;
+  date_shift_days?: number | null;
 }
 
 export interface HostSummary {
@@ -38,6 +41,7 @@ export interface SearchBody {
   city?: string;
   check_in?: ISODate;
   check_out?: ISODate;
+  flexible_days?: number;
   guests?: number;
   min_price?: number;
   max_price?: number;

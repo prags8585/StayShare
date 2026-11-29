@@ -79,6 +79,7 @@ All fields optional (an empty body lists everything ACTIVE):
 |---|---|
 | `city` | exact, case-insensitive |
 | `check_in`, `check_out` | both or neither; `check_out > check_in`. Excludes properties with a `PENDING`/`CONFIRMED` reservation or a `BLOCKED` block overlapping the range (`existing.start < new.end AND new.start < existing.end`) |
+| `flexible_days` | optional `0..3`, default `0`; requires both dates. Tries the exact window then nearby windows (`-1`, `+1`, ...). Each property appears once at its nearest opening and includes `available_check_in`, `available_check_out`, and `date_shift_days` |
 | `guests` | `capacity >= guests` |
 | `min_price`, `max_price` | nightly price, inclusive |
 | `property_types[]` | any of |
