@@ -1,0 +1,25 @@
+{
+ "machine": {
+  "os": "macOS-15.7.4-arm64-arm-64bit",
+  "cpu": "Apple M4",
+  "cores": "10",
+  "memory_gb": 16.0,
+  "docker": "10 CPUs, 12528967680 bytes",
+  "jmeter": "5.6.3",
+  "date": "2026-11-29T01:04:22+00:00"
+ },
+ "experiment": "booking-worker stopped under load, then restarted",
+ "note": "recovery time includes container start and Kafka group rejoin",
+ "rows": [
+  {
+   "requests_while_down": 50,
+   "stored_while_down": 0,
+   "recovery_s_from_restart": 29.36,
+   "stored_after": 50,
+   "duplicates": 0,
+   "lost": 0,
+   "double_bookings": 0,
+   "dlq_added": 6
+  }
+ ]
+}

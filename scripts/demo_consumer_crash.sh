@@ -55,9 +55,11 @@ GUEST=$(token "$EMAIL" guest)
 PID=$(curl -s -X POST "$GW/properties/create" -H "authorization: Bearer $HOST" -H 'content-type: application/json' \
   -d '{"title":"DEMO crash test home","property_type":"HOUSE","city":"San Jose","capacity":4,"nightly_price":100}' | field property_id)
 echo "property $PID"
+days_ahead() { # YYYY-MM-DD n days from today; GNU date (Linux, Git Bash) or BSD date (macOS)
+  date -d "+$1 days" +%F 2>/dev/null || date -v "+$1d" +%F; }
 book() { # book <idempotency-key> <days-ahead>
   curl -s -X POST "$GW/bookings/request" -H "authorization: Bearer $GUEST" -H 'content-type: application/json' \
-    -H "Idempotency-Key: $1" -d "{\"property_id\":\"$PID\",\"check_in\":\"$(date -d "+$2 days" +%F)\",\"check_out\":\"$(date -d "+$(( $2 + 2 )) days" +%F)\",\"guest_count\":2}"; }
+    -H "Idempotency-Key: $1" -d "{\"property_id\":\"$PID\",\"check_in\":\"$(days_ahead "$2")\",\"check_out\":\"$(days_ahead $(( $2 + 2 )))\",\"guest_count\":2}"; }
 wait_for 60 "an idle consumer group" no_lag
 
 # ----------------------------------------------------------------------------------------------- Case A

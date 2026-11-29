@@ -1,0 +1,38 @@
+{
+ "machine": {
+  "os": "macOS-15.7.4-arm64-arm-64bit",
+  "cpu": "Apple M4",
+  "cores": "10",
+  "memory_gb": 16.0,
+  "docker": "10 CPUs, 12528967680 bytes",
+  "jmeter": "5.6.3",
+  "date": "2026-11-29T01:02:22+00:00"
+ },
+ "experiment": "search latency with/without idx_prop_search",
+ "threads": 50,
+ "cache": "off",
+ "rows": [
+  {
+   "index": "on",
+   "explain": "type=range key=idx_prop_search rows~1408",
+   "requests": 2000,
+   "throughput_rps": 112.3,
+   "avg_ms": 402.2,
+   "p50_ms": 388.0,
+   "p95_ms": 674.0,
+   "p99_ms": 803.0,
+   "error_rate": 0.0
+  },
+  {
+   "index": "off",
+   "explain": "type=ALL key=None rows~21638",
+   "requests": 2000,
+   "throughput_rps": 99.6,
+   "avg_ms": 445.8,
+   "p50_ms": 439.0,
+   "p95_ms": 727.0,
+   "p99_ms": 872.0,
+   "error_rate": 0.0
+  }
+ ]
+}

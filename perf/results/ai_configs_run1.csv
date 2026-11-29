@@ -1,0 +1,5 @@
+mode,label,users,duration_s,requests,completed,throughput_per_min,avg_ms,p50_ms,p95_ms,error_rate,errors,llm_calls,llm_calls_per_request,llm_failed_or_timed_out,parse_cache_hit_rate,explain_calls,small_model_calls,frontier_model_calls,cost_units,cost_units_per_completed,llm_ms_total,started
+B,B: baseline (sync),100,180,400,400,133.33,54995.0,55054.0,55906.0,0.0,{},800,2.0,792,0.0,400,0,800,8000,20.0,21951095,2026-11-29T01:10:25+00:00
+S,B+S: + semantic cache,100,180,407,407,135.67,52255.0,55072.0,55859.0,0.0,{},776,1.907,768,0.093,407,0,776,7760,19.07,21217234,2026-11-29T01:14:17+00:00
+K,B+S+K: + Kafka agents,100,180,300,10,3.33,61729.0,62656.0,96499.0,0.967,{'TIMED_OUT': 290},45,0.15,8,0.88,9,0,45,450,45.0,940213,2026-11-29T01:18:47+00:00
+KR,B+S+K+R: + model routing,100,180,300,0,0.0,,,,1.0,{'TIMED_OUT': 300},0,0.0,0,1.0,0,0,0,0,,0,2026-11-29T01:24:10+00:00

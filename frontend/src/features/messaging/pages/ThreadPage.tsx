@@ -38,7 +38,11 @@ export default function ThreadPage() {
     if (!session || !last || last.sender_id === session.id) return;
     markRead(threadId, last.message_id).then(() => qc.invalidateQueries({ queryKey: ["threads"] })).catch(() => undefined);
   }, [last?.message_id, session?.id, threadId]); // eslint-disable-line react-hooks/exhaustive-deps
-  useEffect(() => bottom.current?.scrollIntoView({ block: "end" }), [last?.message_id]);
+  // Block body on purpose: newer Chrome returns a Promise from scrollIntoView, and an effect may only return a cleanup
+  // function, so an expression body made React call the Promise on unmount ("destroy is not a function").
+  useEffect(() => {
+    bottom.current?.scrollIntoView({ block: "end" });
+  }, [last?.message_id]);
 
   const send = useMutation({
     mutationFn: async (body: string) => {

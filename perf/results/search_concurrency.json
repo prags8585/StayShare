@@ -1,0 +1,105 @@
+{
+ "machine": {
+  "os": "macOS-15.7.4-arm64-arm-64bit",
+  "cpu": "Apple M4",
+  "cores": "10",
+  "memory_gb": 16.0,
+  "docker": "10 CPUs, 12528967680 bytes",
+  "jmeter": "5.6.3",
+  "date": "2026-11-29T01:01:15+00:00"
+ },
+ "experiment": "property search vs concurrency",
+ "dataset": "20,240 properties",
+ "plan": "perf/jmeter/search_cache.jmx",
+ "queries": 24,
+ "rows": [
+  {
+   "cache": "on",
+   "threads": 10,
+   "requests": 2000,
+   "throughput_rps": 984.7,
+   "avg_ms": 6.7,
+   "p50_ms": 7.0,
+   "p95_ms": 10.0,
+   "p99_ms": 12.0,
+   "error_rate": 0.0
+  },
+  {
+   "cache": "on",
+   "threads": 50,
+   "requests": 2000,
+   "throughput_rps": 953.7,
+   "avg_ms": 8.8,
+   "p50_ms": 8.0,
+   "p95_ms": 15.0,
+   "p99_ms": 18.0,
+   "error_rate": 0.0
+  },
+  {
+   "cache": "on",
+   "threads": 100,
+   "requests": 2000,
+   "throughput_rps": 402.0,
+   "avg_ms": 2.7,
+   "p50_ms": 2.0,
+   "p95_ms": 7.0,
+   "p99_ms": 10.0,
+   "error_rate": 0.0
+  },
+  {
+   "cache": "on",
+   "threads": 200,
+   "requests": 2000,
+   "throughput_rps": 200.7,
+   "avg_ms": 3.1,
+   "p50_ms": 2.0,
+   "p95_ms": 6.0,
+   "p99_ms": 17.0,
+   "error_rate": 0.0
+  },
+  {
+   "cache": "off",
+   "threads": 10,
+   "requests": 2000,
+   "throughput_rps": 140.9,
+   "avg_ms": 66.7,
+   "p50_ms": 64.0,
+   "p95_ms": 112.0,
+   "p99_ms": 143.0,
+   "error_rate": 0.0
+  },
+  {
+   "cache": "off",
+   "threads": 50,
+   "requests": 2000,
+   "throughput_rps": 138.5,
+   "avg_ms": 308.7,
+   "p50_ms": 302.0,
+   "p95_ms": 510.0,
+   "p99_ms": 626.0,
+   "error_rate": 0.0
+  },
+  {
+   "cache": "off",
+   "threads": 100,
+   "requests": 2000,
+   "throughput_rps": 139.4,
+   "avg_ms": 480.1,
+   "p50_ms": 496.0,
+   "p95_ms": 826.0,
+   "p99_ms": 1014.0,
+   "error_rate": 0.0
+  },
+  {
+   "cache": "off",
+   "threads": 200,
+   "requests": 2000,
+   "throughput_rps": 136.3,
+   "avg_ms": 481.2,
+   "p50_ms": 468.0,
+   "p95_ms": 871.0,
+   "p99_ms": 991.0,
+   "error_rate": 0.0
+  }
+ ]
+}

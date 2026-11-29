@@ -1,0 +1,912 @@
+[
+ {
+  "request_id": "R01",
+  "purpose": "business",
+  "city": "San Jose",
+  "request_text": "Business trip to San Jose, 2 nights for 1 person, need wifi and a workspace, under $300 per night",
+  "check_in": "2026-12-07",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Jose",
+   "nights": 2,
+   "guests": 1,
+   "max_nightly_price": 300.0,
+   "required_amenities": [
+    "wifi",
+    "workspace"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R02",
+  "purpose": "family",
+  "city": "San Diego",
+  "request_text": "Family trip to San Diego for 4 people, 3 nights, under $425 a night, with a kitchen and a washer",
+  "check_in": "2026-12-10",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Diego",
+   "nights": 3,
+   "guests": 4,
+   "max_nightly_price": 425.0,
+   "required_amenities": [
+    "kitchen",
+    "washer"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R03",
+  "purpose": "couple",
+  "city": "Los Angeles",
+  "request_text": "Romantic 4-night getaway in Los Angeles for a couple, rating 4.5 or higher, under $330 per night",
+  "check_in": "2026-12-13",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Los Angeles",
+   "nights": 4,
+   "guests": 2,
+   "max_nightly_price": 330.0,
+   "required_amenities": [],
+   "min_rating": 4.5
+  }
+ },
+ {
+  "request_id": "R04",
+  "purpose": "budget",
+  "city": "Santa Cruz",
+  "request_text": "Cheap stay in Santa Cruz for a student, 2 nights, under $120 per night, wifi needed",
+  "check_in": "2026-12-16",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Santa Cruz",
+   "nights": 2,
+   "guests": 1,
+   "max_nightly_price": 120.0,
+   "required_amenities": [
+    "wifi"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R05",
+  "purpose": "group",
+  "city": "Oakland",
+  "request_text": "Group of 6 friends in Oakland for 3 nights, need parking, under $625 per night",
+  "check_in": "2026-12-19",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Oakland",
+   "nights": 3,
+   "guests": 6,
+   "max_nightly_price": 625.0,
+   "required_amenities": [
+    "parking"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R06",
+  "purpose": "pet",
+  "city": "San Francisco",
+  "request_text": "Pet friendly place in San Francisco for 2 people and our dog, 4 nights, under $300 per night",
+  "check_in": "2026-12-22",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Francisco",
+   "nights": 4,
+   "guests": 2,
+   "max_nightly_price": 300.0,
+   "required_amenities": [
+    "pet_friendly"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R07",
+  "purpose": "business",
+  "city": "San Francisco",
+  "request_text": "Work trip in San Francisco for 2 nights, solo, quiet place with a desk and wifi, max $300",
+  "check_in": "2026-12-25",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Francisco",
+   "nights": 2,
+   "guests": 1,
+   "max_nightly_price": 300.0,
+   "required_amenities": [
+    "wifi",
+    "workspace"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R08",
+  "purpose": "family",
+  "city": "San Jose",
+  "request_text": "Family of 5 visiting San Jose for 3 nights, need parking and a kitchen, budget $425 per night",
+  "check_in": "2026-12-28",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Jose",
+   "nights": 3,
+   "guests": 5,
+   "max_nightly_price": 425.0,
+   "required_amenities": [
+    "kitchen",
+    "parking"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R09",
+  "purpose": "couple",
+  "city": "San Diego",
+  "request_text": "Anniversary weekend in San Diego for two people, hot tub would be great, under $330",
+  "check_in": "2026-12-31",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Diego",
+   "nights": 2,
+   "guests": 2,
+   "max_nightly_price": 330.0,
+   "required_amenities": [
+    "hot_tub"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R10",
+  "purpose": "budget",
+  "city": "Los Angeles",
+  "request_text": "Budget trip to Los Angeles, 2 guests, 2 nights, cheapest decent place under $120",
+  "check_in": "2027-01-03",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Los Angeles",
+   "nights": 2,
+   "guests": 2,
+   "max_nightly_price": 120.0,
+   "required_amenities": [],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R11",
+  "purpose": "group",
+  "city": "Santa Cruz",
+  "request_text": "Team offsite in Santa Cruz for 8 people, 3 nights, wifi and a workspace, under $625",
+  "check_in": "2027-01-06",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Santa Cruz",
+   "nights": 3,
+   "guests": 8,
+   "max_nightly_price": 625.0,
+   "required_amenities": [
+    "wifi",
+    "workspace"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R12",
+  "purpose": "pet",
+  "city": "Oakland",
+  "request_text": "Traveling with a cat to Oakland, 2 guests, 4 nights, pet friendly with a washer, max $300",
+  "check_in": "2027-01-09",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Oakland",
+   "nights": 4,
+   "guests": 2,
+   "max_nightly_price": 300.0,
+   "required_amenities": [
+    "pet_friendly",
+    "washer"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R13",
+  "purpose": "business",
+  "city": "Oakland",
+  "request_text": "Business trip to Oakland, 2 nights for 1 person, need wifi and a workspace, under $300 per night",
+  "check_in": "2027-01-12",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Oakland",
+   "nights": 2,
+   "guests": 1,
+   "max_nightly_price": 300.0,
+   "required_amenities": [
+    "wifi",
+    "workspace"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R14",
+  "purpose": "family",
+  "city": "San Francisco",
+  "request_text": "Family trip to San Francisco for 4 people, 3 nights, under $425 a night, with a kitchen and a washer",
+  "check_in": "2027-01-15",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Francisco",
+   "nights": 3,
+   "guests": 4,
+   "max_nightly_price": 425.0,
+   "required_amenities": [
+    "kitchen",
+    "washer"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R15",
+  "purpose": "couple",
+  "city": "San Jose",
+  "request_text": "Romantic 4-night getaway in San Jose for a couple, rating 4.5 or higher, under $330 per night",
+  "check_in": "2027-01-18",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Jose",
+   "nights": 4,
+   "guests": 2,
+   "max_nightly_price": 330.0,
+   "required_amenities": [],
+   "min_rating": 4.5
+  }
+ },
+ {
+  "request_id": "R16",
+  "purpose": "budget",
+  "city": "San Diego",
+  "request_text": "Cheap stay in San Diego for a student, 2 nights, under $120 per night, wifi needed",
+  "check_in": "2027-01-21",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Diego",
+   "nights": 2,
+   "guests": 1,
+   "max_nightly_price": 120.0,
+   "required_amenities": [
+    "wifi"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R17",
+  "purpose": "group",
+  "city": "Los Angeles",
+  "request_text": "Group of 6 friends in Los Angeles for 3 nights, need parking, under $625 per night",
+  "check_in": "2027-01-24",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Los Angeles",
+   "nights": 3,
+   "guests": 6,
+   "max_nightly_price": 625.0,
+   "required_amenities": [
+    "parking"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R18",
+  "purpose": "pet",
+  "city": "Santa Cruz",
+  "request_text": "Pet friendly place in Santa Cruz for 2 people and our dog, 4 nights, under $300 per night",
+  "check_in": "2027-01-27",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Santa Cruz",
+   "nights": 4,
+   "guests": 2,
+   "max_nightly_price": 300.0,
+   "required_amenities": [
+    "pet_friendly"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R19",
+  "purpose": "business",
+  "city": "Santa Cruz",
+  "request_text": "Work trip in Santa Cruz for 2 nights, solo, quiet place with a desk and wifi, max $300",
+  "check_in": "2027-01-30",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Santa Cruz",
+   "nights": 2,
+   "guests": 1,
+   "max_nightly_price": 300.0,
+   "required_amenities": [
+    "wifi",
+    "workspace"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R20",
+  "purpose": "family",
+  "city": "Oakland",
+  "request_text": "Family of 5 visiting Oakland for 3 nights, need parking and a kitchen, budget $425 per night",
+  "check_in": "2027-02-02",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Oakland",
+   "nights": 3,
+   "guests": 5,
+   "max_nightly_price": 425.0,
+   "required_amenities": [
+    "kitchen",
+    "parking"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R21",
+  "purpose": "couple",
+  "city": "San Francisco",
+  "request_text": "Anniversary weekend in San Francisco for two people, hot tub would be great, under $330",
+  "check_in": "2027-02-05",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Francisco",
+   "nights": 2,
+   "guests": 2,
+   "max_nightly_price": 330.0,
+   "required_amenities": [
+    "hot_tub"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R22",
+  "purpose": "budget",
+  "city": "San Jose",
+  "request_text": "Budget trip to San Jose, 2 guests, 2 nights, cheapest decent place under $120",
+  "check_in": "2027-02-08",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Jose",
+   "nights": 2,
+   "guests": 2,
+   "max_nightly_price": 120.0,
+   "required_amenities": [],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R23",
+  "purpose": "group",
+  "city": "San Diego",
+  "request_text": "Team offsite in San Diego for 8 people, 3 nights, wifi and a workspace, under $625",
+  "check_in": "2027-02-11",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Diego",
+   "nights": 3,
+   "guests": 8,
+   "max_nightly_price": 625.0,
+   "required_amenities": [
+    "wifi",
+    "workspace"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R24",
+  "purpose": "pet",
+  "city": "Los Angeles",
+  "request_text": "Traveling with a cat to Los Angeles, 2 guests, 4 nights, pet friendly with a washer, max $300",
+  "check_in": "2027-02-14",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Los Angeles",
+   "nights": 4,
+   "guests": 2,
+   "max_nightly_price": 300.0,
+   "required_amenities": [
+    "pet_friendly",
+    "washer"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R25",
+  "purpose": "business",
+  "city": "Los Angeles",
+  "request_text": "Business trip to Los Angeles, 2 nights for 1 person, need wifi and a workspace, under $300 per night",
+  "check_in": "2027-02-17",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Los Angeles",
+   "nights": 2,
+   "guests": 1,
+   "max_nightly_price": 300.0,
+   "required_amenities": [
+    "wifi",
+    "workspace"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R26",
+  "purpose": "family",
+  "city": "Santa Cruz",
+  "request_text": "Family trip to Santa Cruz for 4 people, 3 nights, under $425 a night, with a kitchen and a washer",
+  "check_in": "2027-02-20",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Santa Cruz",
+   "nights": 3,
+   "guests": 4,
+   "max_nightly_price": 425.0,
+   "required_amenities": [
+    "kitchen",
+    "washer"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R27",
+  "purpose": "couple",
+  "city": "Oakland",
+  "request_text": "Romantic 4-night getaway in Oakland for a couple, rating 4.5 or higher, under $330 per night",
+  "check_in": "2027-02-23",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Oakland",
+   "nights": 4,
+   "guests": 2,
+   "max_nightly_price": 330.0,
+   "required_amenities": [],
+   "min_rating": 4.5
+  }
+ },
+ {
+  "request_id": "R28",
+  "purpose": "budget",
+  "city": "San Francisco",
+  "request_text": "Cheap stay in San Francisco for a student, 2 nights, under $120 per night, wifi needed",
+  "check_in": "2027-02-26",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Francisco",
+   "nights": 2,
+   "guests": 1,
+   "max_nightly_price": 120.0,
+   "required_amenities": [
+    "wifi"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R29",
+  "purpose": "group",
+  "city": "San Jose",
+  "request_text": "Group of 6 friends in San Jose for 3 nights, need parking, under $625 per night",
+  "check_in": "2027-03-01",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Jose",
+   "nights": 3,
+   "guests": 6,
+   "max_nightly_price": 625.0,
+   "required_amenities": [
+    "parking"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R30",
+  "purpose": "pet",
+  "city": "San Diego",
+  "request_text": "Pet friendly place in San Diego for 2 people and our dog, 4 nights, under $300 per night",
+  "check_in": "2027-03-04",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Diego",
+   "nights": 4,
+   "guests": 2,
+   "max_nightly_price": 300.0,
+   "required_amenities": [
+    "pet_friendly"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R31",
+  "purpose": "business",
+  "city": "San Diego",
+  "request_text": "Work trip in San Diego for 2 nights, solo, quiet place with a desk and wifi, max $300",
+  "check_in": "2027-03-07",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Diego",
+   "nights": 2,
+   "guests": 1,
+   "max_nightly_price": 300.0,
+   "required_amenities": [
+    "wifi",
+    "workspace"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R32",
+  "purpose": "family",
+  "city": "Los Angeles",
+  "request_text": "Family of 5 visiting Los Angeles for 3 nights, need parking and a kitchen, budget $425 per night",
+  "check_in": "2027-03-10",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Los Angeles",
+   "nights": 3,
+   "guests": 5,
+   "max_nightly_price": 425.0,
+   "required_amenities": [
+    "kitchen",
+    "parking"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R33",
+  "purpose": "couple",
+  "city": "Santa Cruz",
+  "request_text": "Anniversary weekend in Santa Cruz for two people, hot tub would be great, under $330",
+  "check_in": "2027-03-13",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Santa Cruz",
+   "nights": 2,
+   "guests": 2,
+   "max_nightly_price": 330.0,
+   "required_amenities": [
+    "hot_tub"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R34",
+  "purpose": "budget",
+  "city": "Oakland",
+  "request_text": "Budget trip to Oakland, 2 guests, 2 nights, cheapest decent place under $120",
+  "check_in": "2027-03-16",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Oakland",
+   "nights": 2,
+   "guests": 2,
+   "max_nightly_price": 120.0,
+   "required_amenities": [],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R35",
+  "purpose": "group",
+  "city": "San Francisco",
+  "request_text": "Team offsite in San Francisco for 8 people, 3 nights, wifi and a workspace, under $625",
+  "check_in": "2027-03-19",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Francisco",
+   "nights": 3,
+   "guests": 8,
+   "max_nightly_price": 625.0,
+   "required_amenities": [
+    "wifi",
+    "workspace"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R36",
+  "purpose": "pet",
+  "city": "San Jose",
+  "request_text": "Traveling with a cat to San Jose, 2 guests, 4 nights, pet friendly with a washer, max $300",
+  "check_in": "2027-03-22",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Jose",
+   "nights": 4,
+   "guests": 2,
+   "max_nightly_price": 300.0,
+   "required_amenities": [
+    "pet_friendly",
+    "washer"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R37",
+  "purpose": "business",
+  "city": "San Jose",
+  "request_text": "Business trip to San Jose, 2 nights for 1 person, need wifi and a workspace, under $300 per night",
+  "check_in": "2027-03-25",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Jose",
+   "nights": 2,
+   "guests": 1,
+   "max_nightly_price": 300.0,
+   "required_amenities": [
+    "wifi",
+    "workspace"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R38",
+  "purpose": "family",
+  "city": "San Diego",
+  "request_text": "Family trip to San Diego for 4 people, 3 nights, under $425 a night, with a kitchen and a washer",
+  "check_in": "2027-03-28",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Diego",
+   "nights": 3,
+   "guests": 4,
+   "max_nightly_price": 425.0,
+   "required_amenities": [
+    "kitchen",
+    "washer"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R39",
+  "purpose": "couple",
+  "city": "Los Angeles",
+  "request_text": "Romantic 4-night getaway in Los Angeles for a couple, rating 4.5 or higher, under $330 per night",
+  "check_in": "2027-03-31",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Los Angeles",
+   "nights": 4,
+   "guests": 2,
+   "max_nightly_price": 330.0,
+   "required_amenities": [],
+   "min_rating": 4.5
+  }
+ },
+ {
+  "request_id": "R40",
+  "purpose": "budget",
+  "city": "Santa Cruz",
+  "request_text": "Cheap stay in Santa Cruz for a student, 2 nights, under $120 per night, wifi needed",
+  "check_in": "2027-04-03",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Santa Cruz",
+   "nights": 2,
+   "guests": 1,
+   "max_nightly_price": 120.0,
+   "required_amenities": [
+    "wifi"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R41",
+  "purpose": "group",
+  "city": "Oakland",
+  "request_text": "Group of 6 friends in Oakland for 3 nights, need parking, under $625 per night",
+  "check_in": "2027-04-06",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Oakland",
+   "nights": 3,
+   "guests": 6,
+   "max_nightly_price": 625.0,
+   "required_amenities": [
+    "parking"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R42",
+  "purpose": "pet",
+  "city": "San Francisco",
+  "request_text": "Pet friendly place in San Francisco for 2 people and our dog, 4 nights, under $300 per night",
+  "check_in": "2027-04-09",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Francisco",
+   "nights": 4,
+   "guests": 2,
+   "max_nightly_price": 300.0,
+   "required_amenities": [
+    "pet_friendly"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R43",
+  "purpose": "business",
+  "city": "San Francisco",
+  "request_text": "Work trip in San Francisco for 2 nights, solo, quiet place with a desk and wifi, max $300",
+  "check_in": "2027-04-12",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Francisco",
+   "nights": 2,
+   "guests": 1,
+   "max_nightly_price": 300.0,
+   "required_amenities": [
+    "wifi",
+    "workspace"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R44",
+  "purpose": "family",
+  "city": "San Jose",
+  "request_text": "Family of 5 visiting San Jose for 3 nights, need parking and a kitchen, budget $425 per night",
+  "check_in": "2027-04-15",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Jose",
+   "nights": 3,
+   "guests": 5,
+   "max_nightly_price": 425.0,
+   "required_amenities": [
+    "kitchen",
+    "parking"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R45",
+  "purpose": "couple",
+  "city": "San Diego",
+  "request_text": "Anniversary weekend in San Diego for two people, hot tub would be great, under $330",
+  "check_in": "2027-04-18",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Diego",
+   "nights": 2,
+   "guests": 2,
+   "max_nightly_price": 330.0,
+   "required_amenities": [
+    "hot_tub"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R46",
+  "purpose": "budget",
+  "city": "Los Angeles",
+  "request_text": "Budget trip to Los Angeles, 2 guests, 2 nights, cheapest decent place under $120",
+  "check_in": "2027-04-21",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Los Angeles",
+   "nights": 2,
+   "guests": 2,
+   "max_nightly_price": 120.0,
+   "required_amenities": [],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R47",
+  "purpose": "group",
+  "city": "Santa Cruz",
+  "request_text": "Team offsite in Santa Cruz for 8 people, 3 nights, wifi and a workspace, under $625",
+  "check_in": "2027-04-24",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Santa Cruz",
+   "nights": 3,
+   "guests": 8,
+   "max_nightly_price": 625.0,
+   "required_amenities": [
+    "wifi",
+    "workspace"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R48",
+  "purpose": "pet",
+  "city": "Oakland",
+  "request_text": "Traveling with a cat to Oakland, 2 guests, 4 nights, pet friendly with a washer, max $300",
+  "check_in": "2027-04-27",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Oakland",
+   "nights": 4,
+   "guests": 2,
+   "max_nightly_price": 300.0,
+   "required_amenities": [
+    "pet_friendly",
+    "washer"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R49",
+  "purpose": "business",
+  "city": "Oakland",
+  "request_text": "Business trip to Oakland, 2 nights for 1 person, need wifi and a workspace, under $300 per night",
+  "check_in": "2027-04-30",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "Oakland",
+   "nights": 2,
+   "guests": 1,
+   "max_nightly_price": 300.0,
+   "required_amenities": [
+    "wifi",
+    "workspace"
+   ],
+   "min_rating": null
+  }
+ },
+ {
+  "request_id": "R50",
+  "purpose": "family",
+  "city": "San Francisco",
+  "request_text": "Family trip to San Francisco for 4 people, 3 nights, under $425 a night, with a kitchen and a washer",
+  "check_in": "2027-05-03",
+  "property_pool": "seed-v1",
+  "truth": {
+   "city": "San Francisco",
+   "nights": 3,
+   "guests": 4,
+   "max_nightly_price": 425.0,
+   "required_amenities": [
+    "kitchen",
+    "washer"
+   ],
+   "min_rating": null
+  }
+ }
+]

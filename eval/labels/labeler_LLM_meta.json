@@ -1,0 +1,210 @@
+{
+ "reasoning": {
+  "R01": {
+   "reasoning": "The guest needs a workspace and wifi for a business trip, under $300 per night. Candidates 5, 7, 8, 10, 11, 12, 25, 26, 31, 36 meet these criteria with good ratings and no complaints. Some have higher ratings or better reviews than others.",
+   "seconds": 39
+  },
+  "R02": {
+   "reasoning": "The guest is looking for a family-friendly rental in San Diego for 4 people, with a kitchen and washer, under $425 per night. Candidates 5, 9, and 13 meet the budget and amenity requirements. Candidates 2, 7, 8, 12, and 14 are also viable but have fewer amenities or lower ratings. Candidates 1, 3, 4, 6, 10, 11, and 14 have issues with amenities or complaints.",
+   "seconds": 22
+  },
+  "R03": {
+   "reasoning": "We are looking for a romantic 4-night getaway in Los Angeles for a couple, with a rating of 4.5 or higher and a budget under $330 per night. The top candidates are those that meet these criteria, have good reviews, and are suitable for a couple.",
+   "seconds": 29
+  },
+  "R04": {
+   "reasoning": "The guest is looking for a cheap stay in Santa Cruz for a student, with a budget of under $120 per night and a need for wifi. The top options are those that meet the budget, have wifi, and have minimal complaints. Properties with higher ratings and positive reviews are prioritized.",
+   "seconds": 31
+  },
+  "R05": {
+   "reasoning": "The guest needs a home for 6 people in Oakland with parking, under $625 per night. Candidates 1, 2, 4, 5, 6, 7, and 8 meet the parking and size requirements. Candidates 3 and 8 are excluded due to lack of parking. Candidates 1 and 2 are the most affordable and have good ratings, while 4, 5, and 7 have excellent reviews and are within budget.",
+   "seconds": 31
+  },
+  "R06": {
+   "reasoning": "The guest is looking for a pet-friendly place in San Francisco for 2 people and their dog, under $300 per night. Only candidates with 'has pet_friendly' are considered. The top options are those that meet the budget, have good ratings, and minimal complaints.",
+   "seconds": 113
+  },
+  "R07": {
+   "reasoning": "The guest is looking for a quiet, solo-friendly place with a desk and wifi under $300 for 2 nights. Candidates 1, 4, 12, 13, 15, 22, 28, 29, 31, and 36 meet these criteria with good ratings and no major complaints.",
+   "seconds": 34
+  },
+  "R08": {
+   "reasoning": "The guest needs a home for a family of 5 with a kitchen and parking, within a $425/night budget. Candidates 3, 7, 9, 10, 11, 15, 16, and 17 meet the budget and have kitchens, but only candidates 3, 9, 10, 11, 15, and 16 have parking. Candidates 3, 9, 10, 11, and 15 have good ratings and minimal complaints, making them the top choices.",
+   "seconds": 24
+  },
+  "R09": {
+   "reasoning": "The guest is looking for a romantic anniversary stay in San Diego for two people under $330, with a hot tub. Only candidates 4, 13, and 26, 28 have hot tubs, but only candidates 4, 13, and 26, 28 are under $330. Candidates 4, 13, and 26, 28 have good ratings and minimal complaints, making them the top choices.",
+   "seconds": 34
+  },
+  "R10": {
+   "reasoning": "The guest is looking for a budget-friendly option under $120 for 2 guests. Candidates 24, 15, 26, 38, and 34 are under $120 and have good ratings. Candidates 12, 22, 28, and 30 are also under $120 with good ratings and minimal complaints. These options provide the best value for the guest's needs.",
+   "seconds": 129
+  },
+  "R11": {
+   "reasoning": "The guest needs a home for 8 people for 3 nights with wifi and a workspace under $625. Candidates 1, 5, and 6 are within the budget and meet the workspace requirement. Candidates 2, 3, and 7 are under budget but lack a workspace. Candidates 4 and 7 have no workspace and are over budget. Candidates 1 and 5 have high ratings and meet all requirements, while candidate 6 is under budget and has a good rating but lacks a workspace.",
+   "seconds": 41
+  },
+  "R12": {
+   "reasoning": "The guest is traveling with a cat, so pet-friendly and washer availability are critical. The budget is $300 for 4 nights, so we need to filter for properties under $75/night. We also prioritize good ratings and minimize complaints, especially those related to pet-friendliness, cleanliness, and amenities.",
+   "seconds": 34
+  },
+  "R13": {
+   "reasoning": "The guest needs a workspace and wifi for a business trip in Oakland, under $300 per night. We prioritize homes with workspace and wifi, good ratings, and minimal complaints. We exclude options that don't meet the budget or lack required amenities.",
+   "seconds": 33
+  },
+  "R14": {
+   "reasoning": "The guest is looking for a family-friendly rental in San Francisco for 4 people, under $425 per night, with a kitchen and a washer. The top candidates must meet these criteria and have positive reviews with minimal complaints.",
+   "seconds": 20
+  },
+  "R15": {
+   "reasoning": "The guest is looking for a romantic getaway for a couple in San Jose, with a budget under $330 per night and a rating of 4.5 or higher. We prioritized options that meet these criteria, focusing on 1BR or 2BR units that sleep 2, have high ratings, and minimal complaints. We also considered the location and amenities that would enhance a romantic stay.",
+   "seconds": 123
+  },
+  "R16": {
+   "reasoning": "The guest is looking for a cheap stay in San Diego for a student, with a budget of under $120 per night and a need for wifi. The top options are those that meet the budget, have wifi, and have positive reviews with minimal complaints. Properties with higher ratings and fewer complaints are prioritized.",
+   "seconds": 33
+  },
+  "R17": {
+   "reasoning": "The guest needs a home for 6 people in Los Angeles for 3 nights under $625 per night, with parking. We prioritize homes that meet the budget, accommodate the group size, and have parking. Reviews with no complaints or minimal complaints are preferred to ensure a good experience.",
+   "seconds": 15
+  },
+  "R18": {
+   "reasoning": "The guest is looking for a pet-friendly place in Santa Cruz for 2 people and their dog, under $300 per night. Candidates 1, 20, and 26 are pet-friendly and within the budget. However, candidates 1 and 20 have better ratings and fewer complaints, making them top choices. Candidates 26 is also within budget and has a good rating, though it has one complaint.",
+   "seconds": 33
+  },
+  "R19": {
+   "reasoning": "The guest is looking for a quiet, solo-friendly place with a desk and wifi for a work trip in Santa Cruz, within a $300 budget. The top candidates are those that meet the budget, have workspace and wifi, and have good reviews with minimal complaints. Properties like #25, #26, #21, #19, #22, #28, #29, #31, #33, and #37 fit these criteria best.",
+   "seconds": 37
+  },
+  "R20": {
+   "reasoning": "The guest needs a home for a family of 5 with a kitchen and parking, within a $425/night budget. Candidates 2, 3, 5, 6, 8, 9, and 12 meet the criteria, but only those with a rating of 4.5 or higher and no complaints are prioritized. Candidates 2, 3, 6, 8, 9, and 12 are the best options.",
+   "seconds": 20
+  },
+  "R21": {
+   "reasoning": "The guest is looking for a romantic anniversary stay in San Francisco for two people under $330, with a hot tub. The top options are those that meet the budget, have a hot tub, and have good reviews with minimal complaints. The best matches are the ones that offer a hot tub, are within the budget, and have high ratings with no major complaints.",
+   "seconds": 33
+  },
+  "R22": {
+   "reasoning": "The guest is looking for a budget-friendly stay under $120 for two guests in San Jose. The top options are those under $120 with good ratings and minimal complaints. Properties 23, 35, 31, 30, 27, 33, 21, 25, 22, and 37 meet these criteria, with 23 and 35 being the most affordable and highly rated.",
+   "seconds": 45
+  },
+  "R23": {
+   "reasoning": "The guest needs a home for 8 people for 3 nights under $625, with wifi and a workspace. Candidates 1, 3, 5, 6, 7, and 8 meet the budget and workspace requirements, but only candidates 5, 6, and 8 have both wifi and workspace. Candidates 1, 3, and 7 lack workspace, so they are excluded. Candidates 2 and 4 are over budget. Candidates 5, 6, and 8 have good reviews and meet the requirements.",
+   "seconds": 50
+  },
+  "R24": {
+   "reasoning": "The guest is traveling with a cat, so pet-friendly and washer availability are critical. The budget is $300 for 4 nights, so the total should be under $300. We prioritize homes that meet these criteria and have good ratings with minimal complaints.",
+   "seconds": 34
+  },
+  "R25": {
+   "reasoning": "The guest needs a workspace and wifi for a business trip in Los Angeles, under $300 per night. Candidates 15, 22, 25, 26, 35, and 39 meet the budget and amenity requirements. Among these, candidates 15, 22, 25, 26, 35, and 39 have no complaints and good ratings, making them the top choices.",
+   "seconds": 36
+  },
+  "R26": {
+   "reasoning": "The guest is looking for a family-friendly rental with a kitchen and washer for under $425 per night. We prioritize options that meet these criteria, have good ratings, and minimal complaints. We also consider the number of guests and the overall value.",
+   "seconds": 21
+  },
+  "R27": {
+   "reasoning": "The guest is looking for a romantic 4-night getaway in Oakland for a couple, with a budget under $330 per night and a rating of 4.5 or higher. The top candidates are those that meet these criteria, have good reviews, and are suitable for a couple. Properties with complaints or lower ratings are excluded.",
+   "seconds": 32
+  },
+  "R28": {
+   "reasoning": "The guest is a student looking for a cheap stay in San Francisco for 2 nights, under $120 per night, with wifi needed. The top options are those under $120 per night with good ratings and no complaints. Candidates 25, 15, 27, 18, 21, 24, 31, 32, 35, and 39 meet these criteria.",
+   "seconds": 36
+  },
+  "R29": {
+   "reasoning": "The guest needs a home for 6 people in San Jose for 3 nights, with parking and under $625 per night. The top candidates are those that meet the budget, sleep 6 or more, have parking, and have minimal complaints. Reviews with no complaints or only minor issues are prioritized.",
+   "seconds": 17
+  },
+  "R30": {
+   "reasoning": "The guest is looking for a pet-friendly place in San Diego for 2 people and their dog, under $300 per night. Only candidates with 'has pet_friendly' are valid. Candidates 11, 15, 19, 26, 28, and 29 are pet-friendly and within the budget. Among these, candidates 11, 15, 19, 26, and 28 have the best ratings and no complaints, making them top choices.",
+   "seconds": 107
+  },
+  "R31": {
+   "reasoning": "The guest is looking for a quiet, solo-friendly place with a workspace and wifi for a work trip in San Diego under $300. The top options are those that meet these criteria, have good reviews, and are within budget. Properties without workspace or wifi are excluded.",
+   "seconds": 34
+  },
+  "R32": {
+   "reasoning": "The guest needs a home for a family of 5 with a kitchen and parking, within a $425 per night budget. Candidates 5, 6, 10, 11, 13, and 14 meet these requirements, but only those with high ratings and minimal complaints are prioritized.",
+   "seconds": 19
+  },
+  "R33": {
+   "reasoning": "The guest is looking for a romantic anniversary stay in Santa Cruz for two people with a hot tub under $330. The top options are those that meet the budget, have a hot tub, and have good reviews with minimal complaints. Properties with high ratings and positive feedback are prioritized.",
+   "seconds": 32
+  },
+  "R34": {
+   "reasoning": "The guest is looking for a budget-friendly stay under $120 for two guests in Oakland. The top options are those under $120 with good ratings and minimal complaints. Properties like #15, #21, #23, and #31 meet these criteria. Other candidates with similar prices and good reviews are also included.",
+   "seconds": 34
+  },
+  "R35": {
+   "reasoning": "The guest needs a workspace and wifi for 8 people under $625 for 3 nights. Only candidate 5 meets the workspace and wifi requirements. The other candidates either lack workspace or exceed the budget. Candidate 5 is the only valid option that fits the criteria.",
+   "seconds": 44
+  },
+  "R36": {
+   "reasoning": "The guest needs a pet-friendly, washer-equipped home for 2 guests under $300/night. Only candidates 8, 11, 15, 23, 24, 31, 32, and 35 meet the pet-friendly and washer requirements. Among these, candidates 8, 11, 15, 23, 24, 31, and 32 are within the budget. Candidates 8, 31, and 32 have the best ratings and no complaints, making them top choices.",
+   "seconds": 41
+  },
+  "R37": {
+   "reasoning": "The guest needs a workspace and wifi for a business trip, under $300 per night. Candidates 5, 7, 8, 10, 11, 12, 25, 26, 31, 36 meet these criteria with good ratings and no complaints. Some have higher ratings or better reviews than others.",
+   "seconds": 36
+  },
+  "R38": {
+   "reasoning": "The guest is looking for a family-friendly rental in San Diego for 4 people, with a kitchen and washer, under $425 per night. Candidates 6, 9, 10, and 14 meet the budget and amenity requirements. Among these, candidates 6, 10, and 14 have higher ratings and fewer complaints, making them the top choices.",
+   "seconds": 23
+  },
+  "R39": {
+   "reasoning": "The guest is looking for a romantic 4-night getaway in Los Angeles for a couple, with a rating of 4.5 or higher and a budget under $330 per night. We need to prioritize homes that meet these criteria, focusing on those with high ratings, suitable for 2 guests, and minimal complaints. Homes with complaints about cleanliness, noise, or connectivity are avoided.",
+   "seconds": 35
+  },
+  "R40": {
+   "reasoning": "The guest is a student looking for a cheap stay in Santa Cruz for 2 nights, under $120 per night, with wifi needed. The top options are those under $120 with good reviews and no complaints. Candidates 10, 22, 28, 31, 33, 37, and 39 meet these criteria, but we prioritize those with the best ratings and minimal complaints.",
+   "seconds": 37
+  },
+  "R41": {
+   "reasoning": "The guest needs a home for 6 people in Oakland with parking, under $625 per night. Candidates 1, 2, 4, 5, 7, and 8 meet the parking and group size requirements, while candidates 3 and 6 do not have parking. Candidates 1 and 2 are within the budget and have good ratings, while candidates 4, 5, and 7 have excellent ratings and no complaints.",
+   "seconds": 62
+  },
+  "R42": {
+   "reasoning": "The guest is looking for a pet-friendly place in San Francisco for 2 people and their dog, under $300 per night. Only candidates with 'has pet_friendly' are eligible, and the price must be under $300. Candidates 18, 23, 27, 28, 29, and 33 meet these criteria. Among these, we prioritize those with the highest ratings, no complaints, and good reviews.",
+   "seconds": 36
+  },
+  "R43": {
+   "reasoning": "The guest is looking for a quiet, solo-friendly place with a desk and wifi under $300 for 2 nights. Candidates 15, 1, 12, 13, 17, 29, 31, 32, 39, and 28 meet these criteria with good ratings, no complaints, and workspace availability.",
+   "seconds": 44
+  },
+  "R44": {
+   "reasoning": "The guest needs a home for a family of 5 with a kitchen and parking, within a $425 budget. Candidates 3, 7, 9, 13, and 17 meet the budget and have kitchens, but only 3, 9, and 13 have parking. Among these, 3 and 9 have higher ratings and fewer complaints, making them top choices. Candidates 7 and 13 are also good options with high ratings and no complaints.",
+   "seconds": 25
+  },
+  "R45": {
+   "reasoning": "The guest is looking for a romantic anniversary stay in San Diego for two people under $330, with a hot tub. Only candidates 4, 13, and 26, 28 have hot tubs, but only candidates 4, 13, and 26, 28 are under $330. Candidates 4, 13, and 26, 28 have good ratings and minimal complaints, making them the top choices.",
+   "seconds": 38
+  },
+  "R46": {
+   "reasoning": "The guest is looking for a budget-friendly option under $120 for 2 guests. Candidates 24, 15, 26, 38, and 34 are under $120 and have good ratings. Candidates 12, 22, 28, and 30 are also under $120 with good ratings and minimal complaints. These options provide the best value for the guest's needs.",
+   "seconds": 68
+  },
+  "R47": {
+   "reasoning": "The guest needs a home for 8 people for 3 nights with wifi and a workspace under $625. Candidates 1, 5, and 6 are within the budget and meet the workspace requirement. Candidates 2, 3, and 7 are also within budget but lack a workspace. Candidates 4 and 6 are close to the budget but lack a workspace. Reviews are mostly positive, with no major complaints.",
+   "seconds": 24
+  },
+  "R48": {
+   "reasoning": "The guest needs a pet-friendly rental with a washer, within a $300 budget for 4 nights. Only candidates 7, 11, 26, and 35 meet the pet-friendly and washer requirements. Among these, candidates 7, 11, and 26 are under $300 for 4 nights, with 7 and 11 having the best ratings. Candidates 26 and 35 are also under budget and have good ratings. The rest of the top 10 are selected based on the best ratings, low complaints, and proximity to the guest's needs.",
+   "seconds": 43
+  },
+  "R49": {
+   "reasoning": "The guest needs a workspace and wifi for a business trip in Oakland, under $300 per night. We prioritize homes with both amenities, good ratings, and minimal complaints. Homes without workspace or wifi are excluded. The top options are those that meet the budget, have the required amenities, and have positive reviews with no major complaints.",
+   "seconds": 37
+  },
+  "R50": {
+   "reasoning": "The guest is looking for a family-friendly rental in San Francisco for 4 people, under $425 per night, with a kitchen and a washer. The top options are those that meet these criteria, have good ratings, and minimal complaints. The focus is on affordability, essential amenities, and positive guest experiences.",
+   "seconds": 23
+  }
+ },
+ "labeler": "LLM",
+ "human": false,
+ "model": "qwen3:8b",
+ "temperature": 0,
+ "seed": 42,
+ "sees": "same candidates, order and facts as label_tool.py; no agent scores"
+}

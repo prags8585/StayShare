@@ -1,0 +1,36 @@
+{
+ "machine": {
+  "os": "macOS-15.7.4-arm64-arm-64bit",
+  "cpu": "Apple M4",
+  "cores": "10",
+  "memory_gb": 16.0,
+  "docker": "10 CPUs, 12528967680 bytes",
+  "jmeter": "5.6.3",
+  "date": "2026-11-29T01:03:14+00:00"
+ },
+ "experiment": "1 vs 3 booking-worker consumers",
+ "requests": 300,
+ "harness": "evidence/bookings/bench_booking.py (30 properties, 3 partitions)",
+ "rows": [
+  {
+   "workers": 1,
+   "accepted": 300,
+   "rows": 300,
+   "drain_s": 2.87,
+   "rows_per_s": 104.5,
+   "ack_p50_ms": 131.8,
+   "api_to_db_p50_ms": 1286.2,
+   "api_to_db_p95_ms": 1714.9
+  },
+  {
+   "workers": 3,
+   "accepted": 300,
+   "rows": 300,
+   "drain_s": 3.06,
+   "rows_per_s": 98.1,
+   "ack_p50_ms": 209.2,
+   "api_to_db_p50_ms": 1026.0,
+   "api_to_db_p95_ms": 2391.4
+  }
+ ]
+}

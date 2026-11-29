@@ -1,0 +1,361 @@
+{
+ "counts": {
+  "APPROVED": 35
+ },
+ "total": 35,
+ "reviewed": 35,
+ "human": 15,
+ "simulated": 20,
+ "rows": [
+  {
+   "task_id": "28f7b225-282e-4696-8cc6-054e6dcd907d",
+   "request": "Business trip to San Jose, 2 nights for 1 person, need wifi and a workspace, under $300 per night",
+   "outcome": "RESOLVED_BY_RULE",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Charming 4BR House in Santana Row",
+   "edited_to": null
+  },
+  {
+   "task_id": "28fda3f5-ff9b-46f7-9254-16f672c13aae",
+   "request": "Family trip to San Diego for 4 people, 3 nights, under $425 a night, with a kitchen and a washer",
+   "outcome": "CONSENSUS",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Stylish 2BR Apartment in Ocean Beach",
+   "edited_to": null
+  },
+  {
+   "task_id": "3f8a32fd-f0f0-4893-b3f2-47d52b22f4bc",
+   "request": "Romantic 4-night getaway in Los Angeles for a couple, rating 4.5 or higher, under $330 per night",
+   "outcome": "CONSENSUS",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Bright 1BR Private Room in Silver Lake",
+   "edited_to": null
+  },
+  {
+   "task_id": "8cf3d31f-04ea-4d17-92bc-7242af5ab5c1",
+   "request": "Cheap stay in Santa Cruz for a student, 2 nights, under $120 per night, wifi needed",
+   "outcome": "CONSENSUS",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Cozy 1BR Private Room in Eastside",
+   "edited_to": null
+  },
+  {
+   "task_id": "95a0eeec-348e-4ccb-bc65-78dd81c0f01a",
+   "request": "Group of 6 friends in Oakland for 3 nights, need parking, under $625 per night",
+   "outcome": "CONSENSUS",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Cozy 2BR Cabin in Montclair",
+   "edited_to": null
+  },
+  {
+   "task_id": "dc1745a4-e749-4afb-ba2e-0844a2346897",
+   "request": "Pet friendly place in San Francisco for 2 people and our dog, 4 nights, under $300 per night",
+   "outcome": "CONSENSUS",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Classic 1BR Cabin in Haight-Ashbury",
+   "edited_to": null
+  },
+  {
+   "task_id": "d0cd5071-d599-4c99-813d-c0dac4a2d38b",
+   "request": "Work trip in San Francisco for 2 nights, solo, quiet place with a desk and wifi, max $300",
+   "outcome": "CONSENSUS",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Sunny 1BR Private Room in SoMa",
+   "edited_to": null
+  },
+  {
+   "task_id": "bb874dea-d763-4749-9413-17bb45f0d735",
+   "request": "Family of 5 visiting San Jose for 3 nights, need parking and a kitchen, budget $425 per night",
+   "outcome": "CONSENSUS",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Charming 3BR House in Japantown",
+   "edited_to": null
+  },
+  {
+   "task_id": "2cb81f8d-0041-4db7-86d8-a49a0ae262e1",
+   "request": "Anniversary weekend in San Diego for two people, hot tub would be great, under $330",
+   "outcome": "CONSENSUS",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Charming 1BR Apartment in Little Italy",
+   "edited_to": null
+  },
+  {
+   "task_id": "04bea07a-5177-46fb-a3d8-30ed3a0bbcee",
+   "request": "Budget trip to Los Angeles, 2 guests, 2 nights, cheapest decent place under $120",
+   "outcome": "CONSENSUS",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Bright 1BR Private Room in Silver Lake",
+   "edited_to": null
+  },
+  {
+   "task_id": "0d2add9c-3bc9-442e-9333-ea4af51c6ab8",
+   "request": "Team offsite in Santa Cruz for 8 people, 3 nights, wifi and a workspace, under $625",
+   "outcome": "CONSENSUS",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Stylish 5BR Villa in Harbor",
+   "edited_to": null
+  },
+  {
+   "task_id": "ca4cba17-6eb1-4048-b076-25d486a414d0",
+   "request": "Traveling with a cat to Oakland, 2 guests, 4 nights, pet friendly with a washer, max $300",
+   "outcome": "CONSENSUS",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Stylish 1BR Cabin in Temescal",
+   "edited_to": null
+  },
+  {
+   "task_id": "51b2ccff-3307-4650-9422-5ad790eff98b",
+   "request": "Business trip to Oakland, 2 nights for 1 person, need wifi and a workspace, under $300 per night",
+   "outcome": "CONSENSUS",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Modern 1BR Private Room in Uptown",
+   "edited_to": null
+  },
+  {
+   "task_id": "05674c24-5962-4a89-b1b6-ecb9b8c9e422",
+   "request": "Family trip to San Francisco for 4 people, 3 nights, under $425 a night, with a kitchen and a washer",
+   "outcome": "CONSENSUS",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Classic 4BR House in Nob Hill",
+   "edited_to": null
+  },
+  {
+   "task_id": "c7f0e228-5241-4ae0-adeb-d45453a5ec0a",
+   "request": "Romantic 4-night getaway in San Jose for a couple, rating 4.5 or higher, under $330 per night",
+   "outcome": "RESOLVED_BY_RULE",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Bright 1BR Apartment in Willow Glen",
+   "edited_to": null
+  },
+  {
+   "task_id": "3b964e06-9c09-4c96-be1b-1bab200101c3",
+   "request": "Cheap stay in San Diego for a student, 2 nights, under $120 per night, wifi needed",
+   "outcome": "CONSENSUS",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Modern 1BR Private Room in North Park",
+   "edited_to": null
+  },
+  {
+   "task_id": "66a35d2e-ad3b-4643-9b1a-a10e563b37b4",
+   "request": "Group of 6 friends in Los Angeles for 3 nights, need parking, under $625 per night",
+   "outcome": "CONSENSUS",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Sunny 2BR Cabin in Silver Lake",
+   "edited_to": null
+  },
+  {
+   "task_id": "a4a937a1-10eb-47ac-8952-0a1e2c6c5edd",
+   "request": "Pet friendly place in Santa Cruz for 2 people and our dog, 4 nights, under $300 per night",
+   "outcome": "CONSENSUS",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Sunny 2BR House in Pleasure Point",
+   "edited_to": null
+  },
+  {
+   "task_id": "e38f9bc7-06f1-4d48-b132-999b8402893d",
+   "request": "Work trip in Santa Cruz for 2 nights, solo, quiet place with a desk and wifi, max $300",
+   "outcome": "CONSENSUS",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Sunny 2BR Apartment in Eastside",
+   "edited_to": null
+  },
+  {
+   "task_id": "40f8554e-45b2-4bdb-abfb-d3994109699f",
+   "request": "Family of 5 visiting Oakland for 3 nights, need parking and a kitchen, budget $425 per night",
+   "outcome": "CONSENSUS",
+   "by": "simulated",
+   "decision": "APPROVED",
+   "reason": "[simulated reviewer] meets everything asked for",
+   "recommended": "Cozy 2BR Cabin in Montclair",
+   "edited_to": null
+  },
+  {
+   "task_id": "9788262a-2a86-4128-8473-e1272b97213f",
+   "request": "Anniversary weekend in San Francisco for two people, hot tub would be great, under $330",
+   "outcome": "CONSENSUS",
+   "by": "human",
+   "decision": "APPROVED",
+   "reason": null,
+   "recommended": "Charming 1BR Condo in SoMa",
+   "edited_to": null
+  },
+  {
+   "task_id": "9c157b6a-3f99-4cb2-a27b-0277b2b0bd3f",
+   "request": "Budget trip to San Jose, 2 guests, 2 nights, cheapest decent place under $120",
+   "outcome": "RESOLVED_BY_RULE",
+   "by": "human",
+   "decision": "APPROVED",
+   "reason": null,
+   "recommended": "Bright 1BR Private Room in Willow Glen",
+   "edited_to": null
+  },
+  {
+   "task_id": "1a6d3453-baba-4813-8f38-57583aee85fc",
+   "request": "Team offsite in San Diego for 8 people, 3 nights, wifi and a workspace, under $625",
+   "outcome": "CONSENSUS",
+   "by": "human",
+   "decision": "APPROVED",
+   "reason": null,
+   "recommended": "Quiet 4BR Villa in La Jolla",
+   "edited_to": null
+  },
+  {
+   "task_id": "eb787598-9327-47d5-86a9-28458b81cec8",
+   "request": "Traveling with a cat to Los Angeles, 2 guests, 4 nights, pet friendly with a washer, max $300",
+   "outcome": "CONSENSUS",
+   "by": "human",
+   "decision": "APPROVED",
+   "reason": null,
+   "recommended": "Spacious 2BR House in Hollywood",
+   "edited_to": null
+  },
+  {
+   "task_id": "d83951cc-0b48-4467-af84-a31b43138572",
+   "request": "Business trip to Los Angeles, 2 nights for 1 person, need wifi and a workspace, under $300 per night",
+   "outcome": "CONSENSUS",
+   "by": "human",
+   "decision": "APPROVED",
+   "reason": null,
+   "recommended": "Bright 1BR Private Room in Silver Lake",
+   "edited_to": null
+  },
+  {
+   "task_id": "9b8d5f9d-b5df-48ca-90d8-b7414b76425d",
+   "request": "Family trip to Santa Cruz for 4 people, 3 nights, under $425 a night, with a kitchen and a washer",
+   "outcome": "CONSENSUS",
+   "by": "human",
+   "decision": "APPROVED",
+   "reason": null,
+   "recommended": "Stylish 2BR Cabin in Pleasure Point",
+   "edited_to": null
+  },
+  {
+   "task_id": "a721d7d2-4cd0-4489-9024-ec83b733a084",
+   "request": "Romantic 4-night getaway in Oakland for a couple, rating 4.5 or higher, under $330 per night",
+   "outcome": "CONSENSUS",
+   "by": "human",
+   "decision": "APPROVED",
+   "reason": null,
+   "recommended": "Sunny 4BR House in Rockridge",
+   "edited_to": null
+  },
+  {
+   "task_id": "d0bb7e44-f817-4dee-81a0-7e381107026b",
+   "request": "Cheap stay in San Francisco for a student, 2 nights, under $120 per night, wifi needed",
+   "outcome": "CONSENSUS",
+   "by": "human",
+   "decision": "APPROVED",
+   "reason": null,
+   "recommended": "Cozy 1BR Private Room in Nob Hill",
+   "edited_to": null
+  },
+  {
+   "task_id": "e8c32566-f65f-4cfb-9370-de3dcf0b6348",
+   "request": "Group of 6 friends in San Jose for 3 nights, need parking, under $625 per night",
+   "outcome": "RESOLVED_BY_RULE",
+   "by": "human",
+   "decision": "APPROVED",
+   "reason": null,
+   "recommended": "Spacious 4BR Villa in Downtown",
+   "edited_to": null
+  },
+  {
+   "task_id": "95aaa546-5513-4743-ad63-1970f27406a7",
+   "request": "Pet friendly place in San Diego for 2 people and our dog, 4 nights, under $300 per night",
+   "outcome": "CONSENSUS",
+   "by": "human",
+   "decision": "APPROVED",
+   "reason": null,
+   "recommended": "Quiet 1BR Condo in Little Italy",
+   "edited_to": null
+  },
+  {
+   "task_id": "2741fe8c-3422-4df4-915d-b2117e87b391",
+   "request": "Work trip in San Diego for 2 nights, solo, quiet place with a desk and wifi, max $300",
+   "outcome": "CONSENSUS",
+   "by": "human",
+   "decision": "APPROVED",
+   "reason": null,
+   "recommended": "Airy 1BR Private Room in Gaslamp",
+   "edited_to": null
+  },
+  {
+   "task_id": "f3755e82-7882-4fef-90f8-1ccfea821b6e",
+   "request": "Family of 5 visiting Los Angeles for 3 nights, need parking and a kitchen, budget $425 per night",
+   "outcome": "CONSENSUS",
+   "by": "human",
+   "decision": "APPROVED",
+   "reason": null,
+   "recommended": "Charming 3BR Condo in Hollywood",
+   "edited_to": null
+  },
+  {
+   "task_id": "7555b822-b727-4051-baa5-c3183974625c",
+   "request": "Anniversary weekend in Santa Cruz for two people, hot tub would be great, under $330",
+   "outcome": "CONSENSUS",
+   "by": "human",
+   "decision": "APPROVED",
+   "reason": null,
+   "recommended": "Cozy 1BR Private Room in Eastside",
+   "edited_to": null
+  },
+  {
+   "task_id": "b615bab4-3b28-4395-97ba-37f10c2b186e",
+   "request": "Budget trip to Oakland, 2 guests, 2 nights, cheapest decent place under $120",
+   "outcome": "CONSENSUS",
+   "by": "human",
+   "decision": "APPROVED",
+   "reason": null,
+   "recommended": "Modern 1BR Private Room in Uptown",
+   "edited_to": null
+  },
+  {
+   "task_id": "83b0f03c-f0f2-4dd8-b680-3f6c9be58660",
+   "request": "Team offsite in San Francisco for 8 people, 3 nights, wifi and a workspace, under $625",
+   "outcome": "CONSENSUS",
+   "by": "human",
+   "decision": "APPROVED",
+   "reason": null,
+   "recommended": "Modern 5BR House in Sunset",
+   "edited_to": null
+  }
+ ]
+}

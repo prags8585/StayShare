@@ -1,0 +1,9 @@
+{
+ "labelers": [
+  "labeler_A",
+  "labeler_LLM"
+ ],
+ "requests": 6,
+ "ceiling_precision_at_10": 0.6167,
+ "top_pick_agreement": 0.0
+}

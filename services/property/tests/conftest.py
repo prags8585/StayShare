@@ -137,6 +137,12 @@ def make_body(**over) -> dict:
 
 @pytest.fixture
 async def redis_client():
+    """Real Redis, or skip (like `db`): `make test` and CI run without the docker compose stack."""
     r = Redis.from_url(os.environ["REDIS_URL"], decode_responses=True)
+    try:
+        await asyncio.wait_for(r.ping(), 3)
+    except Exception:  # noqa: BLE001
+        await r.aclose()
+        pytest.skip("Redis not reachable (16379): start the docker compose stack")
     yield r
     await r.aclose()
