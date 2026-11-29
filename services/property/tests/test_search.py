@@ -104,7 +104,8 @@ async def test_pagination(client, guest_h):
 async def test_search_validation(client, guest_h):
     for body in ({"check_in": "2031-01-01"}, {"check_in": "2031-01-05", "check_out": "2031-01-01"},
                  {"min_price": 500, "max_price": 100}, {"amenities": ["jacuzzi"]}, {"strategy": "sphinx"},
-                 {"sort": "magic"}):
+                 {"sort": "magic"}, {"flexible_days": 1},
+                 {"check_in": "2031-01-01", "check_out": "2031-01-02", "flexible_days": 4}):
         res = await client.post("/properties/search", json=body, headers=guest_h)
         assert res.status_code == 400 and res.json()["error"]["code"] == "VALIDATION_ERROR", body
 
@@ -151,6 +152,35 @@ async def test_host_block_excludes_property(client, db, actors, guest_h, strateg
     assert p["property_id"] not in await all_ids(client, guest_h, check_in="2033-05-12", check_out="2033-05-13", **kw)
     assert p["property_id"] in await all_ids(client, guest_h, check_in="2033-05-14", check_out="2033-05-16", **kw)
     assert p["property_id"] in await all_ids(client, guest_h, check_in="2033-05-08", check_out="2033-05-10", **kw)
+
+
+@pytest.mark.parametrize("strategy", ["mysql", "mongo"])
+async def test_flexible_dates_return_nearest_available_window(client, actors, guest_h, strategy):
+    """Original feature: an exact conflict falls back to the nearest free date, once per property."""
+    from tests.conftest import make_body
+
+    host = await actors.host()
+    body = make_body()
+    body["title"] = "ZTEST Flexible date cabin"
+    p = (await client.post("/properties/create", json=body, headers=host["h"])).json()
+    await client_sync(client, p["property_id"])
+    blocked = await client.post("/properties/availability", json={
+        "property_id": p["property_id"], "action": "block",
+        "start_date": "2034-06-10", "end_date": "2034-06-11"}, headers=host["h"])
+    assert blocked.status_code == 200
+
+    exact = (await search(client, guest_h, host_id=host["id"], strategy=strategy,
+                          check_in="2034-06-10", check_out="2034-06-11")).json()
+    assert exact["items"] == []
+
+    flexible = (await search(client, guest_h, host_id=host["id"], strategy=strategy,
+                             check_in="2034-06-10", check_out="2034-06-11", flexible_days=3)).json()
+    assert flexible["total"] == 1 and len(flexible["items"]) == 1
+    result = flexible["items"][0]
+    assert result["property_id"] == p["property_id"]
+    assert result["available_check_in"] == "2034-06-09"
+    assert result["available_check_out"] == "2034-06-10"
+    assert result["date_shift_days"] == -1
 
 
 async def client_sync(client, pid):

@@ -34,6 +34,12 @@ export function PropertyCard({ p, saved, onToggleSave, saving, to }: {
         <p className="mt-1 text-sm text-slate-600">
           Sleeps {p.capacity} · {p.bedrooms} bedroom{p.bedrooms === 1 ? "" : "s"}
         </p>
+        {p.available_check_in && p.available_check_out && (
+          <p className="mt-2 rounded-lg bg-emerald-50 px-2.5 py-2 text-xs font-medium text-emerald-800">
+            {p.date_shift_days === 0 ? "Available for your exact dates" :
+              `Nearest opening: ${p.available_check_in} to ${p.available_check_out} (${p.date_shift_days! > 0 ? "+" : ""}${p.date_shift_days} days)`}
+          </p>
+        )}
         <p className="mt-2 flex flex-wrap gap-1">
           {p.amenities.slice(0, 5).map((a) => <Badge key={a}>{a.replace("_", " ")}</Badge>)}
           {p.amenities.length > 5 && <Badge>+{p.amenities.length - 5}</Badge>}

@@ -14,18 +14,22 @@ const TYPES: PropertyType[] = ["APARTMENT", "HOUSE", "CONDO", "CABIN", "VILLA", 
 interface Form {
   city: string; text: string; checkIn: string; checkOut: string; guests: string; minPrice: string; maxPrice: string;
   minRating: string; types: PropertyType[]; amenities: string[]; sort: NonNullable<SearchBody["sort"]>;
-  strategy: NonNullable<SearchBody["strategy"]>;
+  strategy: NonNullable<SearchBody["strategy"]>; flexibleDays: number;
 }
 const EMPTY: Form = {
   city: "", text: "", checkIn: "", checkOut: "", guests: "", minPrice: "", maxPrice: "", minRating: "",
-  types: [], amenities: [], sort: "relevance", strategy: "mysql",
+  types: [], amenities: [], sort: "relevance", strategy: "mysql", flexibleDays: 0,
 };
 
 function toBody(f: Form, page: number): SearchBody {
   const b: SearchBody = { sort: f.sort, strategy: f.strategy, page, page_size: 12 };
   if (f.city) b.city = f.city;
   if (f.text.trim()) b.text = f.text.trim();
-  if (f.checkIn && f.checkOut) { b.check_in = f.checkIn; b.check_out = f.checkOut; }
+  if (f.checkIn && f.checkOut) {
+    b.check_in = f.checkIn;
+    b.check_out = f.checkOut;
+    if (f.flexibleDays) b.flexible_days = f.flexibleDays;
+  }
   if (f.guests) b.guests = Number(f.guests);
   if (f.minPrice) b.min_price = Number(f.minPrice);
   if (f.maxPrice) b.max_price = Number(f.maxPrice);
@@ -93,6 +97,20 @@ export default function SearchPage() {
               </label>
               <DateRangePicker checkIn={form.checkIn} checkOut={form.checkOut}
                 onChange={(v) => setForm({ ...form, checkIn: v.checkIn, checkOut: v.checkOut })} />
+              <fieldset>
+                <legend className="mb-1 font-medium">Date flexibility</legend>
+                <div className="grid grid-cols-4 gap-1 rounded-lg bg-slate-100 p-1" aria-label="Date flexibility">
+                  {[0, 1, 2, 3].map((days) => (
+                    <button key={days} type="button" disabled={!form.checkIn || !form.checkOut}
+                      onClick={() => setForm({ ...form, flexibleDays: days })}
+                      className={`rounded-md px-2 py-1.5 text-xs font-medium transition ${form.flexibleDays === days
+                        ? "bg-white text-brand-700 shadow-sm" : "text-slate-600 hover:bg-white/70 disabled:opacity-40"}`}>
+                      {days === 0 ? "Exact" : `±${days} day${days === 1 ? "" : "s"}`}
+                    </button>
+                  ))}
+                </div>
+                <p className="mt-1 text-xs text-slate-500">We show the nearest available dates first.</p>
+              </fieldset>
               <div className="grid grid-cols-3 gap-2">
                 <label className="block">Guests
                   <input className={input} type="number" min={1} max={50} value={form.guests}
