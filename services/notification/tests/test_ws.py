@@ -100,6 +100,29 @@ async def test_cannot_listen_to_somebody_elses_user_channel(server):
     await ws.close()
 
 
+@pytest.mark.parametrize("role", ["guest", "host"])
+async def test_browser_style_user_channel_gets_personal_pushes(server, role):
+    """The frontend subscribes to user:<JWT sub> = user:guest:<uuid>; personal events must reach that name too."""
+    ws, uid = await connect(server, role)
+    me = f"user:{role}:{uid}"
+    assert (await ask(ws, action="subscribe", channel=me))["type"] == "subscribed"
+    guest, host = (uid, str(uuid.uuid4())) if role == "guest" else (str(uuid.uuid4()), uid)
+    await hub.dispatch(booking_event("approved", guest, host, str(uuid.uuid4())))
+    got = sorted([(await recv(ws))["channel"], (await recv(ws))["channel"]])
+    assert got == sorted([f"user:{uid}", me])
+    with pytest.raises(TimeoutError):  # exactly one push per name, never the other role's alias
+        await recv(ws, timeout=0.3)
+    await ws.close()
+
+
+@pytest.mark.parametrize("channel", ["user:guest:{other}", "user:host:{other}", "user:admin:{me}", "user:x:y:{me}"])
+async def test_cannot_use_an_alias_for_somebody_else(server, channel):
+    ws, uid = await connect(server)
+    r = await ask(ws, action="subscribe", channel=channel.format(other=uuid.uuid4(), me=uid))
+    assert r["type"] == "error" and r["code"] == "FORBIDDEN"
+    await ws.close()
+
+
 async def test_thread_channel_is_for_participants_only(server, mongo):
     from stayshare_common.db import get_mongo_db
 

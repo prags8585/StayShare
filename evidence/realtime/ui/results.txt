@@ -1,0 +1,11 @@
+﻿before: dates free, Request to book enabled in browser 1  PASS
+guest1 sees the dates taken without refresh               PASS  1099 ms after guest2 clicked
+within ~1 s (DoD)                                         PASS  1099 ms
+no page reload in browser 1                               PASS
+browser 1 submit button disabled                          PASS
+calendar greyed out the booked nights                     PASS  red days 4 -> 6
+guest2 sees PENDING                                       PASS
+stale submit refused with a clear message                 PASS  Those dates were just taken by another booking. Pick other dates.
+host sees the message without refresh                     PASS  1093 ms
+guest2 gets a live 'Booking confirmed' toast              PASS
+

@@ -21,35 +21,35 @@
   },
   "stale_submit": {
     "status": 409,
-    "message": "Dates 2029-05-10..2029-05-13 are no longer available"
+    "message": "Dates 2029-05-11..2029-05-14 are no longer available"
   },
   "booking_to_watcher_ms": {
     "n": 20,
-    "p50_ms": 93.5,
-    "p95_ms": 136.0,
-    "max_ms": 136.0,
-    "mean_ms": 91.9
+    "p50_ms": 329.0,
+    "p95_ms": 534.5,
+    "max_ms": 534.5,
+    "mean_ms": 330.3
   },
   "server_event_to_push_ms": {
     "n": 20,
-    "p50_ms": 10.0,
-    "p95_ms": 18.0,
-    "max_ms": 18.0,
-    "mean_ms": 10.2
+    "p50_ms": 42.0,
+    "p95_ms": 83.0,
+    "max_ms": 83.0,
+    "mean_ms": 46.4
   },
   "message_send_to_receiver_ms": {
     "n": 40,
-    "p50_ms": 58.3,
-    "p95_ms": 69.0,
-    "max_ms": 69.2,
-    "mean_ms": 58.5
+    "p50_ms": 99.2,
+    "p95_ms": 205.5,
+    "max_ms": 423.9,
+    "mean_ms": 111.0
   },
   "message_event_to_push_ms": {
     "n": 40,
-    "p50_ms": 5.0,
-    "p95_ms": 8.0,
-    "max_ms": 10.0,
-    "mean_ms": 5.0
+    "p50_ms": 37.0,
+    "p95_ms": 117.0,
+    "max_ms": 358.0,
+    "mean_ms": 51.0
   },
   "duplicate_message": {
     "sends": 3,
@@ -65,22 +65,22 @@
     ],
     "review_notifications": 1
   },
-  "reconnect_ms": 13.9,
+  "reconnect_ms": 37.5,
   "notification_service_stats": {
-    "uptime_s": 372,
+    "uptime_s": 131,
     "connections": 4,
-    "connections_total": 10,
+    "connections_total": 14,
     "channels": 6,
-    "events_received": 837,
-    "events_stale_skipped": 709,
-    "pushes": 296,
+    "events_received": 135,
+    "events_stale_skipped": 68,
+    "pushes": 164,
     "push_errors": 0,
     "latency_ms": {
-      "samples": 296,
-      "p50": 6.3,
-      "p95": 18.1,
-      "p99": 59.3,
-      "max": 60.2
+      "samples": 161,
+      "p50": 46.1,
+      "p95": 123.2,
+      "p99": 360.6,
+      "max": 366.4
     }
   },
   "all_checks_passed": true

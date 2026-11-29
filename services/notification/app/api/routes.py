@@ -16,7 +16,7 @@ import logging
 from fastapi import APIRouter, WebSocket, WebSocketDisconnect
 
 from app import dal
-from app.service import Hub, hub, parse_channel
+from app.service import Hub, hub, own_user_channel, parse_channel
 from stayshare_common.auth import decode_token
 from stayshare_common.errors import ApiError
 
@@ -33,7 +33,7 @@ async def control(ws: WebSocket, type_: str, **fields) -> None:
 async def can_subscribe(kind: str, ident: str, actor_id: str) -> str | None:
     """None if allowed, else the reason."""
     if kind == "user":
-        return None if ident == actor_id else "You can only subscribe to your own user channel"
+        return None if own_user_channel(ident, actor_id) else "You can only subscribe to your own user channel"
     if kind == "thread":
         members = await dal.thread_participants(ident)
         if members is None:
