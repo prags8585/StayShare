@@ -169,7 +169,7 @@ async def test_rating_updater_recomputes_and_invalidates(client, actors, redis_c
     assert last["rating"] == 3.5 and last["review_count"] == 4
 
 
-async def test_rating_updater_unknown_property_is_non_retryable():
+async def test_rating_updater_unknown_property_is_non_retryable(db):  # needs the real stores (or skips)
     with pytest.raises(NonRetryableError):
         await events.handle_rating(review_event(new_id(), new_id()))
 
