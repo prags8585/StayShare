@@ -1,6 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useEffect, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useParams, useSearchParams } from "react-router-dom";
 
 import { useAuth } from "../../../app/AuthContext";
 import { useLiveChannel } from "../../../shared/ws";
@@ -17,7 +17,9 @@ export default function PropertyDetailPage() {
   const { session } = useAuth();
   const qc = useQueryClient();
   const isGuest = session?.role === "guest";
-  const [range, setRange] = useState({ checkIn: "", checkOut: "" });
+  // ?check_in=&check_out= prefill the dates (used when a guest approves an AI recommendation)
+  const [params] = useSearchParams();
+  const [range, setRange] = useState({ checkIn: params.get("check_in") ?? "", checkOut: params.get("check_out") ?? "" });
 
   const prop = useQuery({ queryKey: ["property", id], queryFn: () => getProperty(id) });
   const avail = useQuery({ queryKey: ["availability", id], queryFn: () => availability({ property_id: id, action: "get" }) });

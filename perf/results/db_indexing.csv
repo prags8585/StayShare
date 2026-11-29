@@ -1,0 +1,3 @@
+index,explain,requests,throughput_rps,avg_ms,p50_ms,p95_ms,p99_ms,error_rate
+on,type=range key=idx_prop_search rows~1408,2000,112.3,402.2,388.0,674.0,803.0,0.0
+off,type=ALL key=None rows~21638,2000,99.6,445.8,439.0,727.0,872.0,0.0

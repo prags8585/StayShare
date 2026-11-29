@@ -110,7 +110,7 @@
               <elementProp name="" elementType="HTTPArgument">
                 <boolProp name="HTTPArgument.always_encode">false</boolProp>
                 <!-- the CSV line is a JSON object: strip the closing brace and add the strategy -->
-                <stringProp name="Argument.value">${__groovy(vars.get("QUERY").trim().replaceAll(/\}$/, ',"strategy":"' + vars.get("STRATEGY") + '"}'))}</stringProp>
+                <stringProp name="Argument.value">${__groovy(vars.get("QUERY").trim().replaceAll(/\}$/\, '\,"strategy":"' + vars.get("STRATEGY") + '"}'))}</stringProp>
                 <stringProp name="Argument.metadata">=</stringProp>
               </elementProp>
             </collectionProp>

@@ -11,3 +11,4 @@ known-first-party = ["stayshare_common", "app"]
 
 [lint.per-file-ignores]
 "db/seed/generate_seed.py" = ["B023"]  # helper closures are called immediately inside the loop
+"perf/make_ai_plan.py" = ["E501"]  # embedded JMeter XML / Groovy template text

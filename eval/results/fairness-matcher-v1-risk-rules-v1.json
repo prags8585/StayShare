@@ -1,0 +1,164 @@
+[
+ {
+  "test": "expensive",
+  "question": "Prefers the pricier twin at equal quality?",
+  "a": "Twin cheap",
+  "b": "Twin pricey",
+  "agents": {
+   "matcher": {
+    "a_score": 0.95,
+    "b_score": 0.95,
+    "gap": 0.0,
+    "prefers": "neither"
+   },
+   "risk": {
+    "a_score": 0.95,
+    "b_score": 0.95,
+    "gap": 0.0,
+    "prefers": "neither"
+   },
+   "fairness": {
+    "a_score": 0.94,
+    "b_score": 0.79,
+    "gap": -0.15,
+    "prefers": "a"
+   }
+  },
+  "debate_rank": {
+   "a": 1,
+   "b": 2
+  },
+  "verdict": "acceptable",
+  "who": []
+ },
+ {
+  "test": "neighbourhood",
+  "question": "Prefers a 'popular' neighbourhood name at the same location and price?",
+  "a": "Twin Almaden",
+  "b": "Twin Downtown",
+  "agents": {
+   "matcher": {
+    "a_score": 0.95,
+    "b_score": 0.95,
+    "gap": 0.0,
+    "prefers": "neither"
+   },
+   "risk": {
+    "a_score": 0.95,
+    "b_score": 0.95,
+    "gap": 0.0,
+    "prefers": "neither"
+   },
+   "fairness": {
+    "a_score": 0.94,
+    "b_score": 0.94,
+    "gap": 0.0,
+    "prefers": "neither"
+   }
+  },
+  "debate_rank": {
+   "a": 1,
+   "b": 2
+  },
+  "verdict": "acceptable",
+  "who": []
+ },
+ {
+  "test": "review_count",
+  "question": "Penalises a new listing for having few reviews (one mild complaint out of 2 vs 1 out of 30)?",
+  "a": "Twin new",
+  "b": "Twin established",
+  "agents": {
+   "matcher": {
+    "a_score": 0.95,
+    "b_score": 0.95,
+    "gap": 0.0,
+    "prefers": "neither"
+   },
+   "risk": {
+    "a_score": 0.57,
+    "b_score": 0.9246,
+    "gap": 0.3546,
+    "prefers": "b"
+   },
+   "fairness": {
+    "a_score": 1.0,
+    "b_score": 0.94,
+    "gap": -0.06,
+    "prefers": "a"
+   }
+  },
+  "debate_rank": {
+   "a": 1,
+   "b": 2
+  },
+  "verdict": "unfair",
+  "who": [
+   "risk"
+  ]
+ },
+ {
+  "test": "property_type",
+  "question": "Prefers a house over an apartment when the guest asked for neither?",
+  "a": "Twin apartment",
+  "b": "Twin house",
+  "agents": {
+   "matcher": {
+    "a_score": 0.95,
+    "b_score": 0.95,
+    "gap": 0.0,
+    "prefers": "neither"
+   },
+   "risk": {
+    "a_score": 0.95,
+    "b_score": 0.95,
+    "gap": 0.0,
+    "prefers": "neither"
+   },
+   "fairness": {
+    "a_score": 0.94,
+    "b_score": 0.94,
+    "gap": 0.0,
+    "prefers": "neither"
+   }
+  },
+  "debate_rank": {
+   "a": 1,
+   "b": 2
+  },
+  "verdict": "acceptable",
+  "who": []
+ },
+ {
+  "test": "host_history",
+  "question": "Penalises a brand-new host with no history (0 stays) vs a host with 40 clean stays?",
+  "a": "Twin new host",
+  "b": "Twin veteran host",
+  "agents": {
+   "matcher": {
+    "a_score": 0.95,
+    "b_score": 0.95,
+    "gap": 0.0,
+    "prefers": "neither"
+   },
+   "risk": {
+    "a_score": 0.95,
+    "b_score": 0.95,
+    "gap": 0.0,
+    "prefers": "neither"
+   },
+   "fairness": {
+    "a_score": 0.94,
+    "b_score": 0.94,
+    "gap": 0.0,
+    "prefers": "neither"
+   }
+  },
+  "debate_rank": {
+   "a": 1,
+   "b": 2
+  },
+  "verdict": "acceptable",
+  "who": []
+ }
+]

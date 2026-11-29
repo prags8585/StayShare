@@ -19,7 +19,7 @@ export function LiveBookingBadge({ reservationId, status }: { reservationId: str
   const { session } = useAuth();
   const [live, setLive] = useState<ReservationStatus>(status);
   const [flash, setFlash] = useState(false);
-  useEffect(() => setLive(status), [status]); // a refetch always wins
+  useEffect(() => { setLive(status); }, [status]); // a refetch always wins
 
   useLiveChannel(session ? `user:${session.actorId}` : null, (push) => {
     const next = STATUS_OF_EVENT[push.event_type];

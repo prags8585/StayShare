@@ -1,0 +1,194 @@
+{
+ "before": {
+  "matcher_top5": [
+   "10cc4604-28b2-4b1b-8a9f-1d5983e8b700",
+   "c05db774-132a-4e58-aa57-e880de9205ea",
+   "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c",
+   "cc16ab4e-97b0-48b0-8626-67fccedcf5bf",
+   "b390b059-207b-4e21-a7e8-d18eddf6d4ac"
+  ],
+  "debate_top10": [
+   "cc16ab4e-97b0-48b0-8626-67fccedcf5bf",
+   "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c",
+   "10cc4604-28b2-4b1b-8a9f-1d5983e8b700",
+   "b390b059-207b-4e21-a7e8-d18eddf6d4ac",
+   "c05db774-132a-4e58-aa57-e880de9205ea",
+   "8334e524-5f8a-4e3c-9e9d-095bd17ad9bd",
+   "2ec75a83-bffa-4a4f-8f19-72db3370dc1d",
+   "7c2cfbcf-0770-418f-8916-01472875ad5d",
+   "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+   "c9c67b51-ef13-464b-9ad2-bb72b04ba584"
+  ],
+  "outcome": "RESOLVED_BY_RULE",
+  "components": {
+   "10cc4604-28b2-4b1b-8a9f-1d5983e8b700": {
+    "amenities": 1.0,
+    "price": 1.0,
+    "rating": 1.0,
+    "location": 0.801
+   },
+   "c05db774-132a-4e58-aa57-e880de9205ea": {
+    "amenities": 1.0,
+    "price": 1.0,
+    "rating": 1.0,
+    "location": 0.738
+   },
+   "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c": {
+    "amenities": 1.0,
+    "price": 1.0,
+    "rating": 1.0,
+    "location": 0.656
+   },
+   "cc16ab4e-97b0-48b0-8626-67fccedcf5bf": {
+    "amenities": 1.0,
+    "price": 1.0,
+    "rating": 0.75,
+    "location": 0.805
+   },
+   "b390b059-207b-4e21-a7e8-d18eddf6d4ac": {
+    "amenities": 1.0,
+    "price": 1.0,
+    "rating": 0.665,
+    "location": 0.612
+   },
+   "8334e524-5f8a-4e3c-9e9d-095bd17ad9bd": {
+    "amenities": 1.0,
+    "price": 1.0,
+    "rating": 0.7,
+    "location": 0.509
+   },
+   "b4dea4a4-d900-4a4b-bf31-78464600fc5f": {
+    "amenities": 1.0,
+    "price": 0.968,
+    "rating": 0.5,
+    "location": 0.905
+   },
+   "2ec75a83-bffa-4a4f-8f19-72db3370dc1d": {
+    "amenities": 1.0,
+    "price": 1.0,
+    "rating": 0.5,
+    "location": 0.611
+   },
+   "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9": {
+    "amenities": 0.5,
+    "price": 1.0,
+    "rating": 1.0,
+    "location": 0.862
+   },
+   "1521ad35-560f-4e2d-a1d7-243225e42403": {
+    "amenities": 1.0,
+    "price": 1.0,
+    "rating": 0.25,
+    "location": 0.804
+   }
+  },
+  "scores": {
+   "10cc4604-28b2-4b1b-8a9f-1d5983e8b700": 0.9801,
+   "c05db774-132a-4e58-aa57-e880de9205ea": 0.9738,
+   "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c": 0.9656,
+   "cc16ab4e-97b0-48b0-8626-67fccedcf5bf": 0.918,
+   "b390b059-207b-4e21-a7e8-d18eddf6d4ac": 0.8775,
+   "8334e524-5f8a-4e3c-9e9d-095bd17ad9bd": 0.8759,
+   "b4dea4a4-d900-4a4b-bf31-78464600fc5f": 0.8561,
+   "2ec75a83-bffa-4a4f-8f19-72db3370dc1d": 0.8361,
+   "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9": 0.8112,
+   "1521ad35-560f-4e2d-a1d7-243225e42403": 0.7929
+  }
+ },
+ "after": {
+  "matcher_top5": [
+   "10cc4604-28b2-4b1b-8a9f-1d5983e8b700",
+   "c05db774-132a-4e58-aa57-e880de9205ea",
+   "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c",
+   "cc16ab4e-97b0-48b0-8626-67fccedcf5bf",
+   "b390b059-207b-4e21-a7e8-d18eddf6d4ac"
+  ],
+  "debate_top10": [
+   "cc16ab4e-97b0-48b0-8626-67fccedcf5bf",
+   "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c",
+   "b390b059-207b-4e21-a7e8-d18eddf6d4ac",
+   "c05db774-132a-4e58-aa57-e880de9205ea",
+   "10cc4604-28b2-4b1b-8a9f-1d5983e8b700",
+   "8334e524-5f8a-4e3c-9e9d-095bd17ad9bd",
+   "2ec75a83-bffa-4a4f-8f19-72db3370dc1d",
+   "7c2cfbcf-0770-418f-8916-01472875ad5d",
+   "c9c67b51-ef13-464b-9ad2-bb72b04ba584",
+   "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9"
+  ],
+  "outcome": "RESOLVED_BY_RULE",
+  "components": {
+   "10cc4604-28b2-4b1b-8a9f-1d5983e8b700": {
+    "amenities": 1.0,
+    "price": 1.0,
+    "rating": 1.0,
+    "location": 0.801
+   },
+   "c05db774-132a-4e58-aa57-e880de9205ea": {
+    "amenities": 1.0,
+    "price": 1.0,
+    "rating": 1.0,
+    "location": 0.738
+   },
+   "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c": {
+    "amenities": 1.0,
+    "price": 1.0,
+    "rating": 1.0,
+    "location": 0.656
+   },
+   "cc16ab4e-97b0-48b0-8626-67fccedcf5bf": {
+    "amenities": 1.0,
+    "price": 1.0,
+    "rating": 0.75,
+    "location": 0.805
+   },
+   "b390b059-207b-4e21-a7e8-d18eddf6d4ac": {
+    "amenities": 1.0,
+    "price": 1.0,
+    "rating": 0.665,
+    "location": 0.612
+   },
+   "8334e524-5f8a-4e3c-9e9d-095bd17ad9bd": {
+    "amenities": 1.0,
+    "price": 1.0,
+    "rating": 0.7,
+    "location": 0.509
+   },
+   "b4dea4a4-d900-4a4b-bf31-78464600fc5f": {
+    "amenities": 1.0,
+    "price": 0.968,
+    "rating": 0.5,
+    "location": 0.905
+   },
+   "2ec75a83-bffa-4a4f-8f19-72db3370dc1d": {
+    "amenities": 1.0,
+    "price": 1.0,
+    "rating": 0.5,
+    "location": 0.611
+   },
+   "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9": {
+    "amenities": 0.5,
+    "price": 1.0,
+    "rating": 1.0,
+    "location": 0.862
+   },
+   "1521ad35-560f-4e2d-a1d7-243225e42403": {
+    "amenities": 1.0,
+    "price": 1.0,
+    "rating": 0.25,
+    "location": 0.804
+   }
+  },
+  "scores": {
+   "10cc4604-28b2-4b1b-8a9f-1d5983e8b700": 0.9872,
+   "c05db774-132a-4e58-aa57-e880de9205ea": 0.9832,
+   "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c": 0.9779,
+   "cc16ab4e-97b0-48b0-8626-67fccedcf5bf": 0.9473,
+   "b390b059-207b-4e21-a7e8-d18eddf6d4ac": 0.9212,
+   "8334e524-5f8a-4e3c-9e9d-095bd17ad9bd": 0.9202,
+   "b4dea4a4-d900-4a4b-bf31-78464600fc5f": 0.8962,
+   "2ec75a83-bffa-4a4f-8f19-72db3370dc1d": 0.8946,
+   "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9": 0.8786,
+   "1521ad35-560f-4e2d-a1d7-243225e42403": 0.8669
+  }
+ }
+}

@@ -4,6 +4,7 @@ import { createBrowserRouter, Navigate } from "react-router-dom";
 
 import AiAssistantPage from "../features/ai/pages/AssistantPage";
 import AiAssistantTaskPage from "../features/ai/pages/AssistantTaskPage";
+import AiReviewPage from "../features/ai/pages/ReviewPage";
 import HostAssistantPage from "../features/ai/pages/HostAssistantPage";
 import HostReservationsPage from "../features/bookings/pages/HostReservationsPage";
 import TripDetailPage from "../features/bookings/pages/TripDetailPage";
@@ -76,6 +77,7 @@ export const router = createBrowserRouter([
       { path: "/traces/:traceId", element: any(<TraceDetailPage />) },
       // ai (E)
       { path: "/assistant", element: guest(<AiAssistantPage />) },
+      { path: "/assistant/review", element: guest(<AiReviewPage />) },
       { path: "/assistant/:taskId", element: guest(<AiAssistantTaskPage />) },
       { path: "/host/assistant", element: host(<HostAssistantPage />) },
       { path: "*", element: <Navigate to="/" replace /> },

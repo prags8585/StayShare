@@ -1,0 +1,1708 @@
+{
+ "models": {
+  "small": "qwen3:4b",
+  "frontier": "qwen3:8b"
+ },
+ "requests": 50,
+ "small": {
+  "field_accuracy": 0.973,
+  "fully_correct": 0.84,
+  "per_field": {
+   "city": 1.0,
+   "nights": 0.92,
+   "guests": 1.0,
+   "max_nightly_price": 0.92,
+   "required_amenities": 1.0,
+   "min_rating": 1.0
+  },
+  "p50_ms": 5639.5,
+  "mean_ms": 5737
+ },
+ "frontier": {
+  "field_accuracy": 0.973,
+  "fully_correct": 0.84,
+  "per_field": {
+   "city": 1.0,
+   "nights": 0.92,
+   "guests": 1.0,
+   "max_nightly_price": 1.0,
+   "required_amenities": 0.92,
+   "min_rating": 1.0
+  },
+  "p50_ms": 10132.0,
+  "mean_ms": 10223
+ },
+ "routed": {
+  "field_accuracy": 0.973,
+  "fully_correct": 0.84,
+  "per_field": {
+   "city": 1.0,
+   "nights": 0.92,
+   "guests": 1.0,
+   "max_nightly_price": 0.92,
+   "required_amenities": 1.0,
+   "min_rating": 1.0
+  },
+  "p50_ms": 5700.5,
+  "mean_ms": 6086
+ },
+ "routing_share_small": 0.92,
+ "cost_units": {
+  "all_frontier": 500,
+  "all_small": 50,
+  "routed": 86
+ },
+ "routing_saving_vs_frontier": 0.828,
+ "rows": [
+  {
+   "request_id": "R01",
+   "text": "Business trip to San Jose, 2 nights for 1 person, need wifi and a workspace, under $300 per night",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 4971,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10447,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 4971
+  },
+  {
+   "request_id": "R02",
+   "text": "Family trip to San Diego for 4 people, 3 nights, under $425 a night, with a kitchen and a washer",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5345,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 11645,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5345
+  },
+  {
+   "request_id": "R03",
+   "text": "Romantic 4-night getaway in Los Angeles for a couple, rating 4.5 or higher, under $330 per night",
+   "routed_tier": "frontier",
+   "route_reason": "long or hedged request",
+   "small_ms": 7569,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 11191,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 11191
+  },
+  {
+   "request_id": "R04",
+   "text": "Cheap stay in Santa Cruz for a student, 2 nights, under $120 per night, wifi needed",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 6999,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 11084,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 6999
+  },
+  {
+   "request_id": "R05",
+   "text": "Group of 6 friends in Oakland for 3 nights, need parking, under $625 per night",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 6433,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 11915,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 6433
+  },
+  {
+   "request_id": "R06",
+   "text": "Pet friendly place in San Francisco for 2 people and our dog, 4 nights, under $300 per night",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 7142,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10553,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": false,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 7142
+  },
+  {
+   "request_id": "R07",
+   "text": "Work trip in San Francisco for 2 nights, solo, quiet place with a desk and wifi, max $300",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 6222,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": false,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10018,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": false,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 6222
+  },
+  {
+   "request_id": "R08",
+   "text": "Family of 5 visiting San Jose for 3 nights, need parking and a kitchen, budget $425 per night",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5129,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10520,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5129
+  },
+  {
+   "request_id": "R09",
+   "text": "Anniversary weekend in San Diego for two people, hot tub would be great, under $330",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5705,
+   "small_ok": {
+    "city": true,
+    "nights": false,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10369,
+   "frontier_ok": {
+    "city": true,
+    "nights": false,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": false,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5705
+  },
+  {
+   "request_id": "R10",
+   "text": "Budget trip to Los Angeles, 2 guests, 2 nights, cheapest decent place under $120",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5153,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9467,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5153
+  },
+  {
+   "request_id": "R11",
+   "text": "Team offsite in Santa Cruz for 8 people, 3 nights, wifi and a workspace, under $625",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5886,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10565,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5886
+  },
+  {
+   "request_id": "R12",
+   "text": "Traveling with a cat to Oakland, 2 guests, 4 nights, pet friendly with a washer, max $300",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5693,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9989,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5693
+  },
+  {
+   "request_id": "R13",
+   "text": "Business trip to Oakland, 2 nights for 1 person, need wifi and a workspace, under $300 per night",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 6107,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9485,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 6107
+  },
+  {
+   "request_id": "R14",
+   "text": "Family trip to San Francisco for 4 people, 3 nights, under $425 a night, with a kitchen and a washer",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5696,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 11955,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5696
+  },
+  {
+   "request_id": "R15",
+   "text": "Romantic 4-night getaway in San Jose for a couple, rating 4.5 or higher, under $330 per night",
+   "routed_tier": "frontier",
+   "route_reason": "long or hedged request",
+   "small_ms": 5368,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10003,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 10003
+  },
+  {
+   "request_id": "R16",
+   "text": "Cheap stay in San Diego for a student, 2 nights, under $120 per night, wifi needed",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 6034,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10059,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 6034
+  },
+  {
+   "request_id": "R17",
+   "text": "Group of 6 friends in Los Angeles for 3 nights, need parking, under $625 per night",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 6452,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10590,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 6452
+  },
+  {
+   "request_id": "R18",
+   "text": "Pet friendly place in Santa Cruz for 2 people and our dog, 4 nights, under $300 per night",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5102,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9925,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": false,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5102
+  },
+  {
+   "request_id": "R19",
+   "text": "Work trip in Santa Cruz for 2 nights, solo, quiet place with a desk and wifi, max $300",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5777,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": false,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10418,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": false,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5777
+  },
+  {
+   "request_id": "R20",
+   "text": "Family of 5 visiting Oakland for 3 nights, need parking and a kitchen, budget $425 per night",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5724,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9271,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5724
+  },
+  {
+   "request_id": "R21",
+   "text": "Anniversary weekend in San Francisco for two people, hot tub would be great, under $330",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5091,
+   "small_ok": {
+    "city": true,
+    "nights": false,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9869,
+   "frontier_ok": {
+    "city": true,
+    "nights": false,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": false,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5091
+  },
+  {
+   "request_id": "R22",
+   "text": "Budget trip to San Jose, 2 guests, 2 nights, cheapest decent place under $120",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 4416,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9670,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 4416
+  },
+  {
+   "request_id": "R23",
+   "text": "Team offsite in San Diego for 8 people, 3 nights, wifi and a workspace, under $625",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 6435,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9976,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 6435
+  },
+  {
+   "request_id": "R24",
+   "text": "Traveling with a cat to Los Angeles, 2 guests, 4 nights, pet friendly with a washer, max $300",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5140,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10979,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5140
+  },
+  {
+   "request_id": "R25",
+   "text": "Business trip to Los Angeles, 2 nights for 1 person, need wifi and a workspace, under $300 per night",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5371,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10136,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5371
+  },
+  {
+   "request_id": "R26",
+   "text": "Family trip to Santa Cruz for 4 people, 3 nights, under $425 a night, with a kitchen and a washer",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5586,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10700,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5586
+  },
+  {
+   "request_id": "R27",
+   "text": "Romantic 4-night getaway in Oakland for a couple, rating 4.5 or higher, under $330 per night",
+   "routed_tier": "frontier",
+   "route_reason": "long or hedged request",
+   "small_ms": 5125,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10005,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 10005
+  },
+  {
+   "request_id": "R28",
+   "text": "Cheap stay in San Francisco for a student, 2 nights, under $120 per night, wifi needed",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 6809,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9933,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 6809
+  },
+  {
+   "request_id": "R29",
+   "text": "Group of 6 friends in San Jose for 3 nights, need parking, under $625 per night",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5825,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10503,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5825
+  },
+  {
+   "request_id": "R30",
+   "text": "Pet friendly place in San Diego for 2 people and our dog, 4 nights, under $300 per night",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5164,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10167,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": false,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5164
+  },
+  {
+   "request_id": "R31",
+   "text": "Work trip in San Diego for 2 nights, solo, quiet place with a desk and wifi, max $300",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 6677,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": false,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10336,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": false,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 6677
+  },
+  {
+   "request_id": "R32",
+   "text": "Family of 5 visiting Los Angeles for 3 nights, need parking and a kitchen, budget $425 per night",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 6268,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9842,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 6268
+  },
+  {
+   "request_id": "R33",
+   "text": "Anniversary weekend in Santa Cruz for two people, hot tub would be great, under $330",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5300,
+   "small_ok": {
+    "city": true,
+    "nights": false,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 8905,
+   "frontier_ok": {
+    "city": true,
+    "nights": false,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": false,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5300
+  },
+  {
+   "request_id": "R34",
+   "text": "Budget trip to Oakland, 2 guests, 2 nights, cheapest decent place under $120",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 4971,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9466,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 4971
+  },
+  {
+   "request_id": "R35",
+   "text": "Team offsite in San Francisco for 8 people, 3 nights, wifi and a workspace, under $625",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 6531,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9548,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 6531
+  },
+  {
+   "request_id": "R36",
+   "text": "Traveling with a cat to San Jose, 2 guests, 4 nights, pet friendly with a washer, max $300",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5270,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10316,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5270
+  },
+  {
+   "request_id": "R37",
+   "text": "Business trip to San Jose, 2 nights for 1 person, need wifi and a workspace, under $300 per night",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5392,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10128,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5392
+  },
+  {
+   "request_id": "R38",
+   "text": "Family trip to San Diego for 4 people, 3 nights, under $425 a night, with a kitchen and a washer",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5005,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10171,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5005
+  },
+  {
+   "request_id": "R39",
+   "text": "Romantic 4-night getaway in Los Angeles for a couple, rating 4.5 or higher, under $330 per night",
+   "routed_tier": "frontier",
+   "route_reason": "long or hedged request",
+   "small_ms": 6105,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10416,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 10416
+  },
+  {
+   "request_id": "R40",
+   "text": "Cheap stay in Santa Cruz for a student, 2 nights, under $120 per night, wifi needed",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 6011,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9743,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 6011
+  },
+  {
+   "request_id": "R41",
+   "text": "Group of 6 friends in Oakland for 3 nights, need parking, under $625 per night",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5247,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9847,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5247
+  },
+  {
+   "request_id": "R42",
+   "text": "Pet friendly place in San Francisco for 2 people and our dog, 4 nights, under $300 per night",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 6662,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9369,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": false,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 6662
+  },
+  {
+   "request_id": "R43",
+   "text": "Work trip in San Francisco for 2 nights, solo, quiet place with a desk and wifi, max $300",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5444,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": false,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9990,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": false,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5444
+  },
+  {
+   "request_id": "R44",
+   "text": "Family of 5 visiting San Jose for 3 nights, need parking and a kitchen, budget $425 per night",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5201,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10757,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5201
+  },
+  {
+   "request_id": "R45",
+   "text": "Anniversary weekend in San Diego for two people, hot tub would be great, under $330",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5267,
+   "small_ok": {
+    "city": true,
+    "nights": false,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9290,
+   "frontier_ok": {
+    "city": true,
+    "nights": false,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": false,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5267
+  },
+  {
+   "request_id": "R46",
+   "text": "Budget trip to Los Angeles, 2 guests, 2 nights, cheapest decent place under $120",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 4773,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9543,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 4773
+  },
+  {
+   "request_id": "R47",
+   "text": "Team offsite in Santa Cruz for 8 people, 3 nights, wifi and a workspace, under $625",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 6575,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 9946,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 6575
+  },
+  {
+   "request_id": "R48",
+   "text": "Traveling with a cat to Oakland, 2 guests, 4 nights, pet friendly with a washer, max $300",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5573,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10591,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5573
+  },
+  {
+   "request_id": "R49",
+   "text": "Business trip to Oakland, 2 nights for 1 person, need wifi and a workspace, under $300 per night",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5869,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 10156,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5869
+  },
+  {
+   "request_id": "R50",
+   "text": "Family trip to San Francisco for 4 people, 3 nights, under $425 a night, with a kitchen and a washer",
+   "routed_tier": "small",
+   "route_reason": "city, budget and party size are explicit; no hedging",
+   "small_ms": 5239,
+   "small_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "frontier_ms": 11400,
+   "frontier_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ok": {
+    "city": true,
+    "nights": true,
+    "guests": true,
+    "max_nightly_price": true,
+    "required_amenities": true,
+    "min_rating": true
+   },
+   "routed_ms": 5239
+  }
+ ]
+}

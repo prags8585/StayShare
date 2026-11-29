@@ -1,0 +1,32 @@
+{
+ "machine": {
+  "os": "macOS-15.7.4-arm64-arm-64bit",
+  "cpu": "Apple M4",
+  "cores": "10",
+  "memory_gb": 16.0,
+  "docker": "10 CPUs, 12528967680 bytes",
+  "jmeter": "5.6.3",
+  "date": "2026-11-29T00:37:29+00:00"
+ },
+ "experiment": "booking request end to end",
+ "threads": 16,
+ "loops": 25,
+ "plan": "perf/jmeter/booking_request.jmx",
+ "decision": "booking.requested timestamp (API) -> booking.pending/rejected (worker)",
+ "rows": [
+  {
+   "ack_requests": 400,
+   "ack_throughput_rps": 178.7,
+   "ack_avg_ms": 27.1,
+   "ack_p50_ms": 22.0,
+   "ack_p95_ms": 48.0,
+   "ack_p99_ms": 64.0,
+   "ack_error_rate": 0.0,
+   "decided": 400,
+   "stored": 400,
+   "decision_p50_ms": 1698.0,
+   "decision_p95_ms": 2714.0,
+   "decision_p99_ms": 2744.0
+  }
+ ]
+}
