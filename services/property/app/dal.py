@@ -48,9 +48,15 @@ _PROP_COLS = ("p.property_id, p.host_id, p.title, p.description, p.property_type
               "CAST(p.bathrooms AS DOUBLE) AS bathrooms, CAST(p.nightly_price AS DOUBLE) AS nightly_price, "
               "CAST(p.cleaning_fee AS DOUBLE) AS cleaning_fee, p.status, CAST(p.rating AS DOUBLE) AS rating, "
               "p.review_count, p.version, p.created_datetime, p.updated_datetime")
-_SUMMARY_COLS = ("p.property_id, p.host_id, p.title, p.city, p.neighborhood, p.property_type, p.capacity, "
-                 "p.bedrooms, CAST(p.nightly_price AS DOUBLE) AS nightly_price, CAST(p.rating AS DOUBLE) AS rating, "
-                 "p.review_count, p.status")
+_SUMMARY_COLS = (
+    "p.property_id, p.host_id, p.title, p.city, p.neighborhood, "
+    "CAST(p.latitude AS DOUBLE) AS latitude, "
+    "CAST(p.longitude AS DOUBLE) AS longitude, "
+    "p.property_type, p.capacity, p.bedrooms, "
+    "CAST(p.nightly_price AS DOUBLE) AS nightly_price, "
+    "CAST(p.rating AS DOUBLE) AS rating, "
+    "p.review_count, p.status"
+)
 
 # Overlap rule (main.md 7.1): existing.start < new.end AND new.start < existing.end   (end dates are exclusive)
 _TAKEN_RESERVATION = ("SELECT 1 FROM reservations r WHERE r.property_id = p.property_id "
@@ -267,9 +273,14 @@ async def search_mongo(q: dict[str, Any], statuses: list[str]) -> tuple[list[dic
            .limit(q["page_size"]))
     items = []
     async for d in cur:
-        items.append({k: d.get(k) for k in ("property_id", "host_id", "title", "city", "neighborhood",
-                                            "property_type", "capacity", "bedrooms", "nightly_price", "rating",
-                                            "review_count", "amenities", "status")})
+        items.append({
+            k: d.get(k)
+            for k in (
+                "property_id", "host_id", "title", "city", "neighborhood",
+                "latitude", "longitude", "property_type", "capacity", "bedrooms",
+                "nightly_price", "rating", "review_count", "amenities", "status"
+            )
+        })
     return items, total
 
 
@@ -278,9 +289,15 @@ async def build_search_doc(pid: str) -> dict[str, Any] | None:
     p = await get_property(pid)
     if p is None or p["status"] == "DELETED":
         return None
-    doc = {k: p[k] for k in ("property_id", "host_id", "title", "city", "neighborhood", "property_type", "capacity",
-                             "bedrooms", "nightly_price", "cleaning_fee", "amenities", "rating", "review_count",
-                             "status", "version")}
+    doc = {
+        k: p[k]
+        for k in (
+            "property_id", "host_id", "title", "city", "neighborhood",
+            "latitude", "longitude", "property_type", "capacity", "bedrooms",
+            "nightly_price", "cleaning_fee", "amenities", "rating",
+            "review_count", "status", "version"
+        )
+    }
     if p["latitude"] is not None and p["longitude"] is not None:
         doc["location"] = {"type": "Point", "coordinates": [p["longitude"], p["latitude"]]}
     doc["synced_at"] = datetime.now(UTC)

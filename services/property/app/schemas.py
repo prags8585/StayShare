@@ -124,6 +124,8 @@ class PropertySummary(BaseModel):
     capacity: int
     bedrooms: int
     nightly_price: float
+    latitude: float | None = None
+    longitude: float | None = None
     rating: float | None = None
     review_count: int
     amenities: list[str]

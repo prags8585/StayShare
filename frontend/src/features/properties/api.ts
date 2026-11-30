@@ -13,6 +13,8 @@ export interface PropertySummary {
   host_id: string;
   title: string;
   city: string;
+  latitude?: number | null;
+  longitude?: number | null;
   neighborhood?: string | null;
   property_type: PropertyType;
   capacity: number;

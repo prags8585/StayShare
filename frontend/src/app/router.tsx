@@ -9,6 +9,7 @@ import HostAssistantPage from "../features/ai/pages/HostAssistantPage";
 import HostReservationsPage from "../features/bookings/pages/HostReservationsPage";
 import TripDetailPage from "../features/bookings/pages/TripDetailPage";
 import TripsPage from "../features/bookings/pages/TripsPage";
+import DestinationsPage from "../features/properties/pages/DestinationsPage";
 import AiDashboardPage from "../features/dashboards/pages/AiDashboardPage";
 import GuestDashboardPage from "../features/dashboards/pages/GuestDashboardPage";
 import HostDashboardPage from "../features/dashboards/pages/HostDashboardPage";
@@ -35,7 +36,12 @@ import { RequireAuth } from "./RequireAuth";
 function Home() {
   const { session } = useAuth();
   if (!session) return <Navigate to="/login" replace />;
-  return <Navigate to={session.role === "host" ? "/host/listings" : "/search"} replace />;
+  return (
+  <Navigate
+    to={session.role === "host" ? "/host/listings" : "/destinations"}
+    replace
+  />
+);
 }
 
 const guest = (el: JSX.Element) => <RequireAuth role="guest">{el}</RequireAuth>;
@@ -53,6 +59,7 @@ export const router = createBrowserRouter([
       { path: "/profile", element: any(<ProfilePage />) },
       // properties (B)
       { path: "/search", element: any(<SearchPage />) },
+      { path: "/destinations", element: guest(<DestinationsPage />) },
       { path: "/properties/:id", element: any(<PropertyDetailPage />) },
       { path: "/saved", element: guest(<SavedPage />) },
       { path: "/host/listings", element: host(<HostListingsPage />) },

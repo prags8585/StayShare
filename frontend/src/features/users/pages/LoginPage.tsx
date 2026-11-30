@@ -22,7 +22,7 @@ export default function LoginPage() {
     setError(null);
     try {
       await login(email, password, role);
-      navigate(from ?? (role === "host" ? "/host/listings" : "/search"), { replace: true });
+      navigate(from ?? (role === "host" ? "/host/listings" : "/destinations"), { replace: true });
     } catch (err) {
       setError(err);
     } finally {
@@ -36,8 +36,8 @@ export default function LoginPage() {
   }
 
   return (
-    <div className="mx-auto max-w-sm">
-      <Card title="Log in to StayShare">
+    <div className="login-page">
+      <Card title="Log in to StayShare" className="login-card">
         <form onSubmit={submit} className="space-y-4">
           <div className="grid grid-cols-2 gap-2 rounded-lg bg-slate-100 p-1 text-sm">
             {(["guest", "host"] as const).map((r) => (
