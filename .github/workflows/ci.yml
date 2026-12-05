@@ -27,6 +27,7 @@ jobs:
       - run: for f in services/*/requirements.txt; do .venv/bin/pip install -r "$f"; done
       - run: make lint
       - run: make test
+      - run: .venv/bin/python -m pytest tests/e2e/test_aws_config.py -q
 
   frontend:
     name: frontend build
@@ -41,6 +42,8 @@ jobs:
       - run: npm ci
         working-directory: frontend
       - run: npm run build
+        working-directory: frontend
+      - run: node tests/new-id.mjs
         working-directory: frontend
 
   smoke:

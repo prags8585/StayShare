@@ -1,0 +1,257 @@
+# Standalone production stack. Never combine with the developer compose (which publishes DB ports).
+name: stayshare-aws
+x-log: &log
+  driver: json-file
+  options: {max-size: "10m", max-file: "3"}
+x-base: &base
+  restart: unless-stopped
+  logging: *log
+x-env: &env
+  MYSQL_URL: mysql+aiomysql://stayshare:${MYSQL_PASSWORD:?generate production env}@mysql:3306/stayshare
+  MONGO_URL: mongodb://stayshare:${MONGO_PASSWORD:?generate production env}@mongo:27017/stayshare?authSource=stayshare
+  MONGO_DB: stayshare
+  REDIS_URL: redis://:${REDIS_PASSWORD:?generate production env}@redis:6379/0
+  KAFKA_BOOTSTRAP: kafka:9092
+  JWT_SECRET: ${JWT_SECRET:?generate production env}
+  DEBUG_FAULTS: "false"
+  OLLAMA_URL: ${OLLAMA_URL:-http://ollama:11434}
+  OLLAMA_MODEL: ${OLLAMA_MODEL:-llama3.2:3b}
+  AI_SMALL_MODEL: ${AI_SMALL_MODEL:-llama3.2:3b}
+  AI_FRONTIER_MODEL: ${AI_FRONTIER_MODEL:-llama3.1:8b}
+  LLM_TIMEOUT_S: ${LLM_TIMEOUT_S:-8}
+  AI_ROUND0_TIMEOUT_S: "60"
+  AI_ROUND2_TIMEOUT_S: "45"
+  AI_EXPLAIN_TIMEOUT_S: "30"
+  AI_REFLECTION: "on"
+  BOOKING_HOLD_MINUTES: "1440"
+  SEARCH_CACHE_TTL_S: ${SEARCH_CACHE_TTL_S:-120}
+  PROPERTY_CACHE_TTL_S: ${PROPERTY_CACHE_TTL_S:-600}
+  TRACING_ENABLED: "true"
+  LOG_LEVEL: INFO
+x-deps: &deps
+  mysql: {condition: service_healthy}
+  mongo: {condition: service_healthy}
+  redis: {condition: service_healthy}
+  kafka-init: {condition: service_completed_successfully}
+x-health: &health
+  test: [CMD, python, -c, "import os,urllib.request; urllib.request.urlopen('http://127.0.0.1:%s/health' % os.environ['PORT'], timeout=3)"]
+  interval: 15s
+  timeout: 5s
+  retries: 10
+  start_period: 30s
+x-worker: &worker
+  <<: *base
+  depends_on: *deps
+  volumes: ["./worker_health.py:/opt/worker_health.py:ro"]
+  healthcheck:
+    test: [CMD, python, /opt/worker_health.py]
+    interval: 30s
+    timeout: 10s
+    retries: 5
+    start_period: 45s
+services:
+  frontend:
+    <<: *base
+    build: {context: ../../frontend, dockerfile: Dockerfile}
+    ports: ["${HTTP_BIND:-0.0.0.0}:${HTTP_PORT:-80}:80"]
+    depends_on: {gateway: {condition: service_healthy}}
+  gateway:
+    <<: *base
+    image: nginx:1.27-alpine
+    volumes: ["./gateway.conf:/etc/nginx/nginx.conf:ro"]
+    healthcheck:
+      test: [CMD, wget, -qO-, "http://127.0.0.1:8080/health"]
+      interval: 15s
+      timeout: 3s
+      retries: 10
+  mysql:
+    <<: *base
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?generate production env}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?generate production env}
+      MYSQL_DATABASE: stayshare
+      MYSQL_USER: stayshare
+    command: ["--max-connections=200", "--innodb-buffer-pool-size=512M"]
+    volumes: ["mysql-data:/var/lib/mysql", "../../db/mysql/001_schema.sql:/docker-entrypoint-initdb.d/001_schema.sql:ro"]
+    healthcheck:
+      test: [CMD-SHELL, 'MYSQL_PWD="$$MYSQL_PASSWORD" mysql -ustayshare -e "SELECT 1" stayshare >/dev/null']
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 40s
+  mongo:
+    <<: *base
+    image: mongo:7
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_ROOT_PASSWORD:?generate production env}
+      MONGO_APP_PASSWORD: ${MONGO_PASSWORD:?generate production env}
+    command: [mongod, --wiredTigerCacheSizeGB, "0.5"]
+    volumes: ["mongo-data:/data/db", "../../db/mongo/001_init.js:/docker-entrypoint-initdb.d/001_init.js:ro", "./mongo-user.js:/docker-entrypoint-initdb.d/002_user.js:ro"]
+    healthcheck:
+      test: [CMD-SHELL, 'mongosh --quiet --eval ''db.getSiblingDB("admin").auth("admin", process.env.MONGO_INITDB_ROOT_PASSWORD); db.adminCommand("ping")'' >/dev/null']
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+  redis:
+    <<: *base
+    image: redis:7-alpine
+    environment: {REDIS_PASSWORD: "${REDIS_PASSWORD:?generate production env}"}
+    command: [sh, -c, 'exec redis-server --requirepass "$$REDIS_PASSWORD" --maxmemory 256mb --maxmemory-policy allkeys-lru']
+    healthcheck:
+      test: [CMD-SHELL, 'REDISCLI_AUTH="$$REDIS_PASSWORD" redis-cli ping | grep -q PONG']
+      interval: 10s
+      timeout: 3s
+      retries: 20
+  kafka:
+    <<: *base
+    image: apache/kafka:3.8.0
+    hostname: kafka
+    environment:
+      CLUSTER_ID: c3RheXNoYXJlLWthZmthMQ
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_NUM_PARTITIONS: 3
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+      KAFKA_LOG_RETENTION_HOURS: 24
+      KAFKA_LOG_RETENTION_BYTES: 268435456
+      KAFKA_HEAP_OPTS: -Xms256m -Xmx768m
+    volumes: ["kafka-data:/var/lib/kafka/data"]
+    healthcheck:
+      test: [CMD-SHELL, "/opt/kafka/bin/kafka-broker-api-versions.sh --bootstrap-server kafka:9092 >/dev/null 2>&1"]
+      interval: 15s
+      timeout: 10s
+      retries: 30
+      start_period: 30s
+  kafka-init:
+    image: apache/kafka:3.8.0
+    depends_on: {kafka: {condition: service_healthy}}
+    volumes: ["../../infra/kafka/create_topics.sh:/create_topics.sh:ro"]
+    entrypoint: [bash, /create_topics.sh]
+    restart: "no"
+    logging: *log
+  kafka-ui:
+    <<: *base
+    image: provectuslabs/kafka-ui:v0.7.2
+    profiles: [tools]
+    ports: ["127.0.0.1:8090:8080"]
+    environment: {KAFKA_CLUSTERS_0_NAME: stayshare, KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: "kafka:9092"}
+    depends_on: {kafka: {condition: service_healthy}}
+  user-service:
+    <<: *base
+    build: {context: ../.., dockerfile: services/user/Dockerfile}
+    environment: {<<: *env, SERVICE_NAME: user-service}
+    depends_on: *deps
+    healthcheck: *health
+  property-service:
+    <<: *base
+    build: {context: ../.., dockerfile: services/property/Dockerfile}
+    environment: {<<: *env, SERVICE_NAME: property-service}
+    depends_on: *deps
+    healthcheck: *health
+  booking-service:
+    <<: *base
+    build: {context: ../.., dockerfile: services/booking/Dockerfile}
+    environment: {<<: *env, SERVICE_NAME: booking-service}
+    depends_on: *deps
+    healthcheck: *health
+  messaging-service:
+    <<: *base
+    build: {context: ../.., dockerfile: services/messaging/Dockerfile}
+    environment: {<<: *env, SERVICE_NAME: messaging-service}
+    depends_on: *deps
+    healthcheck: *health
+  review-service:
+    <<: *base
+    build: {context: ../.., dockerfile: services/review/Dockerfile}
+    environment: {<<: *env, SERVICE_NAME: review-service}
+    depends_on: *deps
+    healthcheck: *health
+  notification-service:
+    <<: *base
+    build: {context: ../.., dockerfile: services/notification/Dockerfile}
+    environment: {<<: *env, SERVICE_NAME: notification-service}
+    depends_on: *deps
+    healthcheck: *health
+  analytics-service:
+    <<: *base
+    build: {context: ../.., dockerfile: services/analytics/Dockerfile}
+    environment: {<<: *env, SERVICE_NAME: analytics-service}
+    depends_on: *deps
+    healthcheck: *health
+  ai-service:
+    <<: *base
+    build: {context: ../.., dockerfile: services/ai/Dockerfile}
+    environment: {<<: *env, SERVICE_NAME: ai-service}
+    depends_on: *deps
+    healthcheck: *health
+  booking-worker:
+    <<: *worker
+    build: {context: ../.., dockerfile: services/booking/Dockerfile}
+    environment: {<<: *env, SERVICE_NAME: booking-worker}
+    command: [python, -m, app.worker]
+  analytics-worker:
+    <<: *worker
+    build: {context: ../.., dockerfile: services/analytics/Dockerfile}
+    environment: {<<: *env, SERVICE_NAME: analytics-worker}
+    command: [python, -m, app.worker]
+  ai-parser:
+    <<: *worker
+    build: {context: ../.., dockerfile: services/ai/Dockerfile}
+    environment: {<<: *env, SERVICE_NAME: ai-parser}
+    command: [python, -m, app.agents.run, --agent, parser]
+  ai-matcher:
+    <<: *worker
+    build: {context: ../.., dockerfile: services/ai/Dockerfile}
+    environment: {<<: *env, SERVICE_NAME: ai-matcher}
+    command: [python, -m, app.agents.run, --agent, matcher]
+  ai-risk:
+    <<: *worker
+    build: {context: ../.., dockerfile: services/ai/Dockerfile}
+    environment: {<<: *env, SERVICE_NAME: ai-risk}
+    command: [python, -m, app.agents.run, --agent, risk]
+  ai-fairness:
+    <<: *worker
+    build: {context: ../.., dockerfile: services/ai/Dockerfile}
+    environment: {<<: *env, SERVICE_NAME: ai-fairness}
+    command: [python, -m, app.agents.run, --agent, fairness]
+  ai-explainer:
+    <<: *worker
+    build: {context: ../.., dockerfile: services/ai/Dockerfile}
+    environment: {<<: *env, SERVICE_NAME: ai-explainer}
+    command: [python, -m, app.agents.run, --agent, explainer]
+  ai-chair:
+    <<: *worker
+    build: {context: ../.., dockerfile: services/ai/Dockerfile}
+    environment: {<<: *env, SERVICE_NAME: ai-chair}
+    command: [python, -m, app.agents.run, --agent, chair]
+  ollama:
+    <<: *base
+    image: ollama/ollama:0.13.0
+    profiles: [llm]
+    environment: {OLLAMA_NUM_PARALLEL: "1", OLLAMA_MAX_LOADED_MODELS: "1"}
+    volumes: ["ollama-data:/root/.ollama"]
+  seed:
+    build: {context: ../.., dockerfile: services/analytics/Dockerfile}
+    profiles: [tools]
+    environment: {<<: *env, SERVICE_NAME: seed, DEMO_PASSWORD: "${DEMO_PASSWORD:?generate production env}"}
+    volumes: ["../../db:/repo/db:ro", ".:/repo/deploy/aws:ro"]
+    command: [python, /repo/deploy/aws/seed_once.py]
+    restart: "no"
+volumes:
+  mysql-data:
+  mongo-data:
+  kafka-data:
+  ollama-data:

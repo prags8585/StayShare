@@ -53,7 +53,7 @@ import java.time.Duration
 import groovy.json.*
 
 def mode = props.get("MODE") ?: "B"
-def base = "http://" + vars.get("HOST") + ":" + vars.get("PORT")
+def base = (props.get("protocol") ?: "http") + "://" + vars.get("HOST") + ":" + vars.get("PORT")
 def tok = props.get("TOKEN")
 def timeoutS = Integer.parseInt(vars.get("TIMEOUT_S"))
 // one HttpClient for the whole test: a client per sample leaks its thread pool (JMeter ran out of native threads)
@@ -128,7 +128,9 @@ def plan() -> str:
       <ConfigTestElement guiclass="HttpDefaultsGui" testclass="ConfigTestElement" testname="HTTP defaults (gateway)" enabled="true">
         <stringProp name="HTTPSampler.domain">${HOST}</stringProp>
         <stringProp name="HTTPSampler.port">${PORT}</stringProp>
-        <stringProp name="HTTPSampler.protocol">http</stringProp>
+        <stringProp name="HTTPSampler.protocol">${__P(protocol,http)}</stringProp>
+        <stringProp name="HTTPSampler.connect_timeout">10000</stringProp>
+        <stringProp name="HTTPSampler.response_timeout">30000</stringProp>
       </ConfigTestElement>
       <hashTree/>
       <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="JSON headers" enabled="true">

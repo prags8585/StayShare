@@ -24,7 +24,9 @@
       <ConfigTestElement guiclass="HttpDefaultsGui" testclass="ConfigTestElement" testname="gateway" enabled="true">
         <stringProp name="HTTPSampler.domain">${__P(host,localhost)}</stringProp>
         <stringProp name="HTTPSampler.port">${__P(port,8080)}</stringProp>
-        <stringProp name="HTTPSampler.protocol">http</stringProp>
+        <stringProp name="HTTPSampler.protocol">${__P(protocol,http)}</stringProp>
+        <stringProp name="HTTPSampler.connect_timeout">10000</stringProp>
+        <stringProp name="HTTPSampler.response_timeout">30000</stringProp>
       </ConfigTestElement>
       <hashTree/>
       <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="JSON" enabled="true">
@@ -50,7 +52,7 @@
             <collectionProp name="Arguments.arguments">
               <elementProp name="" elementType="HTTPArgument">
                 <boolProp name="HTTPArgument.always_encode">false</boolProp>
-                <stringProp name="Argument.value">{"email":"${GUEST_EMAIL}","password":"password123","role":"guest"}</stringProp>
+                <stringProp name="Argument.value">{"email":"${GUEST_EMAIL}","password":"${__P(password,password123)}","role":"guest"}</stringProp>
                 <stringProp name="Argument.metadata">=</stringProp>
               </elementProp>
             </collectionProp>
