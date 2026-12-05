@@ -108,6 +108,11 @@ connects the booking workers, notifications and six agents. MySQL keeps transact
 stores flexible documents, and Redis caches reads. We tested the public AWS URL with JMeter and checked the
 Kafka events and logs on the server.”
 
+Cold backup completed successfully and the stack returned to 22 healthy containers. The full public API
+verification passed again afterward. A private off-host copy is retained at
+`deploy/aws/runtime/private-cloud-backup.tgz` (excluded from Git). Post-backup health and feature proof are
+in the evidence directory.
+
 ## Limits
 
 This is a single-host HTTP student demo. There is no domain/TLS certificate or high availability. Database/broker

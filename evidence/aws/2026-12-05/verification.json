@@ -24,11 +24,13 @@
     "aws-demo-logs.txt": "84889015b60ef8fb114e6c5de5636de254175fa25bb518995454208d50d21777",
     "kafka-publish.txt": "fa59eca4b347944c5d8cad909b3a7e94bc4b7658f1d2aeb0df7b4c78eb5a1ca0",
     "aws-inspection.txt": "5833d6e2af043e436834d7f898cc00a17e9f3181a0ddb18c91da867f8497e759",
+    "post-backup-health.json": "519c9e93664ccd49dde4dfaf4d16a6a2620ed2ba6013d022be2d34f66aa691e0",
     "kafka-consume.txt": "a55870fd50c0f931a7563090ab5d548c4867665d8087b043eaa666a5e318f5ce",
     "worker-recovery.json": "477d66f1a8e2b96790bfbb63dad2152f041bb21240b0ac686acd7b94a07f4eef",
     "public-validation.json": "d08fd983093eb93786d9f5f2d843c819019eda54865537fbfcbe7992ce5552c0",
     "browser-booking-final.json": "2ed9778c86f9b5017358d601275d15061c441a0c410dc45251eb689fe50467db",
     "ai-stream-decisions.json": "1aa6046834288bc864535bffc481111d6c329b0e646e54581b68906dfe798c8d",
+    "post-backup-validation.json": "90c4c01f7cb0913f33a25d7e5a1ae472993a2c541f320e0077e831b6cae62894",
     "cache-comparison.json": "019e3b9a0d7e4c266d27ecfb5676237c1dffaac0dc6ccf51142e0392ebbade25",
     "screenshots/aws-search.jpg": "191ea6a95e93c8efac6a727f97587073dab407d47516d356a57a4177c1db4ddf",
     "screenshots/aws-booking.jpg": "5a55d559667412f4472a0a800b8821fce9070d7e5ee7c042d800244b5eb9988c",
@@ -60,5 +62,7 @@
     "20261205T233615208037Z-booking/jmeter.log": "fae9c2258c80ac9aa112fc98350cb3f2d8a9a790ee8ff3a6e1642fe358b59860",
     "20261205T233615208037Z-booking/samples.jtl": "379f16c0cda453807cb7db6a47525db3b76660545aa62a9c296bc8bc611db17c",
     "20261205T233615208037Z-booking/run.json": "b2da1406e611b754d6e0f8617eb571b654e56a1e8e74d92ce2a6911fb100273b"
-  }
+  },
+  "backup": "Cold backup succeeded; private off-host copy retained outside Git",
+  "post_backup_full_validation": "passed"
 }
