@@ -16,6 +16,9 @@ try:
         for table in ("hosts", "guests", "properties", "reservations"):
             cur.execute(f"SELECT COUNT(*) FROM {table}")
             counts.append(cur.fetchone()[0])
+    # Release metadata locks from the guard's read transaction before the loader
+    # opens its own connection and initializes tables with TRUNCATE.
+    conn.rollback()
     if all(counts):
         print("Database already contains demo data; seeding skipped.")
     elif any(counts):
