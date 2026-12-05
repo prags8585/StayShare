@@ -1,4 +1,7 @@
-# AWS preparation handoff
+# Historical AWS preparation handoff
+
+This records the preparation stage. Deployment was subsequently authorized and completed.
+See `AWS_DEPLOYMENT_REPORT.md` for current resources and actual AWS test results.
 
 Date: 2026-12-05. Branch: `contract/aws-demo`, based on remote main `7f2ebc9`.
 Previous flexible-date PR #5 was already merged; the latest destination-map/UI work is preserved.

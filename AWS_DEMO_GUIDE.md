@@ -2,15 +2,20 @@
 
 ## Current verified state
 
-Preparation date: 2026-12-05. Source baseline: `7f2ebc90df7b005c89a5ece0ac5cd9e5fa644ec5`.
+Deployment verified: **2026-12-05**. Public application: **http://18.216.244.164**.
 AWS account `243396654546`, profile `data260`, region **us-east-2 (Ohio)**, project Fresh Canvas.
-CLI identity verified as `AccountFullAccessRole`. AWS Settings displayed **$55.91** credits when refreshed.
-EC2 inventory returned no pending, running, stopping or stopped instances in Ohio.
-**No AWS instance has been created and no AWS application URL or AWS performance result is claimed.**
-The owner's latest instruction keeps cloud operations read-only until deployment is explicitly confirmed.
-Do not confuse previous localhost results in `perf/results/` with AWS evidence.
+Instance `i-0a883dbda9a7dbb4d`: Ubuntu 24.04, **m7i-flex.large (2 vCPU / 8 GiB)**, encrypted 80 GiB gp3.
+The free plan rejected m7i.xlarge; no account upgrade was performed.
+Source branch: `contract/aws-demo`; review: https://github.com/prags8585/StayShare/pull/6.
+Application fix commit: `4a1e804`. Later evidence/documentation commits are recorded in the deployment report.
+All 22 long-running containers passed health checks; the one-shot initializer created 29 topics and exited 0.
+Public API verification, additional feature checks and JMeter results are saved in `evidence/aws/2026-12-05/`.
+See `AWS_DEPLOYMENT_REPORT.md` for the measured scope and operational limitations.
 
-Public application URL after launch: **`http://<EC2_PUBLIC_IP>`** (replace with the verified address).
+**Automatic stop: December 5 at approximately 9:27 PM Pacific.** Data remains on encrypted EBS.
+To extend the current demonstration, SSH in and run `sudo shutdown -c`; compute then continues until stopped.
+Stopping releases this auto-assigned public address; get the new IP after starting the same instance again.
+The $55.91 balance was checked before launch, not a post-deployment billing measurement.
 
 ## Architecture and resources
 
@@ -29,24 +34,24 @@ flowchart TD
   W -. optional .-> O[Private Ollama]
 ```
 
-Proposed resources: one EC2 Ubuntu 24.04 x86_64 host, one encrypted gp3 root volume (80 GiB),
+Deployed resources: one EC2 Ubuntu 24.04 x86_64 host, one encrypted gp3 root volume (80 GiB),
 one dedicated security group, the existing VPC/public subnet, and one public IPv4 address.
 No EKS, ECS, NAT gateway, RDS, MSK, or load balancer is required. Named Docker volumes persist the databases
 and Kafka on EBS. This is a single-host student demo, not a highly available deployment.
 
-Sizing: start with **m7i.xlarge (4 vCPU, 16 GiB)** for the entire stack using the documented AI fallback.
-CPU Ollama alongside all databases may need 32 GiB and still have substantial latency; enable only after measuring.
-Check regional availability, free-plan restrictions, current hourly price, EBS, and IPv4 cost before launch.
-Avoid burst-credit surprises from sustained JMeter runs on T-family instances.
+Sizing: this free-plan account permits **m7i-flex.large (2 vCPU, 8 GiB)**. A 4 GiB swap reserve was added.
+The measured idle stack used approximately 3 GiB host RAM with no swap consumption. JMeter loads are deliberately
+small. Ollama is not running; regex parsing and template explanations preserve the complete Kafka debate and
+human approval path. These measurements are fallback performance, not local-model inference.
 
-## Access and EC2 launch (after cost approval)
+## Access and reproducing the EC2 launch
 
 On the laptop:
 
 ```bash
 aws sts get-caller-identity --profile data260 --region us-east-2
 aws ec2 describe-instance-type-offerings --profile data260 --region us-east-2 \
-  --location-type region --filters Name=instance-type,Values=m7i.xlarge
+  --location-type region --filters Name=instance-type,Values=m7i-flex.large
 aws ec2 describe-vpcs --profile data260 --region us-east-2 \
   --filters Name=is-default,Values=true --query 'Vpcs[].VpcId'
 aws ec2 describe-key-pairs --profile data260 --region us-east-2 --query 'KeyPairs[].KeyName'
@@ -76,8 +81,8 @@ Clone the reviewed `contract/aws-demo` branch once it is pushed/reviewed, or tra
 Never put a GitHub token in a clone URL or shell history. Use existing GitHub SSH access for a private repo.
 
 ```bash
-git clone --branch contract/aws-demo https://github.com/prags8585/airbnb-project.git
-cd airbnb-project
+git clone --branch contract/aws-demo https://github.com/prags8585/StayShare.git
+cd StayShare
 bash deploy/aws/bootstrap-ubuntu.sh
 sudo python3 deploy/aws/env.py
 sudo bash deploy/aws/manage.sh start
@@ -141,7 +146,7 @@ leaving a GPU running. Switching to a hosted model would need an explicit adapte
 On a load-generator machine with the repository virtual environment:
 
 ```bash
-.venv/bin/python deploy/aws/validate_public.py --url http://<EC2_PUBLIC_IP>
+.venv/bin/python deploy/aws/validate_public.py --url http://18.216.244.164
 ```
 
 The verifier creates its own demo host/guest/listings, tests signup/login, both search strategies, details,
@@ -230,14 +235,14 @@ Copy only the production `DEMO_PASSWORD` into a private password file on the loa
 Never put the password in screenshots, command arguments or Git. The EC2 security group does not change.
 
 ```bash
-python3 deploy/aws/jmeter_aws.py --url http://<EC2_PUBLIC_IP> \
+python3 deploy/aws/jmeter_aws.py --url http://18.216.244.164 \
   --scenario search-mysql --threads 2 --loops 5 --password-file /private/path/demo-password
-python3 deploy/aws/jmeter_aws.py --url http://<EC2_PUBLIC_IP> \
+python3 deploy/aws/jmeter_aws.py --url http://18.216.244.164 \
   --scenario search-mongo --threads 2 --loops 5 --password-file /private/path/demo-password
-python3 deploy/aws/jmeter_aws.py --url http://<EC2_PUBLIC_IP> \
+python3 deploy/aws/jmeter_aws.py --url http://18.216.244.164 \
   --scenario booking --property <FRESH_JMETER_PROPERTY_ID> --threads 2 --loops 3 \
   --password-file /private/path/demo-password
-python3 deploy/aws/jmeter_aws.py --url http://<EC2_PUBLIC_IP> \
+python3 deploy/aws/jmeter_aws.py --url http://18.216.244.164 \
   --scenario ai --threads 1 --duration 15 --password-file /private/path/demo-password
 ```
 
@@ -247,17 +252,25 @@ listing intentionally conflicts. Booking JMeter measures the HTTP 202 acknowledg
 check worker lag, reservation counts and traces afterward. AI uses the actual Kafka workflow (`KR`) and polls
 for the result. In fallback mode label these timings **fallback**, not LLM performance.
 
-For cache comparison, record the baseline then set both cache TTLs to 0 in the private EC2 environment,
-run `sudo bash deploy/aws/manage.sh start`, and repeat the same search workload. Restore 120/600 and recreate
-the service afterward. Record `X-Cache` separately using browser developer tools or a scripted API probe.
+For search-cache comparison, set `SEARCH_CACHE_TTL_S=0` in the private EC2 environment,
+run `sudo bash deploy/aws/dc.sh up -d --no-deps --wait property-service`, and repeat the same workload.
+Restore 120 and recreate only that service afterward. The measured comparison did not disable property-detail caching. Record `X-Cache` separately using browser developer tools or a scripted API probe.
 Do not stop Redis to manufacture a normal cache-off result; that is a separate failure scenario.
 
-| AWS scenario | requests | throughput | average | p95 | errors | status |
-|---|---|---|---|---|---|---|
-| MySQL search, cache on/off | — | — | — | — | — | Not run; no AWS deployment |
-| Mongo search | — | — | — | — | — | Not run |
-| Booking acknowledgement + event checks | — | — | — | — | — | Not run |
-| AI Kafka workflow (record model/fallback mode) | — | — | — | — | — | Not run |
+| AWS scenario | measured requests | throughput (rps) | average ms | p95 ms | errors |
+|---|---:|---:|---:|---:|---:|
+| MySQL search, first cache-enabled run | 20 | 7.463 | 179.65 | 184 | 0% |
+| Mongo search | 20 | 7.388 | 182.25 | 199 | 0% |
+| Booking acknowledgement | 6 | 3.876 | 232.50 | 485 | 0% |
+| AI Kafka workflow, fallback | 1 | 0.031 | 32402 | 32402 | 0% |
+| MySQL search, cache disabled | 20 | 7.283 | 187.80 | 202 | 0% |
+| MySQL search, cache restored to 120s | 20 | 7.218 | 185.45 | 186 | 0% |
+
+Each run additionally performed one successful login, excluded above. Search used 2 threads × 10 loops;
+booking used 2 × 3; AI used 1 thread with a 20-second scheduling window, completing one recommendation in 32.4s.
+All loads originated on the laptop and targeted the public Ohio address. Reports and raw JTLs are archived.
+These short samples are a smoke/performance demonstration, not a capacity benchmark. The matched cache timings
+are close and network latency is substantial; use the separate MISS→HIT/invalidation assertion to prove caching.
 
 Interpret results per label, excluding setup login when discussing search/booking performance. Report the load,
 test duration, EC2 size, network path, cache state, and mode. A small run proves demo stability, not capacity.
@@ -268,7 +281,7 @@ Do not reuse previous laptop performance figures as AWS results.
 ```bash
 sudo bash deploy/aws/backup.sh /home/ubuntu/stayshare-backup
 sudo bash deploy/aws/manage.sh stop
-aws ec2 stop-instances --profile data260 --region us-east-2 --instance-ids <INSTANCE_ID>
+aws ec2 stop-instances --profile data260 --region us-east-2 --instance-ids i-0a883dbda9a7dbb4d
 # Later: restart the same EC2 instance, obtain its new IP if not using an Elastic IP, then:
 sudo bash deploy/aws/manage.sh restart
 ```

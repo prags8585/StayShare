@@ -1,0 +1,8 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796513776027,239,POST /auth/login,200,OK,setUp: login 1-1,text,true,,551,301,1,1,http://18.216.244.164/auth/login,235,0,88
+1796513776295,485,POST /bookings/request,202,Accepted,booking requests 1-1,text,true,,361,603,1,1,http://18.216.244.164/bookings/request,485,0,378
+1796513776783,196,POST /bookings/request,202,Accepted,booking requests 1-1,text,true,,361,603,1,1,http://18.216.244.164/bookings/request,196,0,79
+1796513776981,179,POST /bookings/request,202,Accepted,booking requests 1-1,text,true,,361,603,1,1,http://18.216.244.164/bookings/request,179,0,75
+1796513777304,181,POST /bookings/request,202,Accepted,booking requests 1-2,text,true,,361,603,1,1,http://18.216.244.164/bookings/request,181,0,78
+1796513777487,183,POST /bookings/request,202,Accepted,booking requests 1-2,text,true,,361,603,1,1,http://18.216.244.164/bookings/request,183,0,76
+1796513777672,171,POST /bookings/request,202,Accepted,booking requests 1-2,text,true,,361,603,1,1,http://18.216.244.164/bookings/request,171,0,74

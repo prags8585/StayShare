@@ -1,0 +1,21 @@
+{
+  "url": "http://18.216.244.164",
+  "properties": {
+    "host": "18.216.244.164",
+    "port": 80,
+    "protocol": "http",
+    "threads": 2,
+    "loops": 3,
+    "duration": 30,
+    "ramp": 2,
+    "strategy": "booking",
+    "property": "4ef6e678-3840-420a-8667-22ecaaede5d1",
+    "MODE": "KR",
+    "tag": "aws-20261205T233615208037Z",
+    "timeout": 60,
+    "jmeter.save.saveservice.output_format": "csv",
+    "jmeter.save.saveservice.print_field_names": "true"
+  },
+  "command": "/private/tmp/stayshare-jmeter/apache-jmeter-5.6.3/bin/jmeter -n -t perf/jmeter/booking_request.jmx -q /Users/vedantvartak/Documents/Codex/2026-08-25/c/airbnb-project/deploy/aws/results/20261205T233615208037Z-booking/credentials.properties -l /Users/vedantvartak/Documents/Codex/2026-08-25/c/airbnb-project/deploy/aws/results/20261205T233615208037Z-booking/samples.jtl -j /Users/vedantvartak/Documents/Codex/2026-08-25/c/airbnb-project/deploy/aws/results/20261205T233615208037Z-booking/jmeter.log -e -o /Users/vedantvartak/Documents/Codex/2026-08-25/c/airbnb-project/deploy/aws/results/20261205T233615208037Z-booking/report",
+  "note": "private properties file removed after execution"
+}

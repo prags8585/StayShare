@@ -1,0 +1,16 @@
+{
+  "url": "http://18.216.244.164",
+  "checks": [
+    {
+      "check": "request queued while booking worker stopped",
+      "status": "PROCESSING",
+      "reservation_id": "62074696-0168-5bf3-9c0e-977b6b1bf880",
+      "ok": true
+    },
+    {
+      "check": "worker restart recovers queued request and HTTP replay keeps same reservation",
+      "status": "PENDING",
+      "ok": true
+    }
+  ]
+}

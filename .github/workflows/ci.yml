@@ -27,7 +27,7 @@ jobs:
       - run: for f in services/*/requirements.txt; do .venv/bin/pip install -r "$f"; done
       - run: make lint
       - run: make test
-      - run: .venv/bin/python -m pytest tests/e2e/test_aws_config.py -q
+      - run: .venv/bin/python -m pytest tests/e2e/test_aws_config.py tests/e2e/test_aws_seed.py -q
 
   frontend:
     name: frontend build
