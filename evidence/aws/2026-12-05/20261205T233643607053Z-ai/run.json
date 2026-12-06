@@ -1,0 +1,21 @@
+{
+  "url": "http://18.216.244.164",
+  "properties": {
+    "host": "18.216.244.164",
+    "port": 80,
+    "protocol": "http",
+    "threads": 1,
+    "loops": 2,
+    "duration": 20,
+    "ramp": 2,
+    "strategy": "ai",
+    "property": "",
+    "MODE": "KR",
+    "tag": "aws-20261205T233643607053Z",
+    "timeout": 60,
+    "jmeter.save.saveservice.output_format": "csv",
+    "jmeter.save.saveservice.print_field_names": "true"
+  },
+  "command": "/private/tmp/stayshare-jmeter/apache-jmeter-5.6.3/bin/jmeter -n -t perf/jmeter/ai_configs.jmx -q /Users/vedantvartak/Documents/Codex/2026-08-25/c/airbnb-project/deploy/aws/results/20261205T233643607053Z-ai/credentials.properties -l /Users/vedantvartak/Documents/Codex/2026-08-25/c/airbnb-project/deploy/aws/results/20261205T233643607053Z-ai/samples.jtl -j /Users/vedantvartak/Documents/Codex/2026-08-25/c/airbnb-project/deploy/aws/results/20261205T233643607053Z-ai/jmeter.log -e -o /Users/vedantvartak/Documents/Codex/2026-08-25/c/airbnb-project/deploy/aws/results/20261205T233643607053Z-ai/report",
+  "note": "private properties file removed after execution"
+}

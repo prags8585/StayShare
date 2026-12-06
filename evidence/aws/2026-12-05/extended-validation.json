@@ -1,0 +1,154 @@
+{
+  "url": "http://18.216.244.164",
+  "checks": [
+    {
+      "path": "/auth/login",
+      "status": 200,
+      "ok": true,
+      "cache": null
+    },
+    {
+      "path": "/auth/login",
+      "status": 200,
+      "ok": true,
+      "cache": null
+    },
+    {
+      "path": "/guests/get",
+      "status": 200,
+      "ok": true,
+      "cache": null
+    },
+    {
+      "path": "/hosts/get",
+      "status": 200,
+      "ok": true,
+      "cache": null
+    },
+    {
+      "path": "/properties/create",
+      "status": 201,
+      "ok": true,
+      "cache": null
+    },
+    {
+      "path": "/properties/get",
+      "status": 200,
+      "ok": true,
+      "cache": "MISS"
+    },
+    {
+      "path": "/properties/get",
+      "status": 200,
+      "ok": true,
+      "cache": "HIT"
+    },
+    {
+      "path": "/properties/update",
+      "status": 200,
+      "ok": true,
+      "cache": null
+    },
+    {
+      "path": "/properties/get",
+      "status": 200,
+      "ok": true,
+      "cache": "MISS"
+    },
+    {
+      "path": "/properties/save",
+      "status": 200,
+      "ok": true,
+      "cache": null
+    },
+    {
+      "path": "/properties/saved",
+      "status": 200,
+      "ok": true,
+      "cache": null
+    },
+    {
+      "path": "/properties/save",
+      "status": 200,
+      "ok": true,
+      "cache": null
+    },
+    {
+      "path": "/bookings/request",
+      "status": 202,
+      "ok": true,
+      "cache": null
+    },
+    {
+      "path": "/bookings/get",
+      "status": 200,
+      "ok": true,
+      "cache": null
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "ok": true,
+      "cache": "MISS"
+    },
+    {
+      "check": "flexible dates mysql",
+      "ok": true,
+      "shift_days": -1
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "ok": true,
+      "cache": "MISS"
+    },
+    {
+      "check": "flexible dates mongo",
+      "ok": true,
+      "shift_days": -1
+    },
+    {
+      "path": "/bookings/cancel",
+      "status": 200,
+      "ok": true,
+      "cache": null
+    },
+    {
+      "path": "/auth/login",
+      "status": 200,
+      "ok": true,
+      "cache": null
+    },
+    {
+      "path": "/auth/login",
+      "status": 200,
+      "ok": true,
+      "cache": null
+    },
+    {
+      "path": "/reviews/create",
+      "status": 201,
+      "ok": true,
+      "cache": null
+    },
+    {
+      "path": "/reviews/respond",
+      "status": 200,
+      "ok": true,
+      "cache": null
+    },
+    {
+      "path": "/reviews/get",
+      "status": 200,
+      "ok": true,
+      "cache": null
+    },
+    {
+      "path": "/properties/delete",
+      "status": 200,
+      "ok": true,
+      "cache": null
+    }
+  ],
+  "passed": true
+}

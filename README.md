@@ -39,6 +39,11 @@ password `password123`.
 
 ## Everyday commands
 
+For the AWS student demo, use [AWS_DEMO_GUIDE.md](AWS_DEMO_GUIDE.md) and
+[AWS_TROUBLESHOOTING.md](AWS_TROUBLESHOOTING.md). The separate production Compose file serves the built React
+frontend and keeps databases, Kafka, and API service ports private. Do not use the development stack below
+on a public EC2 host. Deployment preparation and verification status: [AWS_PREPARATION_REPORT.md](AWS_PREPARATION_REPORT.md).
+
 ```bash
 make help                          # everything below
 make test                          # unit tests (after `make venv` once)

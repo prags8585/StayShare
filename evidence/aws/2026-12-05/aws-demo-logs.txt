@@ -1,0 +1,187 @@
+notification-service-1  | INFO:     connection open
+notification-service-1  | INFO:     127.0.0.1:33252 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     connection closed
+notification-service-1  | INFO:     172.18.0.2:57680 - "GET /ws?token=[REDACTED] HTTP/1.1" 404 Not Found
+notification-service-1  | INFO:     127.0.0.1:39084 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:58554 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:32978 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:60504 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:48508 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:58602 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:39556 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:46332 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:53930 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:51508 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     ('172.18.0.2', 37314) - "WebSocket /ws?token=[REDACTED]" [accepted]
+notification-service-1  | INFO:     connection open
+notification-service-1  | INFO:     connection closed
+notification-service-1  | INFO:     127.0.0.1:46704 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:49516 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:38454 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:47790 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:58314 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     ('172.18.0.2', 52900) - "WebSocket /ws?token=[REDACTED]" [accepted]
+notification-service-1  | INFO:     connection open
+notification-service-1  | INFO:     127.0.0.1:59930 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:33348 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:37178 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:42358 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:42696 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:49302 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:58342 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:41192 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     connection closed
+notification-service-1  | INFO:     127.0.0.1:45996 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     ('172.18.0.2', 58694) - "WebSocket /ws?token=[REDACTED]" [accepted]
+notification-service-1  | INFO:     connection open
+notification-service-1  | INFO:     127.0.0.1:34172 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:51326 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:55276 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:59756 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:54534 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:51886 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:54024 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     connection closed
+notification-service-1  | INFO:     ('172.18.0.2', 41686) - "WebSocket /ws?token=[REDACTED]" [accepted]
+notification-service-1  | INFO:     connection open
+notification-service-1  | INFO:     127.0.0.1:51906 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:38050 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:56472 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:47726 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:54032 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:50394 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:53912 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:42774 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:35692 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:47012 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:59418 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:48694 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:57048 - "GET /health HTTP/1.1" 200 OK
+notification-service-1  | INFO:     127.0.0.1:43072 - "GET /health HTTP/1.1" 200 OK
+booking-worker-1        | 2026-12-05 23:31:28,843 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:29,120 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:29,350 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:29,547 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:29,741 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:29,916 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:30,111 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:30,334 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:30,564 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:30,776 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:30,929 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:31,067 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:31,220 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:31,475 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:31,719 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:31,960 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:32,137 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:32,320 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:32,456 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:32,575 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:32,707 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:32,866 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:33,021 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:33,184 WARNING booking-worker trace=- aiokafka.consumer.group_coordinator: Marking the coordinator dead (node 1)for group booking-worker.
+booking-worker-1        | 2026-12-05 23:31:34,051 INFO booking-worker trace=- stayshare.kafka: consumer booking-worker started on 1 topics
+booking-worker-1        | 2026-12-05 23:34:05,457 INFO booking-worker trace=b4ebb279-b748-fe56-0519-deb2b3ba3e70 booking-worker: reservation 9eb25d49-c384-570b-b6e6-3b5bd9ab3539 -> PENDING
+booking-worker-1        | 2026-12-05 23:34:42,651 INFO booking-worker trace=ab8469b9-5e4f-2a3e-b07b-cdbcfcfe1719 booking-worker: reservation bcbe5231-377a-5cd5-ae68-2bba548be1cf -> PENDING
+booking-worker-1        | 2026-12-05 23:34:43,213 INFO booking-worker trace=cd5b7690-cd5a-9315-f738-39bf3c40c96d booking-worker: reservation 3ceec5ef-9b8f-574b-b5c4-41a7c0e48f4a -> PENDING
+booking-worker-1        | 2026-12-05 23:34:43,533 INFO booking-worker trace=58188e6a-88b9-9a4e-1142-4423d9107c24 booking-worker: reservation 6e2a23c3-902b-57cd-95d5-1f0df2621032 -> PENDING
+booking-worker-1        | 2026-12-05 23:35:05,550 INFO booking-worker trace=- booking-worker: expiry job changed 19 reservation(s)
+booking-worker-1        | 2026-12-05 23:36:16,776 INFO booking-worker trace=ae1c051e-16a7-9d38-9f56-0d6d97fee6d0 booking-worker: reservation dbfde518-5da3-5387-a805-b07fb112ddaa -> PENDING
+booking-worker-1        | 2026-12-05 23:36:16,974 INFO booking-worker trace=f12b7345-3cc0-6ed5-f9a0-bf09d44c4706 booking-worker: reservation 020908d2-d19f-5db0-9c0b-0ecf24341254 -> PENDING
+booking-worker-1        | 2026-12-05 23:36:17,156 INFO booking-worker trace=1e9a5b72-0c77-b05a-3744-eef30e12e183 booking-worker: reservation a8356db8-ce5f-5a0e-96c0-297dcba57b34 -> PENDING
+booking-worker-1        | 2026-12-05 23:36:17,483 INFO booking-worker trace=2a4a4a5b-189c-7abb-eb26-131f3e8f2b7e booking-worker: reservation a5ca1be0-84fd-5850-bae4-9f0b8c11b979 -> PENDING
+booking-worker-1        | 2026-12-05 23:36:17,670 INFO booking-worker trace=6d700cbf-15f9-55ae-af83-a6b01ab64b4c booking-worker: reservation 199f9d75-8224-52d6-82e4-33a1f79b343c -> PENDING
+booking-worker-1        | 2026-12-05 23:36:17,839 INFO booking-worker trace=4e704113-d41c-2605-f7e0-02c2dd2a2a3a booking-worker: reservation 10cc070a-cc88-5a1c-a2cf-9720f27881e1 -> PENDING
+booking-worker-1        | 2026-12-05 23:37:20,650 INFO booking-worker trace=39bb4253-67e7-b3eb-1755-2ebea8aa4294 booking-worker: reservation 7679e4b4-b70e-5b5d-bbe0-9d1f0457d768 -> PENDING
+booking-worker-1        | 2026-12-05 23:39:44,803 INFO booking-worker trace=- stayshare.kafka: consumer booking-worker stopped
+booking-worker-1        | Exception ignored in: <function Connection.__del__ at 0x7f1d29821760>
+booking-worker-1        | Traceback (most recent call last):
+booking-worker-1        |   File "/usr/local/lib/python3.11/site-packages/aiomysql/connection.py", line 1131, in __del__
+booking-worker-1        |   File "/usr/local/lib/python3.11/site-packages/aiomysql/connection.py", line 339, in close
+booking-worker-1        |   File "/usr/local/lib/python3.11/asyncio/selector_events.py", line 864, in close
+booking-worker-1        |   File "/usr/local/lib/python3.11/asyncio/base_events.py", line 762, in call_soon
+booking-worker-1        |   File "/usr/local/lib/python3.11/asyncio/base_events.py", line 520, in _check_closed
+booking-worker-1        | RuntimeError: Event loop is closed
+booking-worker-1        | 2026-12-05 23:41:24,787 INFO booking-worker trace=- stayshare.kafka: consumer booking-worker started on 1 topics
+booking-worker-1        | 2026-12-05 23:41:24,918 INFO booking-worker trace=52a45849-3dcb-4332-b212-6b65a30841ac booking-worker: reservation 1b52b947-a39e-5d9f-bfdf-8fc53653f97c -> PENDING
+booking-worker-1        | 2026-12-05 23:41:24,977 INFO booking-worker trace=ab60fbf4-0f39-4b0c-25d7-4b8b218bec09 booking-worker: reservation ee8525ca-92ee-56a5-8c22-cd11cfacd9f9 -> PENDING
+booking-worker-1        | 2026-12-05 23:41:28,996 INFO booking-worker trace=- stayshare.kafka: consumer booking-worker stopped
+booking-worker-1        | Exception ignored in: <function Connection.__del__ at 0x7529f13cd760>
+booking-worker-1        | Traceback (most recent call last):
+booking-worker-1        |   File "/usr/local/lib/python3.11/site-packages/aiomysql/connection.py", line 1131, in __del__
+booking-worker-1        |   File "/usr/local/lib/python3.11/site-packages/aiomysql/connection.py", line 339, in close
+booking-worker-1        |   File "/usr/local/lib/python3.11/asyncio/selector_events.py", line 864, in close
+booking-worker-1        |   File "/usr/local/lib/python3.11/asyncio/base_events.py", line 762, in call_soon
+booking-worker-1        |   File "/usr/local/lib/python3.11/asyncio/base_events.py", line 520, in _check_closed
+booking-worker-1        | RuntimeError: Event loop is closed
+booking-worker-1        | 2026-12-05 23:41:32,751 INFO booking-worker trace=- stayshare.kafka: consumer booking-worker started on 1 topics
+booking-worker-1        | 2026-12-05 23:41:32,818 INFO booking-worker trace=3bffa2c1-be78-285a-420d-01835c1849f8 booking-worker: reservation 62074696-0168-5bf3-9c0e-977b6b1bf880 -> PENDING
+gateway-1               | 127.0.0.1 "GET /health HTTP/1.1" 200 0.000s trace=624e8d33bfb03fcc1ac220560ead65bd
+gateway-1               | 172.18.0.8 "POST /bookings/get HTTP/1.1" 200 0.004s trace=13b53556-5134-43ea-b939-21ef316060ae
+gateway-1               | 172.18.0.8 "POST /bookings/get HTTP/1.1" 200 0.004s trace=b223c3ca-9392-4996-b1ba-4199412b78d2
+gateway-1               | 172.18.0.8 "POST /bookings/get HTTP/1.1" 200 0.003s trace=94c94fce-0428-45fe-9b31-bae3ee08cf37
+gateway-1               | 172.18.0.8 "POST /bookings/get HTTP/1.1" 200 0.004s trace=229c3aaa-53c5-4b84-b947-e8c0e90767bb
+gateway-1               | 172.18.0.8 "POST /bookings/get HTTP/1.1" 200 0.003s trace=2d24d8d6-339f-41f1-9886-5adc8bf5cb18
+gateway-1               | 172.18.0.8 "POST /auth/login HTTP/1.1" 200 0.066s trace=de50f6bb0fc84e77b0d71f4b9663f283
+gateway-1               | 172.18.0.8 "POST /bookings/get HTTP/1.1" 200 0.003s trace=914631cf-b226-49c3-ab53-3b0052fe4a62
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.031s trace=12ac0e86f87872723e17832c94032576
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.009s trace=108f2690eac3a9bc3c625954f1fdbb3e
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.007s trace=8ac95ca27e94248337921faaa38e5e1d
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.008s trace=c3beea7501cb5b47730c5aa4b04c11ce
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.008s trace=80c7ba747e0c2e2c30f7eccb33062eba
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.006s trace=64127ac107f64180fba4ed3dbeef920f
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.008s trace=fe82cb55e6d2ec466954f67ead8bfe52
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.025s trace=fb0ebb7eac794343f337bf4924000320
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.008s trace=b1a9b1ec2ccd43e85d728d1ed1fe69de
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.010s trace=abc84c63108415c796290a0e8c93534f
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.010s trace=614b7da11d47ac3b56f9807c161ccc91
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.010s trace=845cbf49fd534a556cc657f27098383e
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.016s trace=77da920ea4c74ce5b6f1d655ce09cfcb
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.007s trace=bf2c70fd099f02434a67bbc89d9244cb
+gateway-1               | 172.18.0.8 "POST /bookings/get HTTP/1.1" 200 0.004s trace=623836d7-6edd-4d7e-bc40-32c8d6b8d8ac
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.013s trace=2874a30ff8290a443a50889fffe71fcb
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.029s trace=cf0ee44fe915ee5f3031f82e72060372
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.014s trace=b381b79bafbf2f00687d298f2a912756
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.016s trace=47888602f40ef923612fa701c7b8f774
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.018s trace=d32e3e23bedee7451e33bc2373f5f4e9
+gateway-1               | 172.18.0.8 "POST /properties/search HTTP/1.1" 200 0.015s trace=d79af2db11eeb7e281653501884d199b
+gateway-1               | 172.18.0.8 "POST /events/ingest HTTP/1.1" 202 0.013s trace=cdb4cda1-ed4e-49eb-8a64-329c6a4e7399
+gateway-1               | 172.18.0.8 "POST /events/ingest HTTP/1.1" 202 0.014s trace=aef386ec-793c-4764-9751-38e6b1b7eb7d
+gateway-1               | 172.18.0.8 "POST /bookings/get HTTP/1.1" 200 0.008s trace=95c81236-5507-4fca-820d-d4eb76273c7d
+gateway-1               | 172.18.0.8 "POST /events/ingest HTTP/1.1" 202 0.013s trace=4ff89619-e672-4104-b89a-e1829c6c16aa
+gateway-1               | 172.18.0.8 "POST /properties/availability HTTP/1.1" 200 0.026s trace=cfe1e0be-02c4-4952-8397-425dea81ff63
+gateway-1               | 172.18.0.8 "POST /properties/get HTTP/1.1" 200 0.038s trace=1b88f72c-f581-4348-9802-b49e4210e937
+gateway-1               | 172.18.0.8 "POST /events/ingest HTTP/1.1" 202 0.012s trace=33a5a319-b6be-48ee-b081-0163e3243fdb
+gateway-1               | 172.18.0.8 "POST /events/ingest HTTP/1.1" 202 0.015s trace=89184197-7cfe-4fe9-b06e-3ddccfcfc4b9
+gateway-1               | 172.18.0.8 "POST /auth/login HTTP/1.1" 200 0.067s trace=94156d4a987aee7a1690cc2a030fdc95
+gateway-1               | 172.18.0.8 "POST /auth/login HTTP/1.1" 200 0.066s trace=80a25604a41369346f8979d57960ea56
+gateway-1               | 172.18.0.8 "POST /properties/create HTTP/1.1" 201 0.027s trace=e6c32795406e3323331c1b8098fced60
+gateway-1               | 127.0.0.1 "GET /health HTTP/1.1" 200 0.000s trace=d78fc8ffc5847e341c4e80ef97fa82ee
+gateway-1               | 172.18.0.8 "POST /bookings/request HTTP/1.1" 202 0.021s trace=3bffa2c1be78285a420d01835c1849f8
+gateway-1               | 172.18.0.8 "POST /bookings/get HTTP/1.1" 200 0.005s trace=bbf287f1890e754bcc17aa8ff1aff630
+gateway-1               | 172.18.0.8 "POST /bookings/get HTTP/1.1" 200 0.007s trace=4b4c5c8bf5742efffbea7acf71acd60d
+gateway-1               | 172.18.0.8 "POST /bookings/get HTTP/1.1" 200 0.007s trace=37d7493a5c4d6d252711b43dec1aad47
+gateway-1               | 172.18.0.8 "POST /events/ingest HTTP/1.1" 202 0.009s trace=29d546f7-be18-4346-a093-163f097b5c70
+gateway-1               | 172.18.0.8 "POST /events/ingest HTTP/1.1" 202 0.013s trace=11fe90e0-8983-4d87-bfe4-70b26eee1f2c
+gateway-1               | 172.18.0.8 "POST /bookings/get HTTP/1.1" 200 0.004s trace=d40ac48930300fb782c1ee07cd31d78d
+gateway-1               | 172.18.0.8 "POST /bookings/request HTTP/1.1" 202 0.003s trace=6603809027e8ee6d5d7923255b0bbb97
+gateway-1               | 172.18.0.8 "POST /bookings/cancel HTTP/1.1" 200 0.019s trace=15d7ed697be4cc88b97311f25ea979e7
+gateway-1               | 172.18.0.8 "POST /events/ingest HTTP/1.1" 202 0.007s trace=74cc6b34-c597-48c0-89a3-057614a0bae1
+gateway-1               | 172.18.0.8 "POST /events/ingest HTTP/1.1" 202 0.008s trace=9240a8f3-8043-4af2-9757-e78af12b97d0
+gateway-1               | 127.0.0.1 "GET /health HTTP/1.1" 200 0.000s trace=ea0b70b442be87ff316ac02913fdff78
+gateway-1               | 172.18.0.8 "POST /bookings/get HTTP/1.1" 200 0.007s trace=7a605506-321a-430f-870c-f4d4b8e8a7a6
+gateway-1               | 127.0.0.1 "GET /health HTTP/1.1" 200 0.000s trace=99c19c9e6180b4c21da7c0d91dd74d96
+gateway-1               | 127.0.0.1 "GET /health HTTP/1.1" 200 0.000s trace=a8d3946de4ef5406a57a3f3ce2aee254
+gateway-1               | 127.0.0.1 "GET /health HTTP/1.1" 200 0.000s trace=2babf19e7accda12e2da4938969cefa3
+gateway-1               | 127.0.0.1 "GET /health HTTP/1.1" 200 0.000s trace=e08ff52d15583a4a0a6730a29bd05d3d
+gateway-1               | 127.0.0.1 "GET /health HTTP/1.1" 200 0.000s trace=e41d92180c09f37abfcda77374edcd9c
+gateway-1               | 127.0.0.1 "GET /health HTTP/1.1" 200 0.000s trace=0c9039cba79815d02ce352248e07d2c0
+ai-chair-1              | 2026-12-05 23:31:35,232 INFO ai-chair trace=- stayshare.kafka: consumer ai-chair started on 6 topics
+ai-chair-1              | 2026-12-05 23:34:45,649 INFO ai-chair trace=923a739f-5198-136c-b7a8-69f9c06a8442 ai.agent: chair published debate.round.1 for task 799442db-907a-4e47-86dd-23eb08679cc9
+ai-chair-1              | 2026-12-05 23:34:45,769 INFO ai-chair trace=923a739f-5198-136c-b7a8-69f9c06a8442 ai.agent: chair published debate.verdict for task 799442db-907a-4e47-86dd-23eb08679cc9
+ai-chair-1              | 2026-12-05 23:34:45,950 INFO ai-chair trace=923a739f-5198-136c-b7a8-69f9c06a8442 ai.agent: chair published ai.results for task 799442db-907a-4e47-86dd-23eb08679cc9
+ai-chair-1              | 2026-12-05 23:36:45,867 INFO ai-chair trace=419ec5dd-4e98-8acd-4db9-b6ece2f54fba ai.agent: chair published debate.round.1 for task ee5e5811-3117-4cdc-a130-91b85561620a
+ai-chair-1              | 2026-12-05 23:36:46,006 INFO ai-chair trace=419ec5dd-4e98-8acd-4db9-b6ece2f54fba ai.agent: chair published debate.verdict for task ee5e5811-3117-4cdc-a130-91b85561620a
+ai-chair-1              | 2026-12-05 23:37:16,383 INFO ai-chair trace=- ai.agent: chair published ai.results for task ee5e5811-3117-4cdc-a130-91b85561620a

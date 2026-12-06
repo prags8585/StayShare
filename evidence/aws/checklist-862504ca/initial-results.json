@@ -1,0 +1,4110 @@
+{
+  "url": "http://16.59.47.61",
+  "started_at": "2026-12-06T06:53:03.134606+00:00",
+  "checks": [
+    {
+      "name": "Create user and login",
+      "status": "PASS",
+      "evidence": {
+        "guest_id": "bca9d240-a0cf-494e-a9cc-15390618ef7c",
+        "host_id": "7b0c0758-f85a-4392-96ac-d50a0410aac6",
+        "guest_login": true,
+        "host_login": true
+      }
+    },
+    {
+      "name": "Duplicate email rejected",
+      "status": "FAIL",
+      "error": "('/guests/create', 422, '{\"error\":{\"code\":\"UNPROCESSABLE\",\"message\":\"An account with this email already exists\",\"details\":{\"field\":\"email\"},\"trace_id\":\"9eb028ea-9a00-8dfe-c1cc-6b94b094665b\"}}')"
+    },
+    {
+      "name": "Fill personal details and edit guest/host fields",
+      "status": "PASS",
+      "evidence": {
+        "guest": {
+          "guest_id": "bca9d240-a0cf-494e-a9cc-15390618ef7c",
+          "first_name": "Edited",
+          "last_name": "Guest",
+          "email": "checklist-guest-862504ca@test.dev",
+          "phone": "+1 408 555 0142",
+          "location": "San Jose",
+          "profile_photo_url": null,
+          "preferences": {
+            "wifi": true
+          },
+          "saved_properties_count": 0,
+          "booking_count": 0,
+          "profile_created_datetime": "2026-12-06T06:53:03.375000",
+          "updated_datetime": "2026-12-06T06:53:04.320000"
+        },
+        "host": {
+          "host_id": "7b0c0758-f85a-4392-96ac-d50a0410aac6",
+          "name": "Edited host 862504ca",
+          "email": "checklist-host-862504ca@test.dev",
+          "phone": "+1 408 555 0143",
+          "profile_photo_url": null,
+          "verification_status": "UNVERIFIED",
+          "response_rate": 100.0,
+          "response_time_minutes": 60,
+          "host_since": "2026-12-06",
+          "access_level": "STANDARD",
+          "updated_datetime": "2026-12-06T06:53:04.523000"
+        }
+      }
+    },
+    {
+      "name": "Filter city / mysql",
+      "status": "PASS",
+      "evidence": {
+        "count": 1,
+        "ids": [
+          "4b1a1086-2062-4722-83b2-6fb5f3038ec0"
+        ]
+      }
+    },
+    {
+      "name": "Filter keyword / mysql",
+      "status": "PASS",
+      "evidence": {
+        "count": 1,
+        "ids": [
+          "323b4cc9-40d5-49dc-930a-18306448390e"
+        ]
+      }
+    },
+    {
+      "name": "Filter capacity / mysql",
+      "status": "PASS",
+      "evidence": {
+        "count": 2,
+        "ids": [
+          "3a561bc9-9d5d-4cc2-83a5-acad295accc0",
+          "4b1a1086-2062-4722-83b2-6fb5f3038ec0"
+        ]
+      }
+    },
+    {
+      "name": "Filter minimum price / mysql",
+      "status": "PASS",
+      "evidence": {
+        "count": 2,
+        "ids": [
+          "3a561bc9-9d5d-4cc2-83a5-acad295accc0",
+          "4b1a1086-2062-4722-83b2-6fb5f3038ec0"
+        ]
+      }
+    },
+    {
+      "name": "Filter maximum price / mysql",
+      "status": "PASS",
+      "evidence": {
+        "count": 2,
+        "ids": [
+          "302143a8-53ee-4dfb-95ec-f80fa30eeef8",
+          "323b4cc9-40d5-49dc-930a-18306448390e"
+        ]
+      }
+    },
+    {
+      "name": "Filter price range / mysql",
+      "status": "PASS",
+      "evidence": {
+        "count": 2,
+        "ids": [
+          "302143a8-53ee-4dfb-95ec-f80fa30eeef8",
+          "4b1a1086-2062-4722-83b2-6fb5f3038ec0"
+        ]
+      }
+    },
+    {
+      "name": "Filter property type / mysql",
+      "status": "PASS",
+      "evidence": {
+        "count": 1,
+        "ids": [
+          "302143a8-53ee-4dfb-95ec-f80fa30eeef8"
+        ]
+      }
+    },
+    {
+      "name": "Filter all amenities / mysql",
+      "status": "PASS",
+      "evidence": {
+        "count": 2,
+        "ids": [
+          "323b4cc9-40d5-49dc-930a-18306448390e",
+          "3a561bc9-9d5d-4cc2-83a5-acad295accc0"
+        ]
+      }
+    },
+    {
+      "name": "Filter date availability / mysql",
+      "status": "PASS",
+      "evidence": {
+        "count": 3,
+        "ids": [
+          "302143a8-53ee-4dfb-95ec-f80fa30eeef8",
+          "3a561bc9-9d5d-4cc2-83a5-acad295accc0",
+          "4b1a1086-2062-4722-83b2-6fb5f3038ec0"
+        ]
+      }
+    },
+    {
+      "name": "Sort price_asc / mysql",
+      "status": "PASS",
+      "evidence": [
+        100.0,
+        200.0,
+        300.0,
+        400.0
+      ]
+    },
+    {
+      "name": "Sort price_desc / mysql",
+      "status": "PASS",
+      "evidence": [
+        400.0,
+        300.0,
+        200.0,
+        100.0
+      ]
+    },
+    {
+      "name": "Minimum rating and rating sort / mysql",
+      "status": "PASS",
+      "evidence": {
+        "count": 50,
+        "min": 4.75
+      }
+    },
+    {
+      "name": "Pagination / mysql",
+      "status": "PASS",
+      "evidence": {
+        "total": 4,
+        "page1": 2,
+        "page2": 2
+      }
+    },
+    {
+      "name": "Filter city / mongo",
+      "status": "PASS",
+      "evidence": {
+        "count": 1,
+        "ids": [
+          "4b1a1086-2062-4722-83b2-6fb5f3038ec0"
+        ]
+      }
+    },
+    {
+      "name": "Filter keyword / mongo",
+      "status": "PASS",
+      "evidence": {
+        "count": 1,
+        "ids": [
+          "323b4cc9-40d5-49dc-930a-18306448390e"
+        ]
+      }
+    },
+    {
+      "name": "Filter capacity / mongo",
+      "status": "PASS",
+      "evidence": {
+        "count": 2,
+        "ids": [
+          "3a561bc9-9d5d-4cc2-83a5-acad295accc0",
+          "4b1a1086-2062-4722-83b2-6fb5f3038ec0"
+        ]
+      }
+    },
+    {
+      "name": "Filter minimum price / mongo",
+      "status": "PASS",
+      "evidence": {
+        "count": 2,
+        "ids": [
+          "3a561bc9-9d5d-4cc2-83a5-acad295accc0",
+          "4b1a1086-2062-4722-83b2-6fb5f3038ec0"
+        ]
+      }
+    },
+    {
+      "name": "Filter maximum price / mongo",
+      "status": "PASS",
+      "evidence": {
+        "count": 2,
+        "ids": [
+          "302143a8-53ee-4dfb-95ec-f80fa30eeef8",
+          "323b4cc9-40d5-49dc-930a-18306448390e"
+        ]
+      }
+    },
+    {
+      "name": "Filter price range / mongo",
+      "status": "PASS",
+      "evidence": {
+        "count": 2,
+        "ids": [
+          "302143a8-53ee-4dfb-95ec-f80fa30eeef8",
+          "4b1a1086-2062-4722-83b2-6fb5f3038ec0"
+        ]
+      }
+    },
+    {
+      "name": "Filter property type / mongo",
+      "status": "PASS",
+      "evidence": {
+        "count": 1,
+        "ids": [
+          "302143a8-53ee-4dfb-95ec-f80fa30eeef8"
+        ]
+      }
+    },
+    {
+      "name": "Filter all amenities / mongo",
+      "status": "PASS",
+      "evidence": {
+        "count": 2,
+        "ids": [
+          "323b4cc9-40d5-49dc-930a-18306448390e",
+          "3a561bc9-9d5d-4cc2-83a5-acad295accc0"
+        ]
+      }
+    },
+    {
+      "name": "Filter date availability / mongo",
+      "status": "PASS",
+      "evidence": {
+        "count": 3,
+        "ids": [
+          "302143a8-53ee-4dfb-95ec-f80fa30eeef8",
+          "3a561bc9-9d5d-4cc2-83a5-acad295accc0",
+          "4b1a1086-2062-4722-83b2-6fb5f3038ec0"
+        ]
+      }
+    },
+    {
+      "name": "Sort price_asc / mongo",
+      "status": "PASS",
+      "evidence": [
+        100.0,
+        200.0,
+        300.0,
+        400.0
+      ]
+    },
+    {
+      "name": "Sort price_desc / mongo",
+      "status": "PASS",
+      "evidence": [
+        400.0,
+        300.0,
+        200.0,
+        100.0
+      ]
+    },
+    {
+      "name": "Minimum rating and rating sort / mongo",
+      "status": "PASS",
+      "evidence": {
+        "count": 50,
+        "min": 4.75
+      }
+    },
+    {
+      "name": "Pagination / mongo",
+      "status": "PASS",
+      "evidence": {
+        "total": 4,
+        "page1": 2,
+        "page2": 2
+      }
+    },
+    {
+      "name": "Editable property fields",
+      "status": "PASS",
+      "evidence": {
+        "property_id": "323b4cc9-40d5-49dc-930a-18306448390e",
+        "host_id": "7b0c0758-f85a-4392-96ac-d50a0410aac6",
+        "title": "Quiet checklist 862504ca",
+        "description": "Edited during AWS checklist test",
+        "property_type": "HOUSE",
+        "address_line": null,
+        "neighborhood": null,
+        "city": "San Jose",
+        "state": null,
+        "country": "USA",
+        "latitude": null,
+        "longitude": null,
+        "capacity": 4,
+        "bedrooms": 1,
+        "bathrooms": 1.0,
+        "nightly_price": 110.0,
+        "cleaning_fee": 0.0,
+        "status": "ACTIVE",
+        "rating": null,
+        "review_count": 0,
+        "version": 2,
+        "amenities": [
+          "parking",
+          "wifi"
+        ],
+        "host": {
+          "host_id": "7b0c0758-f85a-4392-96ac-d50a0410aac6",
+          "name": "Edited host 862504ca",
+          "verification_status": "UNVERIFIED",
+          "response_rate": 100.0,
+          "response_time_minutes": 60,
+          "host_since": "2026-12-06"
+        },
+        "created_datetime": "2026-12-06T06:53:05.016000",
+        "updated_datetime": "2026-12-06T06:53:08.420000"
+      }
+    },
+    {
+      "name": "Round-trip property booking and host revenue",
+      "status": "PASS",
+      "evidence": {
+        "reservation_id": "0329943c-1ff0-584c-b0b3-8c9d55161d4a",
+        "sequence": [
+          "PROCESSING",
+          "PENDING",
+          "CONFIRMED",
+          "CANCELLED"
+        ],
+        "host_revenue_before_cancel": [
+          {
+            "month": "2028-01",
+            "revenue": 242.0,
+            "stays": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "Guest and host booking history",
+      "status": "PASS",
+      "evidence": {
+        "guest_history": {
+          "items": [
+            {
+              "reservation_id": "0329943c-1ff0-584c-b0b3-8c9d55161d4a",
+              "property_id": "323b4cc9-40d5-49dc-930a-18306448390e",
+              "guest_id": "bca9d240-a0cf-494e-a9cc-15390618ef7c",
+              "host_id": "7b0c0758-f85a-4392-96ac-d50a0410aac6",
+              "check_in": "2028-01-19",
+              "check_out": "2028-01-21",
+              "guest_count": 2,
+              "nightly_price": 110.0,
+              "cleaning_fee": 0.0,
+              "total_price": 242.0,
+              "price_breakdown": {
+                "total": 242.0,
+                "nights": 2,
+                "subtotal": 220.0,
+                "service_fee": 22.0,
+                "cleaning_fee": 0.0,
+                "nightly_price": 110.0
+              },
+              "booking_datetime": "2026-12-06T06:53:08.697000",
+              "status": "CANCELLED",
+              "hold_expires_at": "2026-12-07T06:53:08.697000",
+              "cancellation_reason": "AWS checklist round trip complete",
+              "guest_message": null,
+              "trace_id": "6a95e09e-9862-7cde-4f58-fcb1676bfaed",
+              "version": 3,
+              "property_title": "Quiet checklist 862504ca",
+              "property_city": "San Jose",
+              "guest_name": "Edited Guest"
+            }
+          ],
+          "total": 1,
+          "page": 1,
+          "page_size": 20
+        },
+        "host_history": {
+          "items": [
+            {
+              "reservation_id": "0329943c-1ff0-584c-b0b3-8c9d55161d4a",
+              "property_id": "323b4cc9-40d5-49dc-930a-18306448390e",
+              "guest_id": "bca9d240-a0cf-494e-a9cc-15390618ef7c",
+              "host_id": "7b0c0758-f85a-4392-96ac-d50a0410aac6",
+              "check_in": "2028-01-19",
+              "check_out": "2028-01-21",
+              "guest_count": 2,
+              "nightly_price": 110.0,
+              "cleaning_fee": 0.0,
+              "total_price": 242.0,
+              "price_breakdown": {
+                "total": 242.0,
+                "nights": 2,
+                "subtotal": 220.0,
+                "service_fee": 22.0,
+                "cleaning_fee": 0.0,
+                "nightly_price": 110.0
+              },
+              "booking_datetime": "2026-12-06T06:53:08.697000",
+              "status": "CANCELLED",
+              "hold_expires_at": "2026-12-07T06:53:08.697000",
+              "cancellation_reason": "AWS checklist round trip complete",
+              "guest_message": null,
+              "trace_id": "6a95e09e-9862-7cde-4f58-fcb1676bfaed",
+              "version": 3,
+              "property_title": "Quiet checklist 862504ca",
+              "property_city": "San Jose",
+              "guest_name": "Edited Guest"
+            }
+          ],
+          "total": 1,
+          "page": 1,
+          "page_size": 20
+        }
+      }
+    },
+    {
+      "name": "Guest and host booking analytics",
+      "status": "PASS",
+      "evidence": {
+        "guest": {
+          "bookings_30_days": [
+            {
+              "date": "2026-11-07",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-08",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-09",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-10",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-11",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-12",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-13",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-14",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-15",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-16",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-17",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-18",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-19",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-20",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-21",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-22",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-23",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-24",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-25",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-26",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-27",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-28",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-29",
+              "bookings": 0
+            },
+            {
+              "date": "2026-11-30",
+              "bookings": 0
+            },
+            {
+              "date": "2026-12-01",
+              "bookings": 0
+            },
+            {
+              "date": "2026-12-02",
+              "bookings": 0
+            },
+            {
+              "date": "2026-12-03",
+              "bookings": 0
+            },
+            {
+              "date": "2026-12-04",
+              "bookings": 0
+            },
+            {
+              "date": "2026-12-05",
+              "bookings": 0
+            },
+            {
+              "date": "2026-12-06",
+              "bookings": 1
+            }
+          ],
+          "bookings_30_days_total": 1,
+          "status_summary": {
+            "CANCELLED": 1
+          },
+          "saved": {
+            "count": 0,
+            "saves_last_30_days": 0,
+            "recent": []
+          },
+          "ai": {
+            "recommendations": 0,
+            "avg_match_score": null,
+            "approvals": {}
+          }
+        },
+        "host": {
+          "host": {
+            "host_id": "7b0c0758-f85a-4392-96ac-d50a0410aac6",
+            "name": "Edited host 862504ca"
+          },
+          "listings": 4,
+          "occupancy": {
+            "last_30_days": {
+              "booked_nights": 0,
+              "available_nights": 120,
+              "rate": 0.0
+            },
+            "next_30_days": {
+              "booked_nights": 0,
+              "available_nights": 120,
+              "rate": 0.0
+            }
+          },
+          "avg_nightly_price": 252.5,
+          "revenue_trend": [],
+          "cancellations": [
+            {
+              "month": "2026-12",
+              "host": 0,
+              "guest": 1
+            }
+          ],
+          "rating_trend": [],
+          "response": {
+            "rate": 100.0,
+            "profile_minutes": 60,
+            "measured_minutes": {
+              "n": 0,
+              "p50": null,
+              "p95": null,
+              "p99": null,
+              "mean": null
+            }
+          },
+          "funnel": {
+            "views": 0,
+            "saves": 0,
+            "requests": 1,
+            "confirmed": 0
+          },
+          "funnel_days": 30,
+          "properties": [
+            {
+              "property_id": "4b1a1086-2062-4722-83b2-6fb5f3038ec0",
+              "title": "Cabin checklist 862504ca",
+              "nightly_price": 300.0,
+              "rating": null,
+              "reviews": 0,
+              "status": "ACTIVE",
+              "views_365d": 0,
+              "bookings": 0,
+              "revenue": 0.0
+            },
+            {
+              "property_id": "3a561bc9-9d5d-4cc2-83a5-acad295accc0",
+              "title": "Family checklist 862504ca",
+              "nightly_price": 400.0,
+              "rating": null,
+              "reviews": 0,
+              "status": "ACTIVE",
+              "views_365d": 0,
+              "bookings": 0,
+              "revenue": 0.0
+            },
+            {
+              "property_id": "323b4cc9-40d5-49dc-930a-18306448390e",
+              "title": "Quiet checklist 862504ca",
+              "nightly_price": 110.0,
+              "rating": null,
+              "reviews": 0,
+              "status": "ACTIVE",
+              "views_365d": 0,
+              "bookings": 1,
+              "revenue": 0.0
+            },
+            {
+              "property_id": "302143a8-53ee-4dfb-95ec-f80fa30eeef8",
+              "title": "Urban checklist 862504ca",
+              "nightly_price": 200.0,
+              "rating": null,
+              "reviews": 0,
+              "status": "ACTIVE",
+              "views_365d": 0,
+              "bookings": 0,
+              "revenue": 0.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Review creation and host response",
+      "status": "PASS",
+      "evidence": {
+        "review_id": "66b9da88-6b0a-58c6-8622-5ff2bd2443fd",
+        "reservation_id": "fae96dd3-a220-4a31-b33d-9c7c4e733dcc",
+        "property_id": "c9912032-df85-4777-9887-4bfec1369c65",
+        "guest_id": "cb3cf8ca-a392-4731-ab79-afcc3d0a5f0c",
+        "host_id": "bdd640fb-0667-4ad1-9c80-317fa3b1799d",
+        "rating": 5,
+        "review_text": "AWS checklist completed stay review",
+        "created_datetime": "2026-12-06T06:53:10.217000Z",
+        "response_text": "AWS checklist host reply",
+        "response_datetime": "2026-12-06T06:53:10.504000Z",
+        "trace_id": "83048135-0dba-af0c-cffd-3f7c9e1c07f7",
+        "guest_name": "Chloe Khan",
+        "property_title": "Charming 3BR Cabin in Eastside"
+      }
+    },
+    {
+      "name": "Show created user, edits and booking directly in AWS MySQL",
+      "status": "PASS",
+      "evidence": {
+        "guest": {
+          "guest_id": "bca9d240-a0cf-494e-a9cc-15390618ef7c",
+          "first_name": "Edited",
+          "last_name": "Guest",
+          "email": "checklist-guest-862504ca@test.dev",
+          "phone": "+1 408 555 0142",
+          "location": "San Jose",
+          "hash_length": 60
+        },
+        "host": {
+          "host_id": "7b0c0758-f85a-4392-96ac-d50a0410aac6",
+          "name": "Edited host 862504ca",
+          "email": "checklist-host-862504ca@test.dev",
+          "phone": "+1 408 555 0143"
+        },
+        "reservations": [
+          {
+            "reservation_id": "0329943c-1ff0-584c-b0b3-8c9d55161d4a",
+            "status": "CANCELLED"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Multiple agents, result and trace API",
+      "status": "PASS",
+      "evidence": {
+        "task_id": "ef75e516-bc76-4a11-a920-2e96a392806d",
+        "trace_id": "5cb9ddc6-f553-7a25-1f75-0d5eb919aa30",
+        "task": {
+          "task_id": "ef75e516-bc76-4a11-a920-2e96a392806d",
+          "trace_id": "5cb9ddc6-f553-7a25-1f75-0d5eb919aa30",
+          "plan_id": "c6207cb9-8bdf-4475-bfb0-9e96f669d1db",
+          "guest_id": "bca9d240-a0cf-494e-a9cc-15390618ef7c",
+          "request_text": "San Jose for two guests under $300 with wifi",
+          "check_in": null,
+          "check_out": null,
+          "parsed_request": {
+            "city": "San Jose",
+            "nights": 2,
+            "guests": 2,
+            "max_nightly_price": 300.0,
+            "required_amenities": [
+              "wifi"
+            ],
+            "min_rating": null,
+            "property_types": [],
+            "purpose": null,
+            "check_in": "2026-12-20",
+            "check_out": "2026-12-22"
+          },
+          "status": "AWAITING_APPROVAL",
+          "agent_versions": {
+            "matcher": "matcher-v1",
+            "risk": "risk-rules-v1",
+            "fairness": "fairness-v1",
+            "chair": "chair-v1"
+          },
+          "debug": {},
+          "deadlines": {
+            "round0": "2026-12-06T06:54:12.531000Z",
+            "round2": "2026-12-06T06:53:57.685000Z",
+            "explain": "2026-12-06T06:53:42.786000Z"
+          },
+          "missing_agents": [],
+          "result": {
+            "task_id": "ef75e516-bc76-4a11-a920-2e96a392806d",
+            "outcome": "RESOLVED_BY_RULE",
+            "recommended_property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+            "top10": [
+              "7c2cfbcf-0770-418f-8916-01472875ad5d",
+              "c9c67b51-ef13-464b-9ad2-bb72b04ba584",
+              "c05db774-132a-4e58-aa57-e880de9205ea",
+              "10cc4604-28b2-4b1b-8a9f-1d5983e8b700",
+              "2b3171dc-fa54-4893-a476-231aecdfd364",
+              "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c",
+              "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+              "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3",
+              "c7a2b171-b02a-46ee-9458-80635bf88d1d",
+              "152aeaec-2bdf-4b41-b3ed-a8f1026b5383"
+            ],
+            "vote_tally": {
+              "c05db774-132a-4e58-aa57-e880de9205ea": 1,
+              "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9": 1,
+              "7c2cfbcf-0770-418f-8916-01472875ad5d": 1
+            },
+            "decision_rule": "no majority (votes split 1-1-1): dropped 0 HIGH-risk candidate(s), then highest 0.5 x match + 0.5 x (1 - risk); tie -> lower price",
+            "dissent": [
+              {
+                "agent": "fairness",
+                "preferred_property_id": "c05db774-132a-4e58-aa57-e880de9205ea",
+                "vote": "KEEP",
+                "reason": "meets every preference and is not chosen for popularity (rated 5.0 from 2 reviews)"
+              },
+              {
+                "agent": "matcher",
+                "preferred_property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                "vote": "KEEP",
+                "reason": "best fit: score 0.99, meets every preference"
+              }
+            ],
+            "rejected_alternative": {
+              "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+              "why_lower": "lower combined score 0.95 vs 0.98"
+            },
+            "confidence": 0.333,
+            "reasons": [
+              "matcher: amenities 100%",
+              "matcher: price fit 1.00",
+              "matcher: rating 5.0",
+              "fairness: meets 4/4 preferences",
+              "fairness: good but ignored: rated 5.0 from only 2 review(s)"
+            ],
+            "risks": [
+              "no risk signals found by the risk agent"
+            ],
+            "missing_agents": [],
+            "explanation_text": "We recommend Bright 1BR Apartment in Willow Glen ($176/night, rated 5.0). With no majority, the chair's rule (half fit, half safety) favoured Bright 1BR Apartment in Willow Glen: better on risk 0.00 vs 0.08; worse on match score 0.96 vs 0.99, nightly price 176.07 vs 104.07, which was outweighed. Cozy 1BR Private Room in Willow Glen ranked lower: lower combined score 0.95 vs 0.98. No risk signals were found for it. Disagreed: fairness, matcher.",
+            "measured_evidence": [
+              {
+                "role": "recommended",
+                "property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+                "title": "Bright 1BR Apartment in Willow Glen",
+                "nightly_price": 176.07,
+                "rating": 5.0,
+                "review_count": 2,
+                "match_score": 0.959,
+                "risk": 0.0,
+                "risk_severity": "LOW",
+                "votes": 1
+              },
+              {
+                "role": "rejected_alternative",
+                "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                "title": "Cozy 1BR Private Room in Willow Glen",
+                "nightly_price": 104.07,
+                "rating": 5.0,
+                "review_count": 4,
+                "match_score": 0.9867,
+                "risk": 0.0833,
+                "risk_severity": "LOW",
+                "votes": 1
+              }
+            ],
+            "status": "AWAITING_APPROVAL",
+            "guest_id": "bca9d240-a0cf-494e-a9cc-15390618ef7c",
+            "properties": {
+              "10cc4604-28b2-4b1b-8a9f-1d5983e8b700": {
+                "property_id": "10cc4604-28b2-4b1b-8a9f-1d5983e8b700",
+                "title": "Modern 2BR Apartment in Downtown",
+                "city": "San Jose",
+                "neighborhood": "Downtown",
+                "property_type": "APARTMENT",
+                "nightly_price": 165.12,
+                "rating": 5.0,
+                "review_count": 1,
+                "capacity": 4
+              },
+              "152aeaec-2bdf-4b41-b3ed-a8f1026b5383": {
+                "property_id": "152aeaec-2bdf-4b41-b3ed-a8f1026b5383",
+                "title": "Charming 4BR House in Santana Row",
+                "city": "San Jose",
+                "neighborhood": "Santana Row",
+                "property_type": "HOUSE",
+                "nightly_price": 246.51,
+                "rating": 4.5,
+                "review_count": 2,
+                "capacity": 10
+              },
+              "2b3171dc-fa54-4893-a476-231aecdfd364": {
+                "property_id": "2b3171dc-fa54-4893-a476-231aecdfd364",
+                "title": "Charming 4BR House in Santana Row",
+                "city": "San Jose",
+                "neighborhood": "Santana Row",
+                "property_type": "HOUSE",
+                "nightly_price": 259.89,
+                "rating": 5.0,
+                "review_count": 2,
+                "capacity": 10
+              },
+              "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3": {
+                "property_id": "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3",
+                "title": "Bright 1BR Private Room in Willow Glen",
+                "city": "San Jose",
+                "neighborhood": "Willow Glen",
+                "property_type": "PRIVATE_ROOM",
+                "nightly_price": 102.66,
+                "rating": 4.75,
+                "review_count": 4,
+                "capacity": 2
+              },
+              "7c2cfbcf-0770-418f-8916-01472875ad5d": {
+                "property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+                "title": "Bright 1BR Apartment in Willow Glen",
+                "city": "San Jose",
+                "neighborhood": "Willow Glen",
+                "property_type": "APARTMENT",
+                "nightly_price": 176.07,
+                "rating": 5.0,
+                "review_count": 2,
+                "capacity": 2
+              },
+              "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c": {
+                "property_id": "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c",
+                "title": "Cozy 1BR Apartment in Japantown",
+                "city": "San Jose",
+                "neighborhood": "Japantown",
+                "property_type": "APARTMENT",
+                "nightly_price": 116.03,
+                "rating": 5.0,
+                "review_count": 3,
+                "capacity": 2
+              },
+              "c05db774-132a-4e58-aa57-e880de9205ea": {
+                "property_id": "c05db774-132a-4e58-aa57-e880de9205ea",
+                "title": "Quiet 1BR Private Room in Rose Garden",
+                "city": "San Jose",
+                "neighborhood": "Rose Garden",
+                "property_type": "PRIVATE_ROOM",
+                "nightly_price": 79.75,
+                "rating": 5.0,
+                "review_count": 2,
+                "capacity": 2
+              },
+              "c7a2b171-b02a-46ee-9458-80635bf88d1d": {
+                "property_id": "c7a2b171-b02a-46ee-9458-80635bf88d1d",
+                "title": "Airy 2BR Apartment in Downtown",
+                "city": "San Jose",
+                "neighborhood": "Downtown",
+                "property_type": "APARTMENT",
+                "nightly_price": 192.2,
+                "rating": 4.5,
+                "review_count": 2,
+                "capacity": 3
+              },
+              "c9c67b51-ef13-464b-9ad2-bb72b04ba584": {
+                "property_id": "c9c67b51-ef13-464b-9ad2-bb72b04ba584",
+                "title": "Airy 2BR Apartment in Santana Row",
+                "city": "San Jose",
+                "neighborhood": "Santana Row",
+                "property_type": "APARTMENT",
+                "nightly_price": 178.39,
+                "rating": 5.0,
+                "review_count": 3,
+                "capacity": 3
+              },
+              "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9": {
+                "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                "title": "Cozy 1BR Private Room in Willow Glen",
+                "city": "San Jose",
+                "neighborhood": "Willow Glen",
+                "property_type": "PRIVATE_ROOM",
+                "nightly_price": 104.07,
+                "rating": 5.0,
+                "review_count": 4,
+                "capacity": 2
+              }
+            },
+            "coach": [],
+            "check_in": "2026-12-20",
+            "check_out": "2026-12-22",
+            "guests": 2
+          },
+          "approval": {},
+          "status_history": [
+            {
+              "from": null,
+              "to": "QUEUED",
+              "at": "2026-12-06T06:53:12.233000Z"
+            },
+            {
+              "from": "QUEUED",
+              "to": "PLANNING",
+              "at": "2026-12-06T06:53:12.260000Z"
+            },
+            {
+              "from": "PLANNING",
+              "to": "PARSING",
+              "at": "2026-12-06T06:53:12.261000Z"
+            },
+            {
+              "from": "PARSING",
+              "to": "ROUND_0",
+              "at": "2026-12-06T06:53:12.531000Z"
+            },
+            {
+              "from": "ROUND_0",
+              "to": "ROUND_1",
+              "at": "2026-12-06T06:53:12.656000Z"
+            },
+            {
+              "from": "ROUND_1",
+              "to": "ROUND_2",
+              "at": "2026-12-06T06:53:12.685000Z"
+            },
+            {
+              "from": "ROUND_2",
+              "to": "DECIDING",
+              "at": "2026-12-06T06:53:12.765000Z"
+            },
+            {
+              "from": "DECIDING",
+              "to": "EXPLAINING",
+              "at": "2026-12-06T06:53:12.786000Z"
+            },
+            {
+              "from": "EXPLAINING",
+              "to": "AWAITING_APPROVAL",
+              "at": "2026-12-06T06:53:12.891000Z"
+            }
+          ],
+          "created_at": "2026-12-06T06:53:12.233000Z",
+          "updated_at": "2026-12-06T06:53:12.891000Z",
+          "deadline_at": null,
+          "candidates": 48,
+          "coach": [],
+          "expected_round0": [
+            "matcher",
+            "risk",
+            "fairness"
+          ],
+          "parser_confidence": 0.65,
+          "parser_method": "regex",
+          "round0": {
+            "risk": "752043de-50a6-4552-bbc1-289abd61a4b6",
+            "matcher": "a85f105d-89be-4465-9130-59da29b0d376",
+            "fairness": "cc709fca-260e-4766-99cf-1477d03b0e10"
+          },
+          "challenge_count": 4,
+          "disagreement": {
+            "metric": "1 - mean pairwise jaccard(top5)",
+            "value": 0.6574,
+            "top1_by_agent": {
+              "fairness": "c05db774-132a-4e58-aa57-e880de9205ea",
+              "matcher": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+              "risk": "7c2cfbcf-0770-418f-8916-01472875ad5d"
+            },
+            "top1_differs": true
+          },
+          "expected_round2": [
+            "fairness",
+            "matcher",
+            "risk"
+          ],
+          "round2": {
+            "matcher": "4b6ec3d3-e5eb-40af-8895-8f99573bd80b",
+            "risk": "f3889404-3aa0-458c-b85c-d310f0a56b82",
+            "fairness": "ba38a18f-0f41-4db2-95bd-98f1baf8cad9"
+          },
+          "plan": {
+            "plan_id": "c6207cb9-8bdf-4475-bfb0-9e96f669d1db",
+            "trace_id": "5cb9ddc6-f553-7a25-1f75-0d5eb919aa30",
+            "task_id": "ef75e516-bc76-4a11-a920-2e96a392806d",
+            "steps": [
+              {
+                "step_no": 1,
+                "name": "Parse the guest request",
+                "agent": "parser",
+                "depends_on": [],
+                "input": "request_text, dates",
+                "expected_output": "requirements{} (ai.parsed)",
+                "status": "DONE",
+                "started_at": "2026-12-06T06:53:12.262000Z",
+                "finished_at": "2026-12-06T06:53:12.395000Z",
+                "note": "parsed by regex (confidence 0.65)"
+              },
+              {
+                "step_no": 2,
+                "name": "Retrieve available properties",
+                "agent": "chair",
+                "depends_on": [
+                  1
+                ],
+                "input": "requirements, pool seed-v1",
+                "expected_output": "candidates passing the hard filters",
+                "status": "DONE",
+                "started_at": "2026-12-06T06:53:12.400000Z",
+                "finished_at": "2026-12-06T06:53:12.527000Z",
+                "note": "48 of 246 active properties pass the hard filters (city, capacity, dates free)"
+              },
+              {
+                "step_no": 3,
+                "name": "Independent rankings (round 0)",
+                "agent": "matcher, risk, fairness",
+                "depends_on": [
+                  2
+                ],
+                "input": "ai.parsed",
+                "expected_output": "3 x top-10 with reasons, evidence, confidence",
+                "status": "DONE",
+                "started_at": "2026-12-06T06:53:12.534000Z",
+                "finished_at": "2026-12-06T06:53:12.657000Z",
+                "note": "all agents answered"
+              },
+              {
+                "step_no": 4,
+                "name": "Find disagreements",
+                "agent": "chair",
+                "depends_on": [
+                  3
+                ],
+                "input": "round-0 opinions",
+                "expected_output": "disagreement score, top-1 per agent",
+                "status": "DONE",
+                "started_at": "2026-12-06T06:53:12.658000Z",
+                "finished_at": "2026-12-06T06:53:12.662000Z",
+                "note": "disagreement 0.66; top-1 differs: True"
+              },
+              {
+                "step_no": 5,
+                "name": "Challenges, answers and votes (rounds 1-2)",
+                "agent": "chair + analysis agents",
+                "depends_on": [
+                  4
+                ],
+                "input": "disagreements",
+                "expected_output": "answers with evidence + one vote per agent",
+                "status": "DONE",
+                "started_at": "2026-12-06T06:53:12.663000Z",
+                "finished_at": "2026-12-06T06:53:12.766000Z",
+                "note": "3 vote(s)"
+              },
+              {
+                "step_no": 6,
+                "name": "Re-verify availability of the finalist",
+                "agent": "chair",
+                "depends_on": [
+                  5
+                ],
+                "input": "winning property + dates",
+                "expected_output": "still free, or next candidate",
+                "status": "DONE",
+                "started_at": "2026-12-06T06:53:12.769000Z",
+                "finished_at": "2026-12-06T06:53:12.776000Z",
+                "note": "winner still available"
+              },
+              {
+                "step_no": 7,
+                "name": "Explain the recommendation",
+                "agent": "explainer",
+                "depends_on": [
+                  6
+                ],
+                "input": "verdict",
+                "expected_output": "plain-language explanation (debate.explanation)",
+                "status": "DONE",
+                "started_at": "2026-12-06T06:53:12.787000Z",
+                "finished_at": "2026-12-06T06:53:12.892000Z",
+                "note": "explainer"
+              },
+              {
+                "step_no": 8,
+                "name": "Human approval",
+                "agent": "guest",
+                "depends_on": [
+                  7
+                ],
+                "input": "recommendation",
+                "expected_output": "APPROVED | EDITED | REJECTED",
+                "status": "RUNNING",
+                "started_at": "2026-12-06T06:53:12.894000Z",
+                "finished_at": null,
+                "note": "waiting for the guest to approve, edit or reject"
+              }
+            ],
+            "revisions": [],
+            "created_at": "2026-12-06T06:53:12.248000Z"
+          },
+          "agents_published": [
+            "fairness",
+            "matcher",
+            "risk"
+          ],
+          "round": null
+        },
+        "result": {
+          "task_id": "ef75e516-bc76-4a11-a920-2e96a392806d",
+          "outcome": "RESOLVED_BY_RULE",
+          "recommended_property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+          "top10": [
+            "7c2cfbcf-0770-418f-8916-01472875ad5d",
+            "c9c67b51-ef13-464b-9ad2-bb72b04ba584",
+            "c05db774-132a-4e58-aa57-e880de9205ea",
+            "10cc4604-28b2-4b1b-8a9f-1d5983e8b700",
+            "2b3171dc-fa54-4893-a476-231aecdfd364",
+            "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c",
+            "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+            "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3",
+            "c7a2b171-b02a-46ee-9458-80635bf88d1d",
+            "152aeaec-2bdf-4b41-b3ed-a8f1026b5383"
+          ],
+          "vote_tally": {
+            "c05db774-132a-4e58-aa57-e880de9205ea": 1,
+            "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9": 1,
+            "7c2cfbcf-0770-418f-8916-01472875ad5d": 1
+          },
+          "decision_rule": "no majority (votes split 1-1-1): dropped 0 HIGH-risk candidate(s), then highest 0.5 x match + 0.5 x (1 - risk); tie -> lower price",
+          "dissent": [
+            {
+              "agent": "fairness",
+              "preferred_property_id": "c05db774-132a-4e58-aa57-e880de9205ea",
+              "vote": "KEEP",
+              "reason": "meets every preference and is not chosen for popularity (rated 5.0 from 2 reviews)"
+            },
+            {
+              "agent": "matcher",
+              "preferred_property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+              "vote": "KEEP",
+              "reason": "best fit: score 0.99, meets every preference"
+            }
+          ],
+          "rejected_alternative": {
+            "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+            "why_lower": "lower combined score 0.95 vs 0.98"
+          },
+          "confidence": 0.333,
+          "reasons": [
+            "matcher: amenities 100%",
+            "matcher: price fit 1.00",
+            "matcher: rating 5.0",
+            "fairness: meets 4/4 preferences",
+            "fairness: good but ignored: rated 5.0 from only 2 review(s)"
+          ],
+          "risks": [
+            "no risk signals found by the risk agent"
+          ],
+          "missing_agents": [],
+          "explanation_text": "We recommend Bright 1BR Apartment in Willow Glen ($176/night, rated 5.0). With no majority, the chair's rule (half fit, half safety) favoured Bright 1BR Apartment in Willow Glen: better on risk 0.00 vs 0.08; worse on match score 0.96 vs 0.99, nightly price 176.07 vs 104.07, which was outweighed. Cozy 1BR Private Room in Willow Glen ranked lower: lower combined score 0.95 vs 0.98. No risk signals were found for it. Disagreed: fairness, matcher.",
+          "measured_evidence": [
+            {
+              "role": "recommended",
+              "property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+              "title": "Bright 1BR Apartment in Willow Glen",
+              "nightly_price": 176.07,
+              "rating": 5.0,
+              "review_count": 2,
+              "match_score": 0.959,
+              "risk": 0.0,
+              "risk_severity": "LOW",
+              "votes": 1
+            },
+            {
+              "role": "rejected_alternative",
+              "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+              "title": "Cozy 1BR Private Room in Willow Glen",
+              "nightly_price": 104.07,
+              "rating": 5.0,
+              "review_count": 4,
+              "match_score": 0.9867,
+              "risk": 0.0833,
+              "risk_severity": "LOW",
+              "votes": 1
+            }
+          ],
+          "status": "AWAITING_APPROVAL",
+          "guest_id": "bca9d240-a0cf-494e-a9cc-15390618ef7c",
+          "properties": {
+            "10cc4604-28b2-4b1b-8a9f-1d5983e8b700": {
+              "property_id": "10cc4604-28b2-4b1b-8a9f-1d5983e8b700",
+              "title": "Modern 2BR Apartment in Downtown",
+              "city": "San Jose",
+              "neighborhood": "Downtown",
+              "property_type": "APARTMENT",
+              "nightly_price": 165.12,
+              "rating": 5.0,
+              "review_count": 1,
+              "capacity": 4
+            },
+            "152aeaec-2bdf-4b41-b3ed-a8f1026b5383": {
+              "property_id": "152aeaec-2bdf-4b41-b3ed-a8f1026b5383",
+              "title": "Charming 4BR House in Santana Row",
+              "city": "San Jose",
+              "neighborhood": "Santana Row",
+              "property_type": "HOUSE",
+              "nightly_price": 246.51,
+              "rating": 4.5,
+              "review_count": 2,
+              "capacity": 10
+            },
+            "2b3171dc-fa54-4893-a476-231aecdfd364": {
+              "property_id": "2b3171dc-fa54-4893-a476-231aecdfd364",
+              "title": "Charming 4BR House in Santana Row",
+              "city": "San Jose",
+              "neighborhood": "Santana Row",
+              "property_type": "HOUSE",
+              "nightly_price": 259.89,
+              "rating": 5.0,
+              "review_count": 2,
+              "capacity": 10
+            },
+            "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3": {
+              "property_id": "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3",
+              "title": "Bright 1BR Private Room in Willow Glen",
+              "city": "San Jose",
+              "neighborhood": "Willow Glen",
+              "property_type": "PRIVATE_ROOM",
+              "nightly_price": 102.66,
+              "rating": 4.75,
+              "review_count": 4,
+              "capacity": 2
+            },
+            "7c2cfbcf-0770-418f-8916-01472875ad5d": {
+              "property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+              "title": "Bright 1BR Apartment in Willow Glen",
+              "city": "San Jose",
+              "neighborhood": "Willow Glen",
+              "property_type": "APARTMENT",
+              "nightly_price": 176.07,
+              "rating": 5.0,
+              "review_count": 2,
+              "capacity": 2
+            },
+            "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c": {
+              "property_id": "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c",
+              "title": "Cozy 1BR Apartment in Japantown",
+              "city": "San Jose",
+              "neighborhood": "Japantown",
+              "property_type": "APARTMENT",
+              "nightly_price": 116.03,
+              "rating": 5.0,
+              "review_count": 3,
+              "capacity": 2
+            },
+            "c05db774-132a-4e58-aa57-e880de9205ea": {
+              "property_id": "c05db774-132a-4e58-aa57-e880de9205ea",
+              "title": "Quiet 1BR Private Room in Rose Garden",
+              "city": "San Jose",
+              "neighborhood": "Rose Garden",
+              "property_type": "PRIVATE_ROOM",
+              "nightly_price": 79.75,
+              "rating": 5.0,
+              "review_count": 2,
+              "capacity": 2
+            },
+            "c7a2b171-b02a-46ee-9458-80635bf88d1d": {
+              "property_id": "c7a2b171-b02a-46ee-9458-80635bf88d1d",
+              "title": "Airy 2BR Apartment in Downtown",
+              "city": "San Jose",
+              "neighborhood": "Downtown",
+              "property_type": "APARTMENT",
+              "nightly_price": 192.2,
+              "rating": 4.5,
+              "review_count": 2,
+              "capacity": 3
+            },
+            "c9c67b51-ef13-464b-9ad2-bb72b04ba584": {
+              "property_id": "c9c67b51-ef13-464b-9ad2-bb72b04ba584",
+              "title": "Airy 2BR Apartment in Santana Row",
+              "city": "San Jose",
+              "neighborhood": "Santana Row",
+              "property_type": "APARTMENT",
+              "nightly_price": 178.39,
+              "rating": 5.0,
+              "review_count": 3,
+              "capacity": 3
+            },
+            "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9": {
+              "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+              "title": "Cozy 1BR Private Room in Willow Glen",
+              "city": "San Jose",
+              "neighborhood": "Willow Glen",
+              "property_type": "PRIVATE_ROOM",
+              "nightly_price": 104.07,
+              "rating": 5.0,
+              "review_count": 4,
+              "capacity": 2
+            }
+          },
+          "coach": [],
+          "check_in": "2026-12-20",
+          "check_out": "2026-12-22",
+          "guests": 2,
+          "approval": null,
+          "trace_id": "5cb9ddc6-f553-7a25-1f75-0d5eb919aa30"
+        },
+        "trace": {
+          "trace_id": "5cb9ddc6-f553-7a25-1f75-0d5eb919aa30",
+          "entries": [
+            {
+              "at": "2026-12-06T06:53:12.240Z",
+              "source": "service",
+              "service": "ai-service",
+              "label": "publish ai.requests",
+              "status": "PUBLISHED",
+              "latency_ms": 2.11,
+              "error": null,
+              "details": {
+                "partition": 1,
+                "offset": 6,
+                "event_id": "8c681b3a-e5fa-4007-972b-5c9e7c3f4919"
+              },
+              "replay": false,
+              "t_ms": 0.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.242Z",
+              "source": "service",
+              "service": "ai-service",
+              "label": "HTTP POST /ai/requests",
+              "status": "OK",
+              "latency_ms": 14.85,
+              "error": null,
+              "details": {
+                "status_code": 202
+              },
+              "replay": false,
+              "t_ms": 2.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.247Z",
+              "source": "kafka",
+              "service": "service:ai-service",
+              "label": "ai.requests",
+              "status": "EVENT",
+              "topic": "ai.requests",
+              "partition": 1,
+              "offset": 6,
+              "event_id": "8c681b3a-e5fa-4007-972b-5c9e7c3f4919",
+              "entity": {
+                "entity_type": "ai_task",
+                "entity_id": "ef75e516-bc76-4a11-a920-2e96a392806d"
+              },
+              "payload": {
+                "task_id": "ef75e516-bc76-4a11-a920-2e96a392806d",
+                "guest_id": "bca9d240-a0cf-494e-a9cc-15390618ef7c",
+                "request_text": "San Jose for two guests under $300 with wifi",
+                "check_in": null,
+                "check_out": null,
+                "property_pool": "seed-v1",
+                "agent_versions": {
+                  "matcher": "matcher-v1",
+                  "risk": "risk-rules-v1",
+                  "fairness": "fairness-v1",
+                  "chair": "chair-v1"
+                }
+              },
+              "replay": false,
+              "t_ms": 7.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.253Z",
+              "source": "service",
+              "service": "analytics-worker",
+              "label": "consume ai.requests",
+              "status": "OK",
+              "latency_ms": 6.46,
+              "error": null,
+              "details": {
+                "consumer_group": "analytics-worker",
+                "event_id": "8c681b3a-e5fa-4007-972b-5c9e7c3f4919",
+                "result": "STORED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 13.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.265Z",
+              "source": "service",
+              "service": "ai-chair",
+              "label": "consume ai.requests",
+              "status": "OK",
+              "latency_ms": 18.62,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-chair",
+                "event_id": "8c681b3a-e5fa-4007-972b-5c9e7c3f4919",
+                "result": "STARTED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 25.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.383Z",
+              "source": "service",
+              "service": "ai-parser",
+              "label": "publish ai.parsed",
+              "status": "PUBLISHED",
+              "latency_ms": 2.54,
+              "error": null,
+              "details": {
+                "partition": 1,
+                "offset": 6,
+                "event_id": "3986e8a6-8938-49c3-85e6-a8223f37c4ad"
+              },
+              "replay": false,
+              "t_ms": 143.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.384Z",
+              "source": "service",
+              "service": "ai-service",
+              "label": "consume ai.parsed",
+              "status": "OK",
+              "latency_ms": 0.01,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-service-stream-015a79dbeece",
+                "event_id": "3986e8a6-8938-49c3-85e6-a8223f37c4ad",
+                "result": "NO_SUBSCRIBER",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 144.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.385Z",
+              "source": "kafka",
+              "service": "service:ai-parser",
+              "label": "ai.parsed",
+              "status": "EVENT",
+              "topic": "ai.parsed",
+              "partition": 1,
+              "offset": 6,
+              "event_id": "3986e8a6-8938-49c3-85e6-a8223f37c4ad",
+              "entity": {
+                "entity_type": "ai_task",
+                "entity_id": "ef75e516-bc76-4a11-a920-2e96a392806d"
+              },
+              "payload": {
+                "task_id": "ef75e516-bc76-4a11-a920-2e96a392806d",
+                "requirements": {
+                  "city": "San Jose",
+                  "nights": 2,
+                  "guests": 2,
+                  "max_nightly_price": 300.0,
+                  "required_amenities": [
+                    "wifi"
+                  ],
+                  "min_rating": null,
+                  "property_types": [],
+                  "purpose": null,
+                  "check_in": "2026-12-20",
+                  "check_out": "2026-12-22"
+                },
+                "parser_method": "regex",
+                "confidence": 0.65,
+                "agent_versions": {
+                  "matcher": "matcher-v1",
+                  "risk": "risk-rules-v1",
+                  "fairness": "fairness-v1",
+                  "chair": "chair-v1"
+                },
+                "debug": {},
+                "property_pool": "seed-v1",
+                "perf": null,
+                "parse_meta": {}
+              },
+              "replay": false,
+              "t_ms": 145.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.392Z",
+              "source": "service",
+              "service": "ai-parser",
+              "label": "consume ai.requests",
+              "status": "OK",
+              "latency_ms": 133.9,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-parser",
+                "event_id": "8c681b3a-e5fa-4007-972b-5c9e7c3f4919",
+                "result": "PARSED:regex",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 152.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.397Z",
+              "source": "service",
+              "service": "analytics-worker",
+              "label": "consume ai.parsed",
+              "status": "OK",
+              "latency_ms": 11.87,
+              "error": null,
+              "details": {
+                "consumer_group": "analytics-worker",
+                "event_id": "3986e8a6-8938-49c3-85e6-a8223f37c4ad",
+                "result": "STORED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 157.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.538Z",
+              "source": "service",
+              "service": "ai-chair",
+              "label": "consume ai.parsed",
+              "status": "OK",
+              "latency_ms": 147.13,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-chair",
+                "event_id": "3986e8a6-8938-49c3-85e6-a8223f37c4ad",
+                "result": "ROUND_0",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 298.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.613Z",
+              "source": "service",
+              "service": "ai-risk",
+              "label": "publish debate.round.0",
+              "status": "PUBLISHED",
+              "latency_ms": 8.26,
+              "error": null,
+              "details": {
+                "partition": 1,
+                "offset": 18,
+                "event_id": "752043de-50a6-4552-bbc1-289abd61a4b6"
+              },
+              "replay": false,
+              "t_ms": 373.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.615Z",
+              "source": "service",
+              "service": "ai-service",
+              "label": "consume debate.round.0",
+              "status": "OK",
+              "latency_ms": 0.01,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-service-stream-015a79dbeece",
+                "event_id": "752043de-50a6-4552-bbc1-289abd61a4b6",
+                "result": "NO_SUBSCRIBER",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 375.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.616Z",
+              "source": "kafka",
+              "service": "service:ai-risk",
+              "label": "debate.round.0 (risk)",
+              "status": "EVENT",
+              "topic": "debate.round.0",
+              "partition": 1,
+              "offset": 18,
+              "event_id": "752043de-50a6-4552-bbc1-289abd61a4b6",
+              "entity": {
+                "entity_type": "ai_task",
+                "entity_id": "ef75e516-bc76-4a11-a920-2e96a392806d"
+              },
+              "payload": {
+                "task_id": "ef75e516-bc76-4a11-a920-2e96a392806d",
+                "agent": "risk",
+                "agent_version": "risk-rules-v1",
+                "ranking": [
+                  {
+                    "property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+                    "score": 0.959,
+                    "reasons": [
+                      "risk 0.00 (LOW)",
+                      "no risk signals found"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "7c2cfbcf-0770-418f-8916-01472875ad5d"
+                      },
+                      {
+                        "source": "properties",
+                        "ref": "7c2cfbcf-0770-418f-8916-01472875ad5d"
+                      }
+                    ],
+                    "nightly_price": 176.07,
+                    "risk": 0.0,
+                    "severity": "LOW",
+                    "match": 0.959
+                  },
+                  {
+                    "property_id": "c9c67b51-ef13-464b-9ad2-bb72b04ba584",
+                    "score": 0.9538,
+                    "reasons": [
+                      "risk 0.00 (LOW)",
+                      "no risk signals found"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "c9c67b51-ef13-464b-9ad2-bb72b04ba584"
+                      },
+                      {
+                        "source": "properties",
+                        "ref": "c9c67b51-ef13-464b-9ad2-bb72b04ba584"
+                      }
+                    ],
+                    "nightly_price": 178.39,
+                    "risk": 0.0,
+                    "severity": "LOW",
+                    "match": 0.9538
+                  },
+                  {
+                    "property_id": "2b3171dc-fa54-4893-a476-231aecdfd364",
+                    "score": 0.9431,
+                    "reasons": [
+                      "risk 0.00 (LOW)",
+                      "no risk signals found"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "2b3171dc-fa54-4893-a476-231aecdfd364"
+                      },
+                      {
+                        "source": "properties",
+                        "ref": "2b3171dc-fa54-4893-a476-231aecdfd364"
+                      }
+                    ],
+                    "nightly_price": 259.89,
+                    "risk": 0.0,
+                    "severity": "LOW",
+                    "match": 0.9431
+                  },
+                  {
+                    "property_id": "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3",
+                    "score": 0.9333,
+                    "reasons": [
+                      "risk 0.00 (LOW)",
+                      "no risk signals found"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3"
+                      },
+                      {
+                        "source": "properties",
+                        "ref": "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3"
+                      }
+                    ],
+                    "nightly_price": 102.66,
+                    "risk": 0.0,
+                    "severity": "LOW",
+                    "match": 0.9333
+                  },
+                  {
+                    "property_id": "c7a2b171-b02a-46ee-9458-80635bf88d1d",
+                    "score": 0.9323,
+                    "reasons": [
+                      "risk 0.00 (LOW)",
+                      "no risk signals found"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "c7a2b171-b02a-46ee-9458-80635bf88d1d"
+                      },
+                      {
+                        "source": "properties",
+                        "ref": "c7a2b171-b02a-46ee-9458-80635bf88d1d"
+                      }
+                    ],
+                    "nightly_price": 192.2,
+                    "risk": 0.0,
+                    "severity": "LOW",
+                    "match": 0.9323
+                  },
+                  {
+                    "property_id": "152aeaec-2bdf-4b41-b3ed-a8f1026b5383",
+                    "score": 0.9284,
+                    "reasons": [
+                      "risk 0.00 (LOW)",
+                      "no risk signals found"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "152aeaec-2bdf-4b41-b3ed-a8f1026b5383"
+                      },
+                      {
+                        "source": "properties",
+                        "ref": "152aeaec-2bdf-4b41-b3ed-a8f1026b5383"
+                      }
+                    ],
+                    "nightly_price": 246.51,
+                    "risk": 0.0,
+                    "severity": "LOW",
+                    "match": 0.9284
+                  },
+                  {
+                    "property_id": "705fddf5-66fa-4ca0-8b53-1932bd9419aa",
+                    "score": 0.9205,
+                    "reasons": [
+                      "risk 0.00 (LOW)",
+                      "no risk signals found"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "705fddf5-66fa-4ca0-8b53-1932bd9419aa"
+                      },
+                      {
+                        "source": "properties",
+                        "ref": "705fddf5-66fa-4ca0-8b53-1932bd9419aa"
+                      }
+                    ],
+                    "nightly_price": 265.83,
+                    "risk": 0.0,
+                    "severity": "LOW",
+                    "match": 0.9205
+                  },
+                  {
+                    "property_id": "cc16ab4e-97b0-48b0-8626-67fccedcf5bf",
+                    "score": 0.9179,
+                    "reasons": [
+                      "risk 0.00 (LOW)",
+                      "no risk signals found"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "cc16ab4e-97b0-48b0-8626-67fccedcf5bf"
+                      },
+                      {
+                        "source": "properties",
+                        "ref": "cc16ab4e-97b0-48b0-8626-67fccedcf5bf"
+                      }
+                    ],
+                    "nightly_price": 150.18,
+                    "risk": 0.0,
+                    "severity": "LOW",
+                    "match": 0.9179
+                  },
+                  {
+                    "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                    "score": 0.9045,
+                    "reasons": [
+                      "risk 0.08 (LOW)",
+                      "no risk signals found"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9"
+                      },
+                      {
+                        "source": "properties",
+                        "ref": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9"
+                      }
+                    ],
+                    "nightly_price": 104.07,
+                    "risk": 0.0833,
+                    "severity": "LOW",
+                    "match": 0.9867
+                  },
+                  {
+                    "property_id": "afb06406-5f4b-4a97-a68c-879bd2dc42c8",
+                    "score": 0.9027,
+                    "reasons": [
+                      "risk 0.00 (LOW)",
+                      "no risk signals found"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "afb06406-5f4b-4a97-a68c-879bd2dc42c8"
+                      },
+                      {
+                        "source": "properties",
+                        "ref": "afb06406-5f4b-4a97-a68c-879bd2dc42c8"
+                      }
+                    ],
+                    "nightly_price": 136.83,
+                    "risk": 0.0,
+                    "severity": "LOW",
+                    "match": 0.9027
+                  }
+                ],
+                "confidence": 0.99,
+                "reflection": {
+                  "checks": {
+                    "constraints": "pass",
+                    "constraint_details": {},
+                    "evidence": "pass",
+                    "risk": "pass",
+                    "risk_details": null,
+                    "conflict": "n/a in round 0 (agents do not see each other's answers)",
+                    "action": "pass: risk only publishes an opinion; booking/messaging need human approval"
+                  },
+                  "outcome": "KEPT"
+                },
+                "candidates": 48
+              },
+              "replay": false,
+              "t_ms": 376.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.620Z",
+              "source": "service",
+              "service": "ai-matcher",
+              "label": "publish debate.round.0",
+              "status": "PUBLISHED",
+              "latency_ms": 9.75,
+              "error": null,
+              "details": {
+                "partition": 1,
+                "offset": 19,
+                "event_id": "a85f105d-89be-4465-9130-59da29b0d376"
+              },
+              "replay": false,
+              "t_ms": 380.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.622Z",
+              "source": "service",
+              "service": "ai-risk",
+              "label": "consume ai.parsed",
+              "status": "OK",
+              "latency_ms": 198.8,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-risk",
+                "event_id": "3986e8a6-8938-49c3-85e6-a8223f37c4ad",
+                "result": "OPINION:10",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 382.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.624Z",
+              "source": "service",
+              "service": "ai-fairness",
+              "label": "publish debate.round.0",
+              "status": "PUBLISHED",
+              "latency_ms": 9.85,
+              "error": null,
+              "details": {
+                "partition": 1,
+                "offset": 20,
+                "event_id": "cc709fca-260e-4766-99cf-1477d03b0e10"
+              },
+              "replay": false,
+              "t_ms": 384.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.625Z",
+              "source": "service",
+              "service": "ai-service",
+              "label": "consume debate.round.0",
+              "status": "OK",
+              "latency_ms": 0.01,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-service-stream-015a79dbeece",
+                "event_id": "a85f105d-89be-4465-9130-59da29b0d376",
+                "result": "NO_SUBSCRIBER",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 385.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.626Z",
+              "source": "service",
+              "service": "analytics-worker",
+              "label": "consume debate.round.0",
+              "status": "OK",
+              "latency_ms": 9.53,
+              "error": null,
+              "details": {
+                "consumer_group": "analytics-worker",
+                "event_id": "752043de-50a6-4552-bbc1-289abd61a4b6",
+                "result": "STORED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 386.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.627Z",
+              "source": "service",
+              "service": "ai-matcher",
+              "label": "consume ai.parsed",
+              "status": "OK",
+              "latency_ms": 197.39,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-matcher",
+                "event_id": "3986e8a6-8938-49c3-85e6-a8223f37c4ad",
+                "result": "OPINION:10",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 387.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.628Z",
+              "source": "service",
+              "service": "ai-fairness",
+              "label": "consume ai.parsed",
+              "status": "OK",
+              "latency_ms": 207.44,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-fairness",
+                "event_id": "3986e8a6-8938-49c3-85e6-a8223f37c4ad",
+                "result": "OPINION:10",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 388.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.634Z",
+              "source": "kafka",
+              "service": "service:ai-matcher",
+              "label": "debate.round.0 (matcher)",
+              "status": "EVENT",
+              "topic": "debate.round.0",
+              "partition": 1,
+              "offset": 19,
+              "event_id": "a85f105d-89be-4465-9130-59da29b0d376",
+              "entity": {
+                "entity_type": "ai_task",
+                "entity_id": "ef75e516-bc76-4a11-a920-2e96a392806d"
+              },
+              "payload": {
+                "task_id": "ef75e516-bc76-4a11-a920-2e96a392806d",
+                "agent": "matcher",
+                "agent_version": "matcher-v1",
+                "ranking": [
+                  {
+                    "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                    "score": 0.9867,
+                    "reasons": [
+                      "amenities 100%",
+                      "price fit 1.00",
+                      "rating 5.0"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9"
+                      }
+                    ],
+                    "nightly_price": 104.07,
+                    "components": {
+                      "amenities": 1.0,
+                      "price": 1.0,
+                      "rating": 1.0,
+                      "location": 0.867
+                    }
+                  },
+                  {
+                    "property_id": "10cc4604-28b2-4b1b-8a9f-1d5983e8b700",
+                    "score": 0.9807,
+                    "reasons": [
+                      "amenities 100%",
+                      "price fit 1.00",
+                      "rating 5.0"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "10cc4604-28b2-4b1b-8a9f-1d5983e8b700"
+                      }
+                    ],
+                    "nightly_price": 165.12,
+                    "components": {
+                      "amenities": 1.0,
+                      "price": 1.0,
+                      "rating": 1.0,
+                      "location": 0.807
+                    }
+                  },
+                  {
+                    "property_id": "c05db774-132a-4e58-aa57-e880de9205ea",
+                    "score": 0.9739,
+                    "reasons": [
+                      "amenities 100%",
+                      "price fit 1.00",
+                      "rating 5.0"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "c05db774-132a-4e58-aa57-e880de9205ea"
+                      }
+                    ],
+                    "nightly_price": 79.75,
+                    "components": {
+                      "amenities": 1.0,
+                      "price": 1.0,
+                      "rating": 1.0,
+                      "location": 0.739
+                    }
+                  },
+                  {
+                    "property_id": "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c",
+                    "score": 0.966,
+                    "reasons": [
+                      "amenities 100%",
+                      "price fit 1.00",
+                      "rating 5.0"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c"
+                      }
+                    ],
+                    "nightly_price": 116.03,
+                    "components": {
+                      "amenities": 1.0,
+                      "price": 1.0,
+                      "rating": 1.0,
+                      "location": 0.66
+                    }
+                  },
+                  {
+                    "property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+                    "score": 0.959,
+                    "reasons": [
+                      "amenities 100%",
+                      "price fit 1.00",
+                      "rating 5.0"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "7c2cfbcf-0770-418f-8916-01472875ad5d"
+                      }
+                    ],
+                    "nightly_price": 176.07,
+                    "components": {
+                      "amenities": 1.0,
+                      "price": 1.0,
+                      "rating": 1.0,
+                      "location": 0.59
+                    }
+                  },
+                  {
+                    "property_id": "c9c67b51-ef13-464b-9ad2-bb72b04ba584",
+                    "score": 0.9538,
+                    "reasons": [
+                      "amenities 100%",
+                      "price fit 1.00",
+                      "rating 5.0"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "c9c67b51-ef13-464b-9ad2-bb72b04ba584"
+                      }
+                    ],
+                    "nightly_price": 178.39,
+                    "components": {
+                      "amenities": 1.0,
+                      "price": 1.0,
+                      "rating": 1.0,
+                      "location": 0.538
+                    }
+                  },
+                  {
+                    "property_id": "2b3171dc-fa54-4893-a476-231aecdfd364",
+                    "score": 0.9431,
+                    "reasons": [
+                      "amenities 100%",
+                      "price fit 1.00",
+                      "rating 5.0"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "2b3171dc-fa54-4893-a476-231aecdfd364"
+                      }
+                    ],
+                    "nightly_price": 259.89,
+                    "components": {
+                      "amenities": 1.0,
+                      "price": 1.0,
+                      "rating": 1.0,
+                      "location": 0.431
+                    }
+                  },
+                  {
+                    "property_id": "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3",
+                    "score": 0.9333,
+                    "reasons": [
+                      "amenities 100%",
+                      "price fit 1.00",
+                      "rating 4.75"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3"
+                      }
+                    ],
+                    "nightly_price": 102.66,
+                    "components": {
+                      "amenities": 1.0,
+                      "price": 1.0,
+                      "rating": 0.875,
+                      "location": 0.646
+                    }
+                  },
+                  {
+                    "property_id": "c7a2b171-b02a-46ee-9458-80635bf88d1d",
+                    "score": 0.9323,
+                    "reasons": [
+                      "amenities 100%",
+                      "price fit 1.00",
+                      "rating 4.5"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "c7a2b171-b02a-46ee-9458-80635bf88d1d"
+                      }
+                    ],
+                    "nightly_price": 192.2,
+                    "components": {
+                      "amenities": 1.0,
+                      "price": 1.0,
+                      "rating": 0.75,
+                      "location": 0.948
+                    }
+                  },
+                  {
+                    "property_id": "152aeaec-2bdf-4b41-b3ed-a8f1026b5383",
+                    "score": 0.9284,
+                    "reasons": [
+                      "amenities 100%",
+                      "price fit 1.00",
+                      "rating 4.5"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "152aeaec-2bdf-4b41-b3ed-a8f1026b5383"
+                      }
+                    ],
+                    "nightly_price": 246.51,
+                    "components": {
+                      "amenities": 1.0,
+                      "price": 1.0,
+                      "rating": 0.75,
+                      "location": 0.909
+                    }
+                  }
+                ],
+                "confidence": 0.986,
+                "reflection": {
+                  "checks": {
+                    "constraints": "pass",
+                    "constraint_details": {},
+                    "evidence": "pass",
+                    "risk": "pass",
+                    "risk_details": null,
+                    "conflict": "n/a in round 0 (agents do not see each other's answers)",
+                    "action": "pass: matcher only publishes an opinion; booking/messaging need human approval"
+                  },
+                  "outcome": "KEPT"
+                },
+                "candidates": 48
+              },
+              "replay": false,
+              "t_ms": 394.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.634Z",
+              "source": "service",
+              "service": "ai-service",
+              "label": "consume debate.round.0",
+              "status": "OK",
+              "latency_ms": 0.0,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-service-stream-015a79dbeece",
+                "event_id": "cc709fca-260e-4766-99cf-1477d03b0e10",
+                "result": "NO_SUBSCRIBER",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 394.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.635Z",
+              "source": "service",
+              "service": "analytics-worker",
+              "label": "consume debate.round.0",
+              "status": "OK",
+              "latency_ms": 1.27,
+              "error": null,
+              "details": {
+                "consumer_group": "analytics-worker",
+                "event_id": "a85f105d-89be-4465-9130-59da29b0d376",
+                "result": "STORED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 395.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.638Z",
+              "source": "service",
+              "service": "ai-chair",
+              "label": "consume debate.round.0",
+              "status": "OK",
+              "latency_ms": 17.78,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-chair",
+                "event_id": "752043de-50a6-4552-bbc1-289abd61a4b6",
+                "result": "OPINION_ACCEPTED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 398.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.639Z",
+              "source": "kafka",
+              "service": "service:ai-fairness",
+              "label": "debate.round.0 (fairness)",
+              "status": "EVENT",
+              "topic": "debate.round.0",
+              "partition": 1,
+              "offset": 20,
+              "event_id": "cc709fca-260e-4766-99cf-1477d03b0e10",
+              "entity": {
+                "entity_type": "ai_task",
+                "entity_id": "ef75e516-bc76-4a11-a920-2e96a392806d"
+              },
+              "payload": {
+                "task_id": "ef75e516-bc76-4a11-a920-2e96a392806d",
+                "agent": "fairness",
+                "agent_version": "fairness-v1",
+                "ranking": [
+                  {
+                    "property_id": "c05db774-132a-4e58-aa57-e880de9205ea",
+                    "score": 1.0,
+                    "reasons": [
+                      "meets 4/4 preferences",
+                      "good but ignored: rated 5.0 from only 2 review(s)"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "c05db774-132a-4e58-aa57-e880de9205ea"
+                      }
+                    ],
+                    "nightly_price": 79.75,
+                    "hidden_gem": true,
+                    "review_count": 2
+                  },
+                  {
+                    "property_id": "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c",
+                    "score": 1.0,
+                    "reasons": [
+                      "meets 4/4 preferences",
+                      "good but ignored: rated 5.0 from only 3 review(s)"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c"
+                      }
+                    ],
+                    "nightly_price": 116.03,
+                    "hidden_gem": true,
+                    "review_count": 3
+                  },
+                  {
+                    "property_id": "10cc4604-28b2-4b1b-8a9f-1d5983e8b700",
+                    "score": 1.0,
+                    "reasons": [
+                      "meets 4/4 preferences",
+                      "good but ignored: rated 5.0 from only 1 review(s)"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "10cc4604-28b2-4b1b-8a9f-1d5983e8b700"
+                      }
+                    ],
+                    "nightly_price": 165.12,
+                    "hidden_gem": true,
+                    "review_count": 1
+                  },
+                  {
+                    "property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+                    "score": 1.0,
+                    "reasons": [
+                      "meets 4/4 preferences",
+                      "good but ignored: rated 5.0 from only 2 review(s)"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "7c2cfbcf-0770-418f-8916-01472875ad5d"
+                      }
+                    ],
+                    "nightly_price": 176.07,
+                    "hidden_gem": true,
+                    "review_count": 2
+                  },
+                  {
+                    "property_id": "c9c67b51-ef13-464b-9ad2-bb72b04ba584",
+                    "score": 1.0,
+                    "reasons": [
+                      "meets 4/4 preferences",
+                      "good but ignored: rated 5.0 from only 3 review(s)"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "c9c67b51-ef13-464b-9ad2-bb72b04ba584"
+                      }
+                    ],
+                    "nightly_price": 178.39,
+                    "hidden_gem": true,
+                    "review_count": 3
+                  },
+                  {
+                    "property_id": "2b3171dc-fa54-4893-a476-231aecdfd364",
+                    "score": 1.0,
+                    "reasons": [
+                      "meets 4/4 preferences",
+                      "good but ignored: rated 5.0 from only 2 review(s)"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "2b3171dc-fa54-4893-a476-231aecdfd364"
+                      }
+                    ],
+                    "nightly_price": 259.89,
+                    "hidden_gem": true,
+                    "review_count": 2
+                  },
+                  {
+                    "property_id": "c8dfd1f1-14d7-4283-ba30-3cce359097e0",
+                    "score": 0.9997,
+                    "reasons": [
+                      "meets 4/4 preferences",
+                      "good but ignored: rated 4.5 from only 2 review(s)"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "c8dfd1f1-14d7-4283-ba30-3cce359097e0"
+                      }
+                    ],
+                    "nightly_price": 88.95,
+                    "hidden_gem": true,
+                    "review_count": 2
+                  },
+                  {
+                    "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                    "score": 0.9902,
+                    "reasons": [
+                      "meets 4/4 preferences"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9"
+                      }
+                    ],
+                    "nightly_price": 104.07,
+                    "hidden_gem": false,
+                    "review_count": 4
+                  },
+                  {
+                    "property_id": "cc16ab4e-97b0-48b0-8626-67fccedcf5bf",
+                    "score": 0.9815,
+                    "reasons": [
+                      "meets 4/4 preferences",
+                      "good but ignored: rated 4.5 from only 2 review(s)"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "cc16ab4e-97b0-48b0-8626-67fccedcf5bf"
+                      }
+                    ],
+                    "nightly_price": 150.18,
+                    "hidden_gem": true,
+                    "review_count": 2
+                  },
+                  {
+                    "property_id": "705fddf5-66fa-4ca0-8b53-1932bd9419aa",
+                    "score": 0.9726,
+                    "reasons": [
+                      "meets 4/4 preferences",
+                      "good but ignored: rated 4.67 from only 3 review(s)"
+                    ],
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "705fddf5-66fa-4ca0-8b53-1932bd9419aa"
+                      }
+                    ],
+                    "nightly_price": 265.83,
+                    "hidden_gem": true,
+                    "review_count": 3
+                  }
+                ],
+                "confidence": 0.99,
+                "reflection": {
+                  "checks": {
+                    "constraints": "pass",
+                    "constraint_details": {},
+                    "evidence": "pass",
+                    "risk": "pass",
+                    "risk_details": null,
+                    "conflict": "n/a in round 0 (agents do not see each other's answers)",
+                    "action": "pass: fairness only publishes an opinion; booking/messaging need human approval"
+                  },
+                  "outcome": "KEPT"
+                },
+                "candidates": 48
+              },
+              "replay": false,
+              "t_ms": 399.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.641Z",
+              "source": "service",
+              "service": "analytics-worker",
+              "label": "consume debate.round.0",
+              "status": "OK",
+              "latency_ms": 2.16,
+              "error": null,
+              "details": {
+                "consumer_group": "analytics-worker",
+                "event_id": "cc709fca-260e-4766-99cf-1477d03b0e10",
+                "result": "STORED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 401.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.648Z",
+              "source": "service",
+              "service": "ai-chair",
+              "label": "consume debate.round.0",
+              "status": "OK",
+              "latency_ms": 5.88,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-chair",
+                "event_id": "a85f105d-89be-4465-9130-59da29b0d376",
+                "result": "OPINION_ACCEPTED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 408.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.683Z",
+              "source": "kafka",
+              "service": "service:ai-chair",
+              "label": "debate.round.1",
+              "status": "EVENT",
+              "topic": "debate.round.1",
+              "partition": 1,
+              "offset": 6,
+              "event_id": "795ec20e-4f49-4746-b65a-49b3e36c72c8",
+              "entity": {
+                "entity_type": "ai_task",
+                "entity_id": "ef75e516-bc76-4a11-a920-2e96a392806d"
+              },
+              "payload": {
+                "task_id": "ef75e516-bc76-4a11-a920-2e96a392806d",
+                "disagreement": {
+                  "metric": "1 - mean pairwise jaccard(top5)",
+                  "value": 0.6574,
+                  "top1_by_agent": {
+                    "fairness": "c05db774-132a-4e58-aa57-e880de9205ea",
+                    "matcher": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                    "risk": "7c2cfbcf-0770-418f-8916-01472875ad5d"
+                  },
+                  "top1_differs": true
+                },
+                "challenges": [
+                  {
+                    "challenge_id": "c1",
+                    "to_agent": "matcher",
+                    "kind": "DEFEND",
+                    "question": "Matching Agent, the Risk Agent ranks Bright 1BR Apartment in Willow Glen first. Explain why the risk signals for your pick Cozy 1BR Private Room in Willow Glen should not lower it.",
+                    "about_property_ids": [
+                      "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                      "7c2cfbcf-0770-418f-8916-01472875ad5d"
+                    ]
+                  },
+                  {
+                    "challenge_id": "c2",
+                    "to_agent": "risk",
+                    "kind": "EXPLAIN",
+                    "question": "Risk Agent, the Matching Agent prefers Cozy 1BR Private Room in Willow Glen. Show which evidence makes Bright 1BR Apartment in Willow Glen the safer choice.",
+                    "about_property_ids": [
+                      "7c2cfbcf-0770-418f-8916-01472875ad5d",
+                      "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9"
+                    ]
+                  },
+                  {
+                    "challenge_id": "c3",
+                    "to_agent": "matcher",
+                    "kind": "EXPLAIN",
+                    "question": "Matching Agent, the Fairness Auditor proposes Quiet 1BR Private Room in Rose Garden. Why is Cozy 1BR Private Room in Willow Glen the better fit for this guest?",
+                    "about_property_ids": [
+                      "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                      "c05db774-132a-4e58-aa57-e880de9205ea"
+                    ]
+                  },
+                  {
+                    "challenge_id": "c4",
+                    "to_agent": "fairness",
+                    "kind": "FAIRNESS",
+                    "question": "Fairness Auditor, was a good property unfairly ignored, or did popularity, price or review count push the other agents' picks (Cozy 1BR Private Room in Willow Glen, Bright 1BR Apartment in Willow Glen)?",
+                    "about_property_ids": [
+                      "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                      "7c2cfbcf-0770-418f-8916-01472875ad5d",
+                      "c05db774-132a-4e58-aa57-e880de9205ea"
+                    ]
+                  }
+                ],
+                "participants": [
+                  "fairness",
+                  "matcher",
+                  "risk"
+                ],
+                "missing_agents": []
+              },
+              "replay": false,
+              "t_ms": 443.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.683Z",
+              "source": "service",
+              "service": "ai-chair",
+              "label": "publish debate.round.1",
+              "status": "PUBLISHED",
+              "latency_ms": 6.24,
+              "error": null,
+              "details": {
+                "partition": 1,
+                "offset": 6,
+                "event_id": "795ec20e-4f49-4746-b65a-49b3e36c72c8"
+              },
+              "replay": false,
+              "t_ms": 443.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.688Z",
+              "source": "service",
+              "service": "ai-chair",
+              "label": "consume debate.round.0",
+              "status": "OK",
+              "latency_ms": 36.7,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-chair",
+                "event_id": "cc709fca-260e-4766-99cf-1477d03b0e10",
+                "result": "OPINION_ACCEPTED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 448.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.688Z",
+              "source": "service",
+              "service": "analytics-worker",
+              "label": "consume debate.round.1",
+              "status": "OK",
+              "latency_ms": 5.49,
+              "error": null,
+              "details": {
+                "consumer_group": "analytics-worker",
+                "event_id": "795ec20e-4f49-4746-b65a-49b3e36c72c8",
+                "result": "STORED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 448.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.688Z",
+              "source": "service",
+              "service": "ai-service",
+              "label": "consume debate.round.1",
+              "status": "OK",
+              "latency_ms": 0.01,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-service-stream-015a79dbeece",
+                "event_id": "795ec20e-4f49-4746-b65a-49b3e36c72c8",
+                "result": "NO_SUBSCRIBER",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 448.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.714Z",
+              "source": "service",
+              "service": "ai-matcher",
+              "label": "publish debate.round.2",
+              "status": "PUBLISHED",
+              "latency_ms": 3.39,
+              "error": null,
+              "details": {
+                "partition": 1,
+                "offset": 18,
+                "event_id": "4b6ec3d3-e5eb-40af-8895-8f99573bd80b"
+              },
+              "replay": false,
+              "t_ms": 474.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.716Z",
+              "source": "service",
+              "service": "ai-matcher",
+              "label": "consume debate.round.1",
+              "status": "OK",
+              "latency_ms": 22.09,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-matcher",
+                "event_id": "795ec20e-4f49-4746-b65a-49b3e36c72c8",
+                "result": "VOTE:KEEP",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 476.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.717Z",
+              "source": "service",
+              "service": "ai-risk",
+              "label": "publish debate.round.2",
+              "status": "PUBLISHED",
+              "latency_ms": 7.28,
+              "error": null,
+              "details": {
+                "partition": 1,
+                "offset": 19,
+                "event_id": "f3889404-3aa0-458c-b85c-d310f0a56b82"
+              },
+              "replay": false,
+              "t_ms": 477.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.719Z",
+              "source": "kafka",
+              "service": "service:ai-matcher",
+              "label": "debate.round.2 (matcher)",
+              "status": "EVENT",
+              "topic": "debate.round.2",
+              "partition": 1,
+              "offset": 18,
+              "event_id": "4b6ec3d3-e5eb-40af-8895-8f99573bd80b",
+              "entity": {
+                "entity_type": "ai_task",
+                "entity_id": "ef75e516-bc76-4a11-a920-2e96a392806d"
+              },
+              "payload": {
+                "task_id": "ef75e516-bc76-4a11-a920-2e96a392806d",
+                "agent": "matcher",
+                "responses": [
+                  {
+                    "challenge_id": "c1",
+                    "answer": "Cozy 1BR Private Room in Willow Glen: risk 0.08 LOW, no complaints on record; meets the guest's preferences | Bright 1BR Apartment in Willow Glen: risk 0.00 LOW, no complaints on record; meets the guest's preferences",
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9"
+                      },
+                      {
+                        "source": "properties",
+                        "ref": "7c2cfbcf-0770-418f-8916-01472875ad5d"
+                      }
+                    ]
+                  },
+                  {
+                    "challenge_id": "c3",
+                    "answer": "Cozy 1BR Private Room in Willow Glen: risk 0.08 LOW, no complaints on record; meets the guest's preferences | Quiet 1BR Private Room in Rose Garden: risk 0.30 MEDIUM (host cancelled 3 of 15 stays); meets the guest's preferences",
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9"
+                      },
+                      {
+                        "source": "properties",
+                        "ref": "c05db774-132a-4e58-aa57-e880de9205ea"
+                      },
+                      {
+                        "source": "reviews",
+                        "ref": "c05db774-132a-4e58-aa57-e880de9205ea"
+                      }
+                    ]
+                  }
+                ],
+                "vote": {
+                  "choice": "KEEP",
+                  "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                  "reason": "best fit: score 0.99, meets every preference"
+                }
+              },
+              "replay": false,
+              "t_ms": 479.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.719Z",
+              "source": "service",
+              "service": "ai-service",
+              "label": "consume debate.round.2",
+              "status": "OK",
+              "latency_ms": 0.01,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-service-stream-015a79dbeece",
+                "event_id": "4b6ec3d3-e5eb-40af-8895-8f99573bd80b",
+                "result": "NO_SUBSCRIBER",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 479.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.722Z",
+              "source": "service",
+              "service": "ai-risk",
+              "label": "consume debate.round.1",
+              "status": "OK",
+              "latency_ms": 33.09,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-risk",
+                "event_id": "795ec20e-4f49-4746-b65a-49b3e36c72c8",
+                "result": "VOTE:KEEP",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 482.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.727Z",
+              "source": "service",
+              "service": "analytics-worker",
+              "label": "consume debate.round.2",
+              "status": "OK",
+              "latency_ms": 7.96,
+              "error": null,
+              "details": {
+                "consumer_group": "analytics-worker",
+                "event_id": "4b6ec3d3-e5eb-40af-8895-8f99573bd80b",
+                "result": "STORED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 487.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.734Z",
+              "source": "service",
+              "service": "ai-service",
+              "label": "consume debate.round.2",
+              "status": "OK",
+              "latency_ms": 0.01,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-service-stream-015a79dbeece",
+                "event_id": "f3889404-3aa0-458c-b85c-d310f0a56b82",
+                "result": "NO_SUBSCRIBER",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 494.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.737Z",
+              "source": "service",
+              "service": "ai-fairness",
+              "label": "publish debate.round.2",
+              "status": "PUBLISHED",
+              "latency_ms": 20.53,
+              "error": null,
+              "details": {
+                "partition": 1,
+                "offset": 20,
+                "event_id": "ba38a18f-0f41-4db2-95bd-98f1baf8cad9"
+              },
+              "replay": false,
+              "t_ms": 497.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.738Z",
+              "source": "service",
+              "service": "ai-chair",
+              "label": "consume debate.round.2",
+              "status": "OK",
+              "latency_ms": 15.87,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-chair",
+                "event_id": "4b6ec3d3-e5eb-40af-8895-8f99573bd80b",
+                "result": "VOTE_ACCEPTED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 498.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.740Z",
+              "source": "kafka",
+              "service": "service:ai-risk",
+              "label": "debate.round.2 (risk)",
+              "status": "EVENT",
+              "topic": "debate.round.2",
+              "partition": 1,
+              "offset": 19,
+              "event_id": "f3889404-3aa0-458c-b85c-d310f0a56b82",
+              "entity": {
+                "entity_type": "ai_task",
+                "entity_id": "ef75e516-bc76-4a11-a920-2e96a392806d"
+              },
+              "payload": {
+                "task_id": "ef75e516-bc76-4a11-a920-2e96a392806d",
+                "agent": "risk",
+                "responses": [
+                  {
+                    "challenge_id": "c2",
+                    "answer": "Bright 1BR Apartment in Willow Glen: risk 0.00 LOW, no complaints on record; meets the guest's preferences | Cozy 1BR Private Room in Willow Glen: risk 0.08 LOW, no complaints on record; meets the guest's preferences",
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "7c2cfbcf-0770-418f-8916-01472875ad5d"
+                      },
+                      {
+                        "source": "properties",
+                        "ref": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9"
+                      }
+                    ]
+                  }
+                ],
+                "vote": {
+                  "choice": "KEEP",
+                  "property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+                  "reason": "lowest risk among good fits (0.00 LOW)"
+                }
+              },
+              "replay": false,
+              "t_ms": 500.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.740Z",
+              "source": "service",
+              "service": "ai-service",
+              "label": "consume debate.round.2",
+              "status": "OK",
+              "latency_ms": 0.01,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-service-stream-015a79dbeece",
+                "event_id": "ba38a18f-0f41-4db2-95bd-98f1baf8cad9",
+                "result": "NO_SUBSCRIBER",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 500.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.741Z",
+              "source": "service",
+              "service": "ai-fairness",
+              "label": "consume debate.round.1",
+              "status": "OK",
+              "latency_ms": 42.44,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-fairness",
+                "event_id": "795ec20e-4f49-4746-b65a-49b3e36c72c8",
+                "result": "VOTE:KEEP",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 501.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.743Z",
+              "source": "service",
+              "service": "analytics-worker",
+              "label": "consume debate.round.2",
+              "status": "OK",
+              "latency_ms": 2.42,
+              "error": null,
+              "details": {
+                "consumer_group": "analytics-worker",
+                "event_id": "f3889404-3aa0-458c-b85c-d310f0a56b82",
+                "result": "STORED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 503.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.751Z",
+              "source": "kafka",
+              "service": "service:ai-fairness",
+              "label": "debate.round.2 (fairness)",
+              "status": "EVENT",
+              "topic": "debate.round.2",
+              "partition": 1,
+              "offset": 20,
+              "event_id": "ba38a18f-0f41-4db2-95bd-98f1baf8cad9",
+              "entity": {
+                "entity_type": "ai_task",
+                "entity_id": "ef75e516-bc76-4a11-a920-2e96a392806d"
+              },
+              "payload": {
+                "task_id": "ef75e516-bc76-4a11-a920-2e96a392806d",
+                "agent": "fairness",
+                "responses": [
+                  {
+                    "challenge_id": "c4",
+                    "answer": "no popularity or price bias found in the other picks. 11 listing(s) meet every preference with a high rating but few reviews",
+                    "evidence": [
+                      {
+                        "source": "properties",
+                        "ref": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9"
+                      },
+                      {
+                        "source": "properties",
+                        "ref": "7c2cfbcf-0770-418f-8916-01472875ad5d"
+                      },
+                      {
+                        "source": "properties",
+                        "ref": "c05db774-132a-4e58-aa57-e880de9205ea"
+                      },
+                      {
+                        "source": "properties",
+                        "ref": "705fddf5-66fa-4ca0-8b53-1932bd9419aa"
+                      },
+                      {
+                        "source": "properties",
+                        "ref": "10cc4604-28b2-4b1b-8a9f-1d5983e8b700"
+                      },
+                      {
+                        "source": "properties",
+                        "ref": "152aeaec-2bdf-4b41-b3ed-a8f1026b5383"
+                      }
+                    ]
+                  }
+                ],
+                "vote": {
+                  "choice": "KEEP",
+                  "property_id": "c05db774-132a-4e58-aa57-e880de9205ea",
+                  "reason": "meets every preference and is not chosen for popularity (rated 5.0 from 2 reviews)"
+                }
+              },
+              "replay": false,
+              "t_ms": 511.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.752Z",
+              "source": "service",
+              "service": "analytics-worker",
+              "label": "consume debate.round.2",
+              "status": "OK",
+              "latency_ms": 1.24,
+              "error": null,
+              "details": {
+                "consumer_group": "analytics-worker",
+                "event_id": "ba38a18f-0f41-4db2-95bd-98f1baf8cad9",
+                "result": "STORED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 512.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.753Z",
+              "source": "service",
+              "service": "ai-chair",
+              "label": "consume debate.round.2",
+              "status": "OK",
+              "latency_ms": 8.89,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-chair",
+                "event_id": "f3889404-3aa0-458c-b85c-d310f0a56b82",
+                "result": "VOTE_ACCEPTED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 513.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.783Z",
+              "source": "service",
+              "service": "ai-chair",
+              "label": "publish debate.verdict",
+              "status": "PUBLISHED",
+              "latency_ms": 4.24,
+              "error": null,
+              "details": {
+                "partition": 1,
+                "offset": 6,
+                "event_id": "20a3f71f-8577-447f-8c43-f5a5469beac4"
+              },
+              "replay": false,
+              "t_ms": 543.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.784Z",
+              "source": "kafka",
+              "service": "service:ai-chair",
+              "label": "debate.verdict (RESOLVED_BY_RULE)",
+              "status": "EVENT",
+              "topic": "debate.verdict",
+              "partition": 1,
+              "offset": 6,
+              "event_id": "20a3f71f-8577-447f-8c43-f5a5469beac4",
+              "entity": {
+                "entity_type": "ai_task",
+                "entity_id": "ef75e516-bc76-4a11-a920-2e96a392806d"
+              },
+              "payload": {
+                "task_id": "ef75e516-bc76-4a11-a920-2e96a392806d",
+                "outcome": "RESOLVED_BY_RULE",
+                "recommended_property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+                "top10": [
+                  "7c2cfbcf-0770-418f-8916-01472875ad5d",
+                  "c9c67b51-ef13-464b-9ad2-bb72b04ba584",
+                  "c05db774-132a-4e58-aa57-e880de9205ea",
+                  "10cc4604-28b2-4b1b-8a9f-1d5983e8b700",
+                  "2b3171dc-fa54-4893-a476-231aecdfd364",
+                  "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c",
+                  "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                  "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3",
+                  "c7a2b171-b02a-46ee-9458-80635bf88d1d",
+                  "152aeaec-2bdf-4b41-b3ed-a8f1026b5383"
+                ],
+                "vote_tally": {
+                  "c05db774-132a-4e58-aa57-e880de9205ea": 1,
+                  "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9": 1,
+                  "7c2cfbcf-0770-418f-8916-01472875ad5d": 1
+                },
+                "decision_rule": "no majority (votes split 1-1-1): dropped 0 HIGH-risk candidate(s), then highest 0.5 x match + 0.5 x (1 - risk); tie -> lower price",
+                "dissent": [
+                  {
+                    "agent": "fairness",
+                    "preferred_property_id": "c05db774-132a-4e58-aa57-e880de9205ea",
+                    "vote": "KEEP",
+                    "reason": "meets every preference and is not chosen for popularity (rated 5.0 from 2 reviews)"
+                  },
+                  {
+                    "agent": "matcher",
+                    "preferred_property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                    "vote": "KEEP",
+                    "reason": "best fit: score 0.99, meets every preference"
+                  }
+                ],
+                "missing_agents": [],
+                "rejected_alternative": {
+                  "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                  "why_lower": "lower combined score 0.95 vs 0.98"
+                },
+                "confidence": 0.333,
+                "reasons": [
+                  "matcher: amenities 100%",
+                  "matcher: price fit 1.00",
+                  "matcher: rating 5.0",
+                  "fairness: meets 4/4 preferences",
+                  "fairness: good but ignored: rated 5.0 from only 2 review(s)"
+                ],
+                "risks": [
+                  "no risk signals found by the risk agent"
+                ],
+                "facts": {
+                  "7c2cfbcf-0770-418f-8916-01472875ad5d": {
+                    "match": 0.959,
+                    "match_source": "matcher",
+                    "risk": 0.0,
+                    "severity": "LOW",
+                    "price": 176.07
+                  },
+                  "c05db774-132a-4e58-aa57-e880de9205ea": {
+                    "match": 0.9739,
+                    "match_source": "matcher",
+                    "risk": 0.5,
+                    "severity": "UNKNOWN",
+                    "price": 79.75
+                  },
+                  "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9": {
+                    "match": 0.9867,
+                    "match_source": "matcher",
+                    "risk": 0.0833,
+                    "severity": "LOW",
+                    "price": 104.07
+                  }
+                },
+                "dropped_high_risk": [],
+                "abstained": [],
+                "inputs": {
+                  "opinion_event_ids": {
+                    "risk": "752043de-50a6-4552-bbc1-289abd61a4b6",
+                    "matcher": "a85f105d-89be-4465-9130-59da29b0d376",
+                    "fairness": "cc709fca-260e-4766-99cf-1477d03b0e10"
+                  },
+                  "vote_event_ids": {
+                    "matcher": "4b6ec3d3-e5eb-40af-8895-8f99573bd80b",
+                    "risk": "f3889404-3aa0-458c-b85c-d310f0a56b82",
+                    "fairness": "ba38a18f-0f41-4db2-95bd-98f1baf8cad9"
+                  },
+                  "excluded": [],
+                  "chair_version": "chair-v1"
+                }
+              },
+              "replay": false,
+              "t_ms": 544.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.784Z",
+              "source": "service",
+              "service": "ai-service",
+              "label": "consume debate.verdict",
+              "status": "OK",
+              "latency_ms": 0.0,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-service-stream-015a79dbeece",
+                "event_id": "20a3f71f-8577-447f-8c43-f5a5469beac4",
+                "result": "NO_SUBSCRIBER",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 544.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.788Z",
+              "source": "service",
+              "service": "analytics-worker",
+              "label": "consume debate.verdict",
+              "status": "OK",
+              "latency_ms": 4.72,
+              "error": null,
+              "details": {
+                "consumer_group": "analytics-worker",
+                "event_id": "20a3f71f-8577-447f-8c43-f5a5469beac4",
+                "result": "STORED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 548.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.791Z",
+              "source": "service",
+              "service": "ai-chair",
+              "label": "consume debate.round.2",
+              "status": "OK",
+              "latency_ms": 32.08,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-chair",
+                "event_id": "ba38a18f-0f41-4db2-95bd-98f1baf8cad9",
+                "result": "VOTE_ACCEPTED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 551.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.882Z",
+              "source": "service",
+              "service": "ai-explainer",
+              "label": "publish debate.explanation",
+              "status": "PUBLISHED",
+              "latency_ms": 1.65,
+              "error": null,
+              "details": {
+                "partition": 1,
+                "offset": 3,
+                "event_id": "41fbb6f9-5009-44a3-afcc-bb72997475d8"
+              },
+              "replay": false,
+              "t_ms": 642.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.884Z",
+              "source": "service",
+              "service": "ai-service",
+              "label": "consume debate.explanation",
+              "status": "OK",
+              "latency_ms": 0.0,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-service-stream-015a79dbeece",
+                "event_id": "41fbb6f9-5009-44a3-afcc-bb72997475d8",
+                "result": "NO_SUBSCRIBER",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 644.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.886Z",
+              "source": "service",
+              "service": "ai-explainer",
+              "label": "consume debate.verdict",
+              "status": "OK",
+              "latency_ms": 82.13,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-explainer",
+                "event_id": "20a3f71f-8577-447f-8c43-f5a5469beac4",
+                "result": "EXPLAINED:template",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 646.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.887Z",
+              "source": "kafka",
+              "service": "service:ai-explainer",
+              "label": "debate.explanation",
+              "status": "EVENT",
+              "topic": "debate.explanation",
+              "partition": 1,
+              "offset": 3,
+              "event_id": "41fbb6f9-5009-44a3-afcc-bb72997475d8",
+              "entity": {
+                "entity_type": "ai_task",
+                "entity_id": "ef75e516-bc76-4a11-a920-2e96a392806d"
+              },
+              "payload": {
+                "task_id": "ef75e516-bc76-4a11-a920-2e96a392806d",
+                "explanation_text": "We recommend Bright 1BR Apartment in Willow Glen ($176/night, rated 5.0). With no majority, the chair's rule (half fit, half safety) favoured Bright 1BR Apartment in Willow Glen: better on risk 0.00 vs 0.08; worse on match score 0.96 vs 0.99, nightly price 176.07 vs 104.07, which was outweighed. Cozy 1BR Private Room in Willow Glen ranked lower: lower combined score 0.95 vs 0.98. No risk signals were found for it. Disagreed: fairness, matcher.",
+                "measured_evidence": [
+                  {
+                    "role": "recommended",
+                    "property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+                    "title": "Bright 1BR Apartment in Willow Glen",
+                    "nightly_price": 176.07,
+                    "rating": 5.0,
+                    "review_count": 2,
+                    "match_score": 0.959,
+                    "risk": 0.0,
+                    "risk_severity": "LOW",
+                    "votes": 1
+                  },
+                  {
+                    "role": "rejected_alternative",
+                    "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                    "title": "Cozy 1BR Private Room in Willow Glen",
+                    "nightly_price": 104.07,
+                    "rating": 5.0,
+                    "review_count": 4,
+                    "match_score": 0.9867,
+                    "risk": 0.0833,
+                    "risk_severity": "LOW",
+                    "votes": 1
+                  }
+                ],
+                "generated_text_flag": true,
+                "method": "template"
+              },
+              "replay": false,
+              "t_ms": 647.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.892Z",
+              "source": "service",
+              "service": "analytics-worker",
+              "label": "consume debate.explanation",
+              "status": "OK",
+              "latency_ms": 4.37,
+              "error": null,
+              "details": {
+                "consumer_group": "analytics-worker",
+                "event_id": "41fbb6f9-5009-44a3-afcc-bb72997475d8",
+                "result": "STORED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 652.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.900Z",
+              "source": "service",
+              "service": "ai-chair",
+              "label": "publish ai.results",
+              "status": "PUBLISHED",
+              "latency_ms": 4.5,
+              "error": null,
+              "details": {
+                "partition": 1,
+                "offset": 6,
+                "event_id": "78e48676-48d8-4e5d-b5e3-00d671ef6b0b"
+              },
+              "replay": false,
+              "t_ms": 660.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.900Z",
+              "source": "service",
+              "service": "notification-service",
+              "label": "consume ai.results",
+              "status": "OK",
+              "latency_ms": 0.05,
+              "error": null,
+              "details": {
+                "consumer_group": "notification-service-6c5f0cae53d6",
+                "event_id": "78e48676-48d8-4e5d-b5e3-00d671ef6b0b",
+                "result": "PUSHED:0",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 660.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.902Z",
+              "source": "service",
+              "service": "ai-chair",
+              "label": "consume debate.explanation",
+              "status": "OK",
+              "latency_ms": 16.35,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-chair",
+                "event_id": "41fbb6f9-5009-44a3-afcc-bb72997475d8",
+                "result": "RESULT",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 662.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.902Z",
+              "source": "service",
+              "service": "ai-service",
+              "label": "consume ai.results",
+              "status": "OK",
+              "latency_ms": 0.0,
+              "error": null,
+              "details": {
+                "consumer_group": "ai-service-stream-015a79dbeece",
+                "event_id": "78e48676-48d8-4e5d-b5e3-00d671ef6b0b",
+                "result": "NO_SUBSCRIBER",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 662.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.904Z",
+              "source": "kafka",
+              "service": "service:ai-chair",
+              "label": "ai.results (AWAITING_APPROVAL)",
+              "status": "EVENT",
+              "topic": "ai.results",
+              "partition": 1,
+              "offset": 6,
+              "event_id": "78e48676-48d8-4e5d-b5e3-00d671ef6b0b",
+              "entity": {
+                "entity_type": "ai_task",
+                "entity_id": "ef75e516-bc76-4a11-a920-2e96a392806d"
+              },
+              "payload": {
+                "task_id": "ef75e516-bc76-4a11-a920-2e96a392806d",
+                "outcome": "RESOLVED_BY_RULE",
+                "recommended_property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+                "top10": [
+                  "7c2cfbcf-0770-418f-8916-01472875ad5d",
+                  "c9c67b51-ef13-464b-9ad2-bb72b04ba584",
+                  "c05db774-132a-4e58-aa57-e880de9205ea",
+                  "10cc4604-28b2-4b1b-8a9f-1d5983e8b700",
+                  "2b3171dc-fa54-4893-a476-231aecdfd364",
+                  "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c",
+                  "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                  "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3",
+                  "c7a2b171-b02a-46ee-9458-80635bf88d1d",
+                  "152aeaec-2bdf-4b41-b3ed-a8f1026b5383"
+                ],
+                "vote_tally": {
+                  "c05db774-132a-4e58-aa57-e880de9205ea": 1,
+                  "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9": 1,
+                  "7c2cfbcf-0770-418f-8916-01472875ad5d": 1
+                },
+                "decision_rule": "no majority (votes split 1-1-1): dropped 0 HIGH-risk candidate(s), then highest 0.5 x match + 0.5 x (1 - risk); tie -> lower price",
+                "dissent": [
+                  {
+                    "agent": "fairness",
+                    "preferred_property_id": "c05db774-132a-4e58-aa57-e880de9205ea",
+                    "vote": "KEEP",
+                    "reason": "meets every preference and is not chosen for popularity (rated 5.0 from 2 reviews)"
+                  },
+                  {
+                    "agent": "matcher",
+                    "preferred_property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                    "vote": "KEEP",
+                    "reason": "best fit: score 0.99, meets every preference"
+                  }
+                ],
+                "rejected_alternative": {
+                  "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                  "why_lower": "lower combined score 0.95 vs 0.98"
+                },
+                "confidence": 0.333,
+                "reasons": [
+                  "matcher: amenities 100%",
+                  "matcher: price fit 1.00",
+                  "matcher: rating 5.0",
+                  "fairness: meets 4/4 preferences",
+                  "fairness: good but ignored: rated 5.0 from only 2 review(s)"
+                ],
+                "risks": [
+                  "no risk signals found by the risk agent"
+                ],
+                "missing_agents": [],
+                "explanation_text": "We recommend Bright 1BR Apartment in Willow Glen ($176/night, rated 5.0). With no majority, the chair's rule (half fit, half safety) favoured Bright 1BR Apartment in Willow Glen: better on risk 0.00 vs 0.08; worse on match score 0.96 vs 0.99, nightly price 176.07 vs 104.07, which was outweighed. Cozy 1BR Private Room in Willow Glen ranked lower: lower combined score 0.95 vs 0.98. No risk signals were found for it. Disagreed: fairness, matcher.",
+                "measured_evidence": [
+                  {
+                    "role": "recommended",
+                    "property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+                    "title": "Bright 1BR Apartment in Willow Glen",
+                    "nightly_price": 176.07,
+                    "rating": 5.0,
+                    "review_count": 2,
+                    "match_score": 0.959,
+                    "risk": 0.0,
+                    "risk_severity": "LOW",
+                    "votes": 1
+                  },
+                  {
+                    "role": "rejected_alternative",
+                    "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                    "title": "Cozy 1BR Private Room in Willow Glen",
+                    "nightly_price": 104.07,
+                    "rating": 5.0,
+                    "review_count": 4,
+                    "match_score": 0.9867,
+                    "risk": 0.0833,
+                    "risk_severity": "LOW",
+                    "votes": 1
+                  }
+                ],
+                "status": "AWAITING_APPROVAL",
+                "guest_id": "bca9d240-a0cf-494e-a9cc-15390618ef7c",
+                "properties": {
+                  "10cc4604-28b2-4b1b-8a9f-1d5983e8b700": {
+                    "property_id": "10cc4604-28b2-4b1b-8a9f-1d5983e8b700",
+                    "title": "Modern 2BR Apartment in Downtown",
+                    "city": "San Jose",
+                    "neighborhood": "Downtown",
+                    "property_type": "APARTMENT",
+                    "nightly_price": 165.12,
+                    "rating": 5.0,
+                    "review_count": 1,
+                    "capacity": 4
+                  },
+                  "152aeaec-2bdf-4b41-b3ed-a8f1026b5383": {
+                    "property_id": "152aeaec-2bdf-4b41-b3ed-a8f1026b5383",
+                    "title": "Charming 4BR House in Santana Row",
+                    "city": "San Jose",
+                    "neighborhood": "Santana Row",
+                    "property_type": "HOUSE",
+                    "nightly_price": 246.51,
+                    "rating": 4.5,
+                    "review_count": 2,
+                    "capacity": 10
+                  },
+                  "2b3171dc-fa54-4893-a476-231aecdfd364": {
+                    "property_id": "2b3171dc-fa54-4893-a476-231aecdfd364",
+                    "title": "Charming 4BR House in Santana Row",
+                    "city": "San Jose",
+                    "neighborhood": "Santana Row",
+                    "property_type": "HOUSE",
+                    "nightly_price": 259.89,
+                    "rating": 5.0,
+                    "review_count": 2,
+                    "capacity": 10
+                  },
+                  "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3": {
+                    "property_id": "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3",
+                    "title": "Bright 1BR Private Room in Willow Glen",
+                    "city": "San Jose",
+                    "neighborhood": "Willow Glen",
+                    "property_type": "PRIVATE_ROOM",
+                    "nightly_price": 102.66,
+                    "rating": 4.75,
+                    "review_count": 4,
+                    "capacity": 2
+                  },
+                  "7c2cfbcf-0770-418f-8916-01472875ad5d": {
+                    "property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+                    "title": "Bright 1BR Apartment in Willow Glen",
+                    "city": "San Jose",
+                    "neighborhood": "Willow Glen",
+                    "property_type": "APARTMENT",
+                    "nightly_price": 176.07,
+                    "rating": 5.0,
+                    "review_count": 2,
+                    "capacity": 2
+                  },
+                  "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c": {
+                    "property_id": "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c",
+                    "title": "Cozy 1BR Apartment in Japantown",
+                    "city": "San Jose",
+                    "neighborhood": "Japantown",
+                    "property_type": "APARTMENT",
+                    "nightly_price": 116.03,
+                    "rating": 5.0,
+                    "review_count": 3,
+                    "capacity": 2
+                  },
+                  "c05db774-132a-4e58-aa57-e880de9205ea": {
+                    "property_id": "c05db774-132a-4e58-aa57-e880de9205ea",
+                    "title": "Quiet 1BR Private Room in Rose Garden",
+                    "city": "San Jose",
+                    "neighborhood": "Rose Garden",
+                    "property_type": "PRIVATE_ROOM",
+                    "nightly_price": 79.75,
+                    "rating": 5.0,
+                    "review_count": 2,
+                    "capacity": 2
+                  },
+                  "c7a2b171-b02a-46ee-9458-80635bf88d1d": {
+                    "property_id": "c7a2b171-b02a-46ee-9458-80635bf88d1d",
+                    "title": "Airy 2BR Apartment in Downtown",
+                    "city": "San Jose",
+                    "neighborhood": "Downtown",
+                    "property_type": "APARTMENT",
+                    "nightly_price": 192.2,
+                    "rating": 4.5,
+                    "review_count": 2,
+                    "capacity": 3
+                  },
+                  "c9c67b51-ef13-464b-9ad2-bb72b04ba584": {
+                    "property_id": "c9c67b51-ef13-464b-9ad2-bb72b04ba584",
+                    "title": "Airy 2BR Apartment in Santana Row",
+                    "city": "San Jose",
+                    "neighborhood": "Santana Row",
+                    "property_type": "APARTMENT",
+                    "nightly_price": 178.39,
+                    "rating": 5.0,
+                    "review_count": 3,
+                    "capacity": 3
+                  },
+                  "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9": {
+                    "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+                    "title": "Cozy 1BR Private Room in Willow Glen",
+                    "city": "San Jose",
+                    "neighborhood": "Willow Glen",
+                    "property_type": "PRIVATE_ROOM",
+                    "nightly_price": 104.07,
+                    "rating": 5.0,
+                    "review_count": 4,
+                    "capacity": 2
+                  }
+                },
+                "coach": [],
+                "check_in": "2026-12-20",
+                "check_out": "2026-12-22",
+                "guests": 2
+              },
+              "replay": false,
+              "t_ms": 664.0
+            },
+            {
+              "at": "2026-12-06T06:53:12.908Z",
+              "source": "service",
+              "service": "analytics-worker",
+              "label": "consume ai.results",
+              "status": "OK",
+              "latency_ms": 3.74,
+              "error": null,
+              "details": {
+                "consumer_group": "analytics-worker",
+                "event_id": "78e48676-48d8-4e5d-b5e3-00d671ef6b0b",
+                "result": "STORED",
+                "attempts": 1
+              },
+              "replay": false,
+              "t_ms": 668.0
+            }
+          ],
+          "services": [
+            "ai-chair",
+            "ai-explainer",
+            "ai-fairness",
+            "ai-matcher",
+            "ai-parser",
+            "ai-risk",
+            "ai-service",
+            "analytics-worker",
+            "notification-service",
+            "service:ai-chair",
+            "service:ai-explainer",
+            "service:ai-fairness",
+            "service:ai-matcher",
+            "service:ai-parser",
+            "service:ai-risk",
+            "service:ai-service"
+          ],
+          "duration_ms": 668.0,
+          "span_ms": 668.0,
+          "replayed_steps": 0,
+          "events": 12,
+          "steps": 54,
+          "errors": 0,
+          "ai_task": {
+            "task_id": "ef75e516-bc76-4a11-a920-2e96a392806d",
+            "status": "AWAITING_APPROVAL"
+          }
+        },
+        "mode": "regex/template fallback, not Ollama inference"
+      }
+    }
+  ],
+  "http": [
+    {
+      "path": "/guests/create",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "path": "/hosts/create",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "path": "/auth/login",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/auth/login",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/guests/create",
+      "status": 422,
+      "expected": 409
+    },
+    {
+      "path": "/guests/update",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/guests/get",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/hosts/update",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/hosts/get",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/create",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "path": "/properties/create",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "path": "/properties/create",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "path": "/properties/create",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/availability",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/availability",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/update",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/properties/get",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/bookings/request",
+      "status": 202,
+      "expected": 202
+    },
+    {
+      "path": "/bookings/get",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/bookings/approve",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/bookings/request",
+      "status": 409,
+      "expected": 409
+    },
+    {
+      "path": "/analytics/host/dashboard?host_id=7b0c0758-f85a-4392-96ac-d50a0410aac6",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/bookings/cancel",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/bookings/byGuest",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/bookings/byProperty",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/analytics/guest/dashboard?guest_id=bca9d240-a0cf-494e-a9cc-15390618ef7c",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/analytics/host/dashboard?host_id=7b0c0758-f85a-4392-96ac-d50a0410aac6",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/auth/login",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/auth/login",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/reviews/create",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "path": "/auth/login",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/reviews/respond",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/reviews/get",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/ai/requests",
+      "status": 202,
+      "expected": 202
+    },
+    {
+      "path": "/ai/tasks/ef75e516-bc76-4a11-a920-2e96a392806d",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/ai/tasks/ef75e516-bc76-4a11-a920-2e96a392806d",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/ai/results/ef75e516-bc76-4a11-a920-2e96a392806d",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/analytics/traces/5cb9ddc6-f553-7a25-1f75-0d5eb919aa30",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/ai/tasks/ef75e516-bc76-4a11-a920-2e96a392806d/reject",
+      "status": 200,
+      "expected": 200
+    }
+  ],
+  "test_records": {
+    "guest_id": "bca9d240-a0cf-494e-a9cc-15390618ef7c",
+    "host_id": "7b0c0758-f85a-4392-96ac-d50a0410aac6",
+    "guest_email": "checklist-guest-862504ca@test.dev",
+    "host_email": "checklist-host-862504ca@test.dev",
+    "property_ids": [
+      "323b4cc9-40d5-49dc-930a-18306448390e",
+      "302143a8-53ee-4dfb-95ec-f80fa30eeef8",
+      "4b1a1086-2062-4722-83b2-6fb5f3038ec0",
+      "3a561bc9-9d5d-4cc2-83a5-acad295accc0"
+    ]
+  },
+  "finished_at": "2026-12-06T06:53:13.860257+00:00",
+  "summary": {
+    "passed": 35,
+    "failed": 1
+  }
+}

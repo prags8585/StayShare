@@ -1,0 +1,22 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796513749223,237,POST /auth/login,200,OK,setUp: login 1-1,text,true,,551,301,1,1,http://18.216.244.164/auth/login,234,0,87
+1796513749490,415,POST /properties/search (mongo),200,OK,search load 1-1,text,true,,286,583,1,1,http://18.216.244.164/properties/search,415,0,321
+1796513749907,178,POST /properties/search (mongo),200,OK,search load 1-1,text,true,,8644,565,1,1,http://18.216.244.164/properties/search,174,0,80
+1796513750088,161,POST /properties/search (mongo),200,OK,search load 1-1,text,true,,1362,578,1,1,http://18.216.244.164/properties/search,161,0,74
+1796513750251,199,POST /properties/search (mongo),200,OK,search load 1-1,text,true,,820,577,1,1,http://18.216.244.164/properties/search,199,0,79
+1796513750452,177,POST /properties/search (mongo),200,OK,search load 1-1,text,true,,1329,567,2,2,http://18.216.244.164/properties/search,177,0,81
+1796513750492,188,POST /properties/search (mongo),200,OK,search load 1-2,text,true,,1895,565,2,2,http://18.216.244.164/properties/search,187,0,79
+1796513750631,170,POST /properties/search (mongo),200,OK,search load 1-1,text,true,,286,577,2,2,http://18.216.244.164/properties/search,170,0,82
+1796513750681,167,POST /properties/search (mongo),200,OK,search load 1-2,text,true,,3989,566,2,2,http://18.216.244.164/properties/search,167,0,78
+1796513750802,162,POST /properties/search (mongo),200,OK,search load 1-1,text,true,,810,572,2,2,http://18.216.244.164/properties/search,161,0,77
+1796513750849,182,POST /properties/search (mongo),200,OK,search load 1-2,text,true,,9772,563,2,2,http://18.216.244.164/properties/search,179,0,74
+1796513750965,167,POST /properties/search (mongo),200,OK,search load 1-1,text,true,,6057,573,2,2,http://18.216.244.164/properties/search,166,0,84
+1796513751034,157,POST /properties/search (mongo),200,OK,search load 1-2,text,true,,5171,579,2,2,http://18.216.244.164/properties/search,156,0,74
+1796513751133,165,POST /properties/search (mongo),200,OK,search load 1-1,text,true,,10682,558,2,2,http://18.216.244.164/properties/search,162,0,74
+1796513751193,156,POST /properties/search (mongo),200,OK,search load 1-2,text,true,,286,580,2,2,http://18.216.244.164/properties/search,156,0,74
+1796513751300,164,POST /properties/search (mongo),200,OK,search load 1-1,text,true,,10980,573,2,2,http://18.216.244.164/properties/search,162,0,79
+1796513751351,157,POST /properties/search (mongo),200,OK,search load 1-2,text,true,,10881,581,1,1,http://18.216.244.164/properties/search,156,0,74
+1796513751511,174,POST /properties/search (mongo),200,OK,search load 1-2,text,true,,1877,585,1,1,http://18.216.244.164/properties/search,173,0,81
+1796513751687,170,POST /properties/search (mongo),200,OK,search load 1-2,text,true,,822,574,1,1,http://18.216.244.164/properties/search,170,0,82
+1796513751859,166,POST /properties/search (mongo),200,OK,search load 1-2,text,true,,1892,579,1,1,http://18.216.244.164/properties/search,166,0,75
+1796513752027,170,POST /properties/search (mongo),200,OK,search load 1-2,text,true,,286,578,1,1,http://18.216.244.164/properties/search,170,0,78

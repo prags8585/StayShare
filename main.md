@@ -1207,3 +1207,12 @@ and the files you will create. Then build in small steps, each one a commit I ca
 ```
 
 After each session: `make lint test`, commit, push, and open a small PR (Section 5).
+
+## AWS demo deployment addendum (contract/aws-demo)
+
+The development commands and service contracts above remain unchanged. For a public EC2 demo use the standalone
+`deploy/aws/compose.yaml` via `deploy/aws/dc.sh`, with the generated private production environment. It adds a
+built React/Nginx frontend, preserves all REST/Kafka contracts, disables debug faults, and publishes only the web
+port (optional Kafka UI binds to loopback). AI language fallback remains available if optional Ollama is stopped.
+See `AWS_DEMO_GUIDE.md` for setup, cost/launch gate, verification and evidence requirements. This contract branch
+also adds the browser HTTP UUID fallback and configurable HTTPS/password properties in the existing JMeter plans.

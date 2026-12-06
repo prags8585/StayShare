@@ -21,6 +21,8 @@ frontend/.vite/
 
 # Env
 .env
+deploy/aws/runtime/
+deploy/aws/results/
 
 # Perf / eval outputs that get large
 perf/results/*.jtl

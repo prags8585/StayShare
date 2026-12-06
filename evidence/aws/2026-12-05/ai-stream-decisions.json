@@ -1,0 +1,654 @@
+[
+  {
+    "task_id": "49e02992-0f34-4c5a-8200-05449ec58f19",
+    "decision": {
+      "decision": "REJECTED"
+    },
+    "frames": [
+      {
+        "type": "status",
+        "agent": null,
+        "round": null,
+        "event_id": "status:PARSING:0"
+      },
+      {
+        "type": "plan",
+        "agent": null,
+        "round": null,
+        "event_id": "plan:7c230eef24a80c73f2b03dafde301c89905cd635"
+      },
+      {
+        "type": "status",
+        "agent": "risk",
+        "round": "0",
+        "event_id": "ce5f2bee-0694-4e31-b83b-295be1f94940"
+      },
+      {
+        "type": "opinion",
+        "agent": "risk",
+        "round": "0",
+        "event_id": "b63e8541-eadb-4ee2-9ee7-65109fa58fda"
+      },
+      {
+        "type": "status",
+        "agent": "fairness",
+        "round": "0",
+        "event_id": "8b8c6a47-3d99-45af-a43c-8cfd0ad1e43f"
+      },
+      {
+        "type": "opinion",
+        "agent": "fairness",
+        "round": "0",
+        "event_id": "df4865d6-f4b8-422a-a65e-593c409e4309"
+      },
+      {
+        "type": "opinion",
+        "agent": "matcher",
+        "round": "0",
+        "event_id": "b04b3708-92c6-49f5-9584-6e3991f1f40b"
+      },
+      {
+        "type": "challenge",
+        "agent": "chair",
+        "round": "1",
+        "event_id": "e4a8cade-b02d-4991-b500-04b644c6a73c"
+      },
+      {
+        "type": "response",
+        "agent": "fairness",
+        "round": "2",
+        "event_id": "c16ceb75-520a-445e-ba14-05a4ad9b69d8:r"
+      },
+      {
+        "type": "vote",
+        "agent": "fairness",
+        "round": "2",
+        "event_id": "c16ceb75-520a-445e-ba14-05a4ad9b69d8"
+      },
+      {
+        "type": "response",
+        "agent": "matcher",
+        "round": "2",
+        "event_id": "f0257021-d7f6-4de6-9d53-0917ac011882:r"
+      },
+      {
+        "type": "vote",
+        "agent": "matcher",
+        "round": "2",
+        "event_id": "f0257021-d7f6-4de6-9d53-0917ac011882"
+      },
+      {
+        "type": "response",
+        "agent": "risk",
+        "round": "2",
+        "event_id": "b1b0a4dc-78d9-4b9b-be40-877bb9afc5cb:r"
+      },
+      {
+        "type": "vote",
+        "agent": "risk",
+        "round": "2",
+        "event_id": "b1b0a4dc-78d9-4b9b-be40-877bb9afc5cb"
+      },
+      {
+        "type": "verdict",
+        "agent": "chair",
+        "round": "verdict",
+        "event_id": "5416384f-b690-40af-8b99-2390af5fbcab"
+      },
+      {
+        "type": "status",
+        "agent": null,
+        "round": null,
+        "event_id": "status:EXPLAINING:15"
+      },
+      {
+        "type": "plan",
+        "agent": null,
+        "round": null,
+        "event_id": "plan:3208d9fd5a88216fc6bb2d2aadc5b286bf56d971"
+      },
+      {
+        "type": "status",
+        "agent": "matcher",
+        "round": "0",
+        "event_id": "990028bb-b979-4534-8018-a69a94d1678e"
+      },
+      {
+        "type": "result",
+        "agent": "chair",
+        "round": null,
+        "event_id": "78f91642-6c2a-416a-b409-e4b9f501b008"
+      }
+    ],
+    "result": {
+      "task_id": "49e02992-0f34-4c5a-8200-05449ec58f19",
+      "outcome": "RESOLVED_BY_RULE",
+      "recommended_property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+      "top10": [
+        "7c2cfbcf-0770-418f-8916-01472875ad5d",
+        "c9c67b51-ef13-464b-9ad2-bb72b04ba584",
+        "c05db774-132a-4e58-aa57-e880de9205ea",
+        "10cc4604-28b2-4b1b-8a9f-1d5983e8b700",
+        "2b3171dc-fa54-4893-a476-231aecdfd364",
+        "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c",
+        "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+        "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3",
+        "c7a2b171-b02a-46ee-9458-80635bf88d1d",
+        "152aeaec-2bdf-4b41-b3ed-a8f1026b5383"
+      ],
+      "vote_tally": {
+        "c05db774-132a-4e58-aa57-e880de9205ea": 1,
+        "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9": 1,
+        "7c2cfbcf-0770-418f-8916-01472875ad5d": 1
+      },
+      "decision_rule": "no majority (votes split 1-1-1): dropped 0 HIGH-risk candidate(s), then highest 0.5 x match + 0.5 x (1 - risk); tie -> lower price",
+      "dissent": [
+        {
+          "agent": "fairness",
+          "preferred_property_id": "c05db774-132a-4e58-aa57-e880de9205ea",
+          "vote": "KEEP",
+          "reason": "meets every preference and is not chosen for popularity (rated 5.0 from 2 reviews)"
+        },
+        {
+          "agent": "matcher",
+          "preferred_property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+          "vote": "KEEP",
+          "reason": "best fit: score 0.99, meets every preference"
+        }
+      ],
+      "rejected_alternative": {
+        "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+        "why_lower": "lower combined score 0.95 vs 0.98"
+      },
+      "confidence": 0.333,
+      "reasons": [
+        "matcher: amenities 100%",
+        "matcher: price fit 1.00",
+        "matcher: rating 5.0",
+        "fairness: meets 4/4 preferences",
+        "fairness: good but ignored: rated 5.0 from only 2 review(s)"
+      ],
+      "risks": [
+        "no risk signals found by the risk agent"
+      ],
+      "missing_agents": [
+        "explainer"
+      ],
+      "explanation_text": "We recommend Bright 1BR Apartment in Willow Glen ($176/night, rated 5.0). With no majority, the chair's rule (half fit, half safety) favoured Bright 1BR Apartment in Willow Glen: better on risk 0.00 vs 0.08; worse on match score 0.96 vs 0.99, nightly price 176.07 vs 104.07, which was outweighed. Cozy 1BR Private Room in Willow Glen ranked lower: lower combined score 0.95 vs 0.98. No risk signals were found for it. Disagreed: fairness, matcher. (The explainer timed out; the chair wrote this from the measured facts.)",
+      "measured_evidence": [
+        {
+          "role": "recommended",
+          "property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+          "title": "Bright 1BR Apartment in Willow Glen",
+          "nightly_price": 176.07,
+          "rating": 5.0,
+          "review_count": 2,
+          "match_score": 0.959,
+          "risk": 0.0,
+          "risk_severity": "LOW",
+          "votes": 1
+        },
+        {
+          "role": "rejected_alternative",
+          "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+          "title": "Cozy 1BR Private Room in Willow Glen",
+          "nightly_price": 104.07,
+          "rating": 5.0,
+          "review_count": 4,
+          "match_score": 0.9867,
+          "risk": 0.0833,
+          "risk_severity": "LOW",
+          "votes": 1
+        }
+      ],
+      "status": "AWAITING_APPROVAL",
+      "guest_id": "10714d51-36c5-4dac-b4d7-e28e271e3ee2",
+      "properties": {
+        "10cc4604-28b2-4b1b-8a9f-1d5983e8b700": {
+          "property_id": "10cc4604-28b2-4b1b-8a9f-1d5983e8b700",
+          "title": "Modern 2BR Apartment in Downtown",
+          "city": "San Jose",
+          "neighborhood": "Downtown",
+          "property_type": "APARTMENT",
+          "nightly_price": 165.12,
+          "rating": 5.0,
+          "review_count": 1,
+          "capacity": 4
+        },
+        "152aeaec-2bdf-4b41-b3ed-a8f1026b5383": {
+          "property_id": "152aeaec-2bdf-4b41-b3ed-a8f1026b5383",
+          "title": "Charming 4BR House in Santana Row",
+          "city": "San Jose",
+          "neighborhood": "Santana Row",
+          "property_type": "HOUSE",
+          "nightly_price": 246.51,
+          "rating": 4.5,
+          "review_count": 2,
+          "capacity": 10
+        },
+        "2b3171dc-fa54-4893-a476-231aecdfd364": {
+          "property_id": "2b3171dc-fa54-4893-a476-231aecdfd364",
+          "title": "Charming 4BR House in Santana Row",
+          "city": "San Jose",
+          "neighborhood": "Santana Row",
+          "property_type": "HOUSE",
+          "nightly_price": 259.89,
+          "rating": 5.0,
+          "review_count": 2,
+          "capacity": 10
+        },
+        "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3": {
+          "property_id": "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3",
+          "title": "Bright 1BR Private Room in Willow Glen",
+          "city": "San Jose",
+          "neighborhood": "Willow Glen",
+          "property_type": "PRIVATE_ROOM",
+          "nightly_price": 102.66,
+          "rating": 4.75,
+          "review_count": 4,
+          "capacity": 2
+        },
+        "7c2cfbcf-0770-418f-8916-01472875ad5d": {
+          "property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+          "title": "Bright 1BR Apartment in Willow Glen",
+          "city": "San Jose",
+          "neighborhood": "Willow Glen",
+          "property_type": "APARTMENT",
+          "nightly_price": 176.07,
+          "rating": 5.0,
+          "review_count": 2,
+          "capacity": 2
+        },
+        "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c": {
+          "property_id": "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c",
+          "title": "Cozy 1BR Apartment in Japantown",
+          "city": "San Jose",
+          "neighborhood": "Japantown",
+          "property_type": "APARTMENT",
+          "nightly_price": 116.03,
+          "rating": 5.0,
+          "review_count": 3,
+          "capacity": 2
+        },
+        "c05db774-132a-4e58-aa57-e880de9205ea": {
+          "property_id": "c05db774-132a-4e58-aa57-e880de9205ea",
+          "title": "Quiet 1BR Private Room in Rose Garden",
+          "city": "San Jose",
+          "neighborhood": "Rose Garden",
+          "property_type": "PRIVATE_ROOM",
+          "nightly_price": 79.75,
+          "rating": 5.0,
+          "review_count": 2,
+          "capacity": 2
+        },
+        "c7a2b171-b02a-46ee-9458-80635bf88d1d": {
+          "property_id": "c7a2b171-b02a-46ee-9458-80635bf88d1d",
+          "title": "Airy 2BR Apartment in Downtown",
+          "city": "San Jose",
+          "neighborhood": "Downtown",
+          "property_type": "APARTMENT",
+          "nightly_price": 192.2,
+          "rating": 4.5,
+          "review_count": 2,
+          "capacity": 3
+        },
+        "c9c67b51-ef13-464b-9ad2-bb72b04ba584": {
+          "property_id": "c9c67b51-ef13-464b-9ad2-bb72b04ba584",
+          "title": "Airy 2BR Apartment in Santana Row",
+          "city": "San Jose",
+          "neighborhood": "Santana Row",
+          "property_type": "APARTMENT",
+          "nightly_price": 178.39,
+          "rating": 5.0,
+          "review_count": 3,
+          "capacity": 3
+        },
+        "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9": {
+          "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+          "title": "Cozy 1BR Private Room in Willow Glen",
+          "city": "San Jose",
+          "neighborhood": "Willow Glen",
+          "property_type": "PRIVATE_ROOM",
+          "nightly_price": 104.07,
+          "rating": 5.0,
+          "review_count": 4,
+          "capacity": 2
+        }
+      },
+      "coach": [],
+      "check_in": "2026-12-19",
+      "check_out": "2026-12-21",
+      "guests": 2,
+      "approval": null,
+      "trace_id": "5f69e1b3-e71d-5de7-f53e-86aae036f4cb"
+    },
+    "parser_method": "regex",
+    "ok": true
+  },
+  {
+    "task_id": "159675d7-2191-41e8-b9d0-7ecc6f86a14f",
+    "decision": {
+      "decision": "EDITED"
+    },
+    "frames": [
+      {
+        "type": "status",
+        "agent": null,
+        "round": null,
+        "event_id": "status:PARSING:0"
+      },
+      {
+        "type": "plan",
+        "agent": null,
+        "round": null,
+        "event_id": "plan:d3b90f8ffcacf9186d2ce1889cce4ed816c32ae7"
+      },
+      {
+        "type": "status",
+        "agent": "risk",
+        "round": "0",
+        "event_id": "a9fc389e-3c5b-4829-888d-14afd53049bc"
+      },
+      {
+        "type": "opinion",
+        "agent": "risk",
+        "round": "0",
+        "event_id": "e54d2115-540a-4531-b121-18ac2bf9b0db"
+      },
+      {
+        "type": "status",
+        "agent": "matcher",
+        "round": "0",
+        "event_id": "0f56058c-586e-44f1-8425-2a557c8c653f"
+      },
+      {
+        "type": "opinion",
+        "agent": "matcher",
+        "round": "0",
+        "event_id": "f867069a-b29f-4f7c-aa2f-e5515e7d3225"
+      },
+      {
+        "type": "status",
+        "agent": "fairness",
+        "round": "0",
+        "event_id": "f6aec5d5-9925-4daf-8e15-4cb51b71ea14"
+      },
+      {
+        "type": "opinion",
+        "agent": "fairness",
+        "round": "0",
+        "event_id": "a134703b-8e08-4766-9b6b-f2144ef083e7"
+      },
+      {
+        "type": "challenge",
+        "agent": "chair",
+        "round": "1",
+        "event_id": "d0137665-ff8b-4b17-a626-c1a96a834e4f"
+      },
+      {
+        "type": "response",
+        "agent": "fairness",
+        "round": "2",
+        "event_id": "121b3556-7b08-4b32-9afe-ad5d7f017238:r"
+      },
+      {
+        "type": "vote",
+        "agent": "fairness",
+        "round": "2",
+        "event_id": "121b3556-7b08-4b32-9afe-ad5d7f017238"
+      },
+      {
+        "type": "response",
+        "agent": "risk",
+        "round": "2",
+        "event_id": "dd80a498-3989-4732-bdf1-0830aff8d496:r"
+      },
+      {
+        "type": "vote",
+        "agent": "risk",
+        "round": "2",
+        "event_id": "dd80a498-3989-4732-bdf1-0830aff8d496"
+      },
+      {
+        "type": "response",
+        "agent": "matcher",
+        "round": "2",
+        "event_id": "5073e444-3b08-4291-860e-c2bdf9ec4e2c:r"
+      },
+      {
+        "type": "vote",
+        "agent": "matcher",
+        "round": "2",
+        "event_id": "5073e444-3b08-4291-860e-c2bdf9ec4e2c"
+      },
+      {
+        "type": "verdict",
+        "agent": "chair",
+        "round": "verdict",
+        "event_id": "55224f33-2a0f-4fcd-bb24-06889b4c6efe"
+      },
+      {
+        "type": "status",
+        "agent": null,
+        "round": null,
+        "event_id": "status:EXPLAINING:16"
+      },
+      {
+        "type": "plan",
+        "agent": null,
+        "round": null,
+        "event_id": "plan:3208d9fd5a88216fc6bb2d2aadc5b286bf56d971"
+      },
+      {
+        "type": "result",
+        "agent": "chair",
+        "round": null,
+        "event_id": "3088a498-cbb3-496b-a03c-5d765c237196"
+      }
+    ],
+    "result": {
+      "task_id": "159675d7-2191-41e8-b9d0-7ecc6f86a14f",
+      "outcome": "RESOLVED_BY_RULE",
+      "recommended_property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+      "top10": [
+        "7c2cfbcf-0770-418f-8916-01472875ad5d",
+        "c9c67b51-ef13-464b-9ad2-bb72b04ba584",
+        "c05db774-132a-4e58-aa57-e880de9205ea",
+        "10cc4604-28b2-4b1b-8a9f-1d5983e8b700",
+        "2b3171dc-fa54-4893-a476-231aecdfd364",
+        "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c",
+        "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+        "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3",
+        "c7a2b171-b02a-46ee-9458-80635bf88d1d",
+        "152aeaec-2bdf-4b41-b3ed-a8f1026b5383"
+      ],
+      "vote_tally": {
+        "c05db774-132a-4e58-aa57-e880de9205ea": 1,
+        "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9": 1,
+        "7c2cfbcf-0770-418f-8916-01472875ad5d": 1
+      },
+      "decision_rule": "no majority (votes split 1-1-1): dropped 0 HIGH-risk candidate(s), then highest 0.5 x match + 0.5 x (1 - risk); tie -> lower price",
+      "dissent": [
+        {
+          "agent": "fairness",
+          "preferred_property_id": "c05db774-132a-4e58-aa57-e880de9205ea",
+          "vote": "KEEP",
+          "reason": "meets every preference and is not chosen for popularity (rated 5.0 from 2 reviews)"
+        },
+        {
+          "agent": "matcher",
+          "preferred_property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+          "vote": "KEEP",
+          "reason": "best fit: score 0.99, meets every preference"
+        }
+      ],
+      "rejected_alternative": {
+        "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+        "why_lower": "lower combined score 0.95 vs 0.98"
+      },
+      "confidence": 0.333,
+      "reasons": [
+        "matcher: amenities 100%",
+        "matcher: price fit 1.00",
+        "matcher: rating 5.0",
+        "fairness: meets 4/4 preferences",
+        "fairness: good but ignored: rated 5.0 from only 2 review(s)"
+      ],
+      "risks": [
+        "no risk signals found by the risk agent"
+      ],
+      "missing_agents": [
+        "explainer"
+      ],
+      "explanation_text": "We recommend Bright 1BR Apartment in Willow Glen ($176/night, rated 5.0). With no majority, the chair's rule (half fit, half safety) favoured Bright 1BR Apartment in Willow Glen: better on risk 0.00 vs 0.08; worse on match score 0.96 vs 0.99, nightly price 176.07 vs 104.07, which was outweighed. Cozy 1BR Private Room in Willow Glen ranked lower: lower combined score 0.95 vs 0.98. No risk signals were found for it. Disagreed: fairness, matcher. (The explainer timed out; the chair wrote this from the measured facts.)",
+      "measured_evidence": [
+        {
+          "role": "recommended",
+          "property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+          "title": "Bright 1BR Apartment in Willow Glen",
+          "nightly_price": 176.07,
+          "rating": 5.0,
+          "review_count": 2,
+          "match_score": 0.959,
+          "risk": 0.0,
+          "risk_severity": "LOW",
+          "votes": 1
+        },
+        {
+          "role": "rejected_alternative",
+          "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+          "title": "Cozy 1BR Private Room in Willow Glen",
+          "nightly_price": 104.07,
+          "rating": 5.0,
+          "review_count": 4,
+          "match_score": 0.9867,
+          "risk": 0.0833,
+          "risk_severity": "LOW",
+          "votes": 1
+        }
+      ],
+      "status": "AWAITING_APPROVAL",
+      "guest_id": "10714d51-36c5-4dac-b4d7-e28e271e3ee2",
+      "properties": {
+        "10cc4604-28b2-4b1b-8a9f-1d5983e8b700": {
+          "property_id": "10cc4604-28b2-4b1b-8a9f-1d5983e8b700",
+          "title": "Modern 2BR Apartment in Downtown",
+          "city": "San Jose",
+          "neighborhood": "Downtown",
+          "property_type": "APARTMENT",
+          "nightly_price": 165.12,
+          "rating": 5.0,
+          "review_count": 1,
+          "capacity": 4
+        },
+        "152aeaec-2bdf-4b41-b3ed-a8f1026b5383": {
+          "property_id": "152aeaec-2bdf-4b41-b3ed-a8f1026b5383",
+          "title": "Charming 4BR House in Santana Row",
+          "city": "San Jose",
+          "neighborhood": "Santana Row",
+          "property_type": "HOUSE",
+          "nightly_price": 246.51,
+          "rating": 4.5,
+          "review_count": 2,
+          "capacity": 10
+        },
+        "2b3171dc-fa54-4893-a476-231aecdfd364": {
+          "property_id": "2b3171dc-fa54-4893-a476-231aecdfd364",
+          "title": "Charming 4BR House in Santana Row",
+          "city": "San Jose",
+          "neighborhood": "Santana Row",
+          "property_type": "HOUSE",
+          "nightly_price": 259.89,
+          "rating": 5.0,
+          "review_count": 2,
+          "capacity": 10
+        },
+        "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3": {
+          "property_id": "3c1fdff0-331d-48bb-bcb3-636d7fbe6bb3",
+          "title": "Bright 1BR Private Room in Willow Glen",
+          "city": "San Jose",
+          "neighborhood": "Willow Glen",
+          "property_type": "PRIVATE_ROOM",
+          "nightly_price": 102.66,
+          "rating": 4.75,
+          "review_count": 4,
+          "capacity": 2
+        },
+        "7c2cfbcf-0770-418f-8916-01472875ad5d": {
+          "property_id": "7c2cfbcf-0770-418f-8916-01472875ad5d",
+          "title": "Bright 1BR Apartment in Willow Glen",
+          "city": "San Jose",
+          "neighborhood": "Willow Glen",
+          "property_type": "APARTMENT",
+          "nightly_price": 176.07,
+          "rating": 5.0,
+          "review_count": 2,
+          "capacity": 2
+        },
+        "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c": {
+          "property_id": "a7cd13cb-abda-46b2-a0d2-b5285b6d6b7c",
+          "title": "Cozy 1BR Apartment in Japantown",
+          "city": "San Jose",
+          "neighborhood": "Japantown",
+          "property_type": "APARTMENT",
+          "nightly_price": 116.03,
+          "rating": 5.0,
+          "review_count": 3,
+          "capacity": 2
+        },
+        "c05db774-132a-4e58-aa57-e880de9205ea": {
+          "property_id": "c05db774-132a-4e58-aa57-e880de9205ea",
+          "title": "Quiet 1BR Private Room in Rose Garden",
+          "city": "San Jose",
+          "neighborhood": "Rose Garden",
+          "property_type": "PRIVATE_ROOM",
+          "nightly_price": 79.75,
+          "rating": 5.0,
+          "review_count": 2,
+          "capacity": 2
+        },
+        "c7a2b171-b02a-46ee-9458-80635bf88d1d": {
+          "property_id": "c7a2b171-b02a-46ee-9458-80635bf88d1d",
+          "title": "Airy 2BR Apartment in Downtown",
+          "city": "San Jose",
+          "neighborhood": "Downtown",
+          "property_type": "APARTMENT",
+          "nightly_price": 192.2,
+          "rating": 4.5,
+          "review_count": 2,
+          "capacity": 3
+        },
+        "c9c67b51-ef13-464b-9ad2-bb72b04ba584": {
+          "property_id": "c9c67b51-ef13-464b-9ad2-bb72b04ba584",
+          "title": "Airy 2BR Apartment in Santana Row",
+          "city": "San Jose",
+          "neighborhood": "Santana Row",
+          "property_type": "APARTMENT",
+          "nightly_price": 178.39,
+          "rating": 5.0,
+          "review_count": 3,
+          "capacity": 3
+        },
+        "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9": {
+          "property_id": "e1bbb8cd-7e3a-4f07-a9fd-28e6e271fff9",
+          "title": "Cozy 1BR Private Room in Willow Glen",
+          "city": "San Jose",
+          "neighborhood": "Willow Glen",
+          "property_type": "PRIVATE_ROOM",
+          "nightly_price": 104.07,
+          "rating": 5.0,
+          "review_count": 4,
+          "capacity": 2
+        }
+      },
+      "coach": [],
+      "check_in": "2026-12-19",
+      "check_out": "2026-12-21",
+      "guests": 2,
+      "approval": null,
+      "trace_id": "f312ca42-a9ce-4ce5-40e5-23689dcf5e40"
+    },
+    "parser_method": "regex",
+    "ok": true
+  }
+]

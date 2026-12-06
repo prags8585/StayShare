@@ -12,7 +12,7 @@ export default function LoginPage() {
   const from = (useLocation().state as { from?: string } | null)?.from;
   const [role, setRole] = useState<Role>("guest");
   const [email, setEmail] = useState("guest1@stayshare.dev");
-  const [password, setPassword] = useState("password123");
+  const [password, setPassword] = useState(import.meta.env.DEV ? "password123" : "");
   const [error, setError] = useState<unknown>(null);
   const [busy, setBusy] = useState(false);
 
@@ -58,7 +58,7 @@ export default function LoginPage() {
           <ErrorBanner error={error} />
           <Button type="submit" loading={busy} className="w-full">Log in</Button>
           <p className="text-center text-xs text-slate-500">
-            Seed accounts: guest1..guest150 / host1..host60 @stayshare.dev, password <code>password123</code>.{" "}
+            {import.meta.env.DEV && <>Seed accounts: guest1..guest150 / host1..host60 @stayshare.dev, password <code>password123</code>. </>}
             <Link to="/signup" className="text-brand-600 hover:underline">Sign up</Link>
           </p>
         </form>

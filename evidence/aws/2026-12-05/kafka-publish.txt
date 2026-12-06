@@ -1,0 +1,3 @@
+ Container stayshare-aws-analytics-service-run-a18ba0f953e8 Creating 
+ Container stayshare-aws-analytics-service-run-a18ba0f953e8 Created 
+{"topic": "property.viewed", "partition": 0, "offset": 0, "event_id": "24bf5f4a-cc6e-4748-8b5c-11ebd165ea3b", "trace_id": "4a24b081-beb9-4a90-8a72-caf82a3c9ace"}

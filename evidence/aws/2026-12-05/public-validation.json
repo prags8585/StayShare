@@ -1,0 +1,256 @@
+{
+  "url": "http://18.216.244.164",
+  "verified_at": "2026-12-05T23:34:46.521320+00:00",
+  "checks": [
+    {
+      "path": "/health",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": null
+    },
+    {
+      "path": "/properties/search",
+      "status": 401,
+      "expected": 401,
+      "ok": true,
+      "trace_id": "def2d6dd-f4bd-7626-b4d3-1e604950b7cb"
+    },
+    {
+      "path": "/hosts/create",
+      "status": 201,
+      "expected": 201,
+      "ok": true,
+      "trace_id": "be8bbce4-87e8-8800-c4f8-1a039caf3742"
+    },
+    {
+      "path": "/auth/login",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "29fc25ac-a56f-4cb8-65f6-1b82d24e3fa2"
+    },
+    {
+      "path": "/guests/create",
+      "status": 201,
+      "expected": 201,
+      "ok": true,
+      "trace_id": "c2e862b5-6742-8633-8853-28f36386ec50"
+    },
+    {
+      "path": "/auth/login",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "9e2035c9-3910-f78a-f872-85cb1efb7399"
+    },
+    {
+      "path": "/properties/create",
+      "status": 201,
+      "expected": 201,
+      "ok": true,
+      "trace_id": "db0addb4-2541-1b5a-433a-0323e5d2cd4c"
+    },
+    {
+      "path": "/properties/get",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "e45f789a-3b59-4988-886b-b3d75f642040"
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "45e03b12-9ce5-b088-5ff2-6eb7277ca198"
+    },
+    {
+      "path": "/properties/search",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "33e54e96-db9b-b2b4-c771-1820ad8bd8af"
+    },
+    {
+      "path": "/bookings/request",
+      "status": 202,
+      "expected": 202,
+      "ok": true,
+      "trace_id": "ab8469b9-5e4f-2a3e-b07b-cdbcfcfe1719"
+    },
+    {
+      "path": "/bookings/get",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "ef933819-a8cc-6e37-dda4-fa3a6258914d"
+    },
+    {
+      "check": "Kafka booking.pending -> WebSocket",
+      "ok": true
+    },
+    {
+      "path": "/bookings/approve",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "37990846-3f0f-dc15-fee7-59cf91f03e77"
+    },
+    {
+      "path": "/bookings/request",
+      "status": 409,
+      "expected": 409,
+      "ok": true,
+      "trace_id": "db9ac1f3-ddf0-24bc-a99f-2a2187c27751"
+    },
+    {
+      "path": "/bookings/cancel",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "24f642b0-26f8-6d65-04a6-c5f66c97d117"
+    },
+    {
+      "path": "/bookings/request",
+      "status": 202,
+      "expected": 202,
+      "ok": true,
+      "trace_id": "cd5b7690-cd5a-9315-f738-39bf3c40c96d"
+    },
+    {
+      "path": "/bookings/get",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "fb2db0ba-0093-8a0a-c8e8-12ed70adeed4"
+    },
+    {
+      "path": "/bookings/decline",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "fadbadf1-6091-2940-3c37-cfba3b4f116a"
+    },
+    {
+      "path": "/bookings/get",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "9cf93234-1ff1-50d0-5045-8ad8e748e283"
+    },
+    {
+      "check": "5 concurrent booking requests, one winner",
+      "ok": true
+    },
+    {
+      "path": "/bookings/cancel",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "dcba5801-72c7-8f36-0bc4-35df3bcd8e8c"
+    },
+    {
+      "path": "/threads/open",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "a5c5d6fc-a811-ff81-45c7-6eb60e05ae28"
+    },
+    {
+      "path": "/messages/send",
+      "status": 201,
+      "expected": 201,
+      "ok": true,
+      "trace_id": "078c8a46-5239-266e-6e66-f4dbffb042d3"
+    },
+    {
+      "path": "/messages/list",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "cf19b0f7-d80c-2df4-9338-6bb1b08e574e"
+    },
+    {
+      "path": "/reviews/byProperty",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "5509a4cc-005e-14bd-f337-7483da9e87c3"
+    },
+    {
+      "path": "/analytics/platform",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "b1455853-aa1b-e2e6-d84d-ea529b21a93b"
+    },
+    {
+      "path": "/analytics/host/dashboard?host_id=8d07381c-a235-416b-990c-bdd2c210a166",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "d838273b-1148-beff-b6d5-3b5b453ff9b9"
+    },
+    {
+      "path": "/analytics/guest/dashboard?guest_id=8f45e61c-1867-4369-840f-1b011d5431af",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "0467d143-0194-93e3-7db7-7d8fb27ea479"
+    },
+    {
+      "path": "/ai/requests",
+      "status": 202,
+      "expected": 202,
+      "ok": true,
+      "trace_id": "923a739f-5198-136c-b7a8-69f9c06a8442"
+    },
+    {
+      "path": "/ai/tasks/799442db-907a-4e47-86dd-23eb08679cc9",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "0c80c753-4484-82c7-7687-ac65d5bde556"
+    },
+    {
+      "path": "/ai/tasks/799442db-907a-4e47-86dd-23eb08679cc9",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "59bc1824-819e-4380-3815-807ecab1e813"
+    },
+    {
+      "path": "/ai/results/799442db-907a-4e47-86dd-23eb08679cc9",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "871e15c3-27d5-6576-822e-c5bcb627c6ad"
+    },
+    {
+      "path": "/ai/tasks/799442db-907a-4e47-86dd-23eb08679cc9/approve",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "trace_id": "23b82215-95e4-c311-e904-1b15f155a71c"
+    },
+    {
+      "check": "AI parser source",
+      "method": "regex",
+      "ok": true
+    },
+    {
+      "path": "/properties/create",
+      "status": 201,
+      "expected": 201,
+      "ok": true,
+      "trace_id": "5384f4dc-d16e-9ebe-279b-a093fc3cdcaf"
+    }
+  ],
+  "jmeter_property_id": "4ef6e678-3840-420a-8667-22ecaaede5d1",
+  "limits": [
+    "Review listing checked; review creation requires a completed seeded stay",
+    "Browser rendering and user interactions require separate browser inspection",
+    "Container health, seeds and Kafka lag require host-side checks"
+  ]
+}

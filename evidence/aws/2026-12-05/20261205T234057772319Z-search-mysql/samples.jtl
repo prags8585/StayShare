@@ -1,0 +1,22 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796514058570,251,POST /auth/login,200,OK,setUp: login 1-1,text,true,,551,301,1,1,http://18.216.244.164/auth/login,244,0,85
+1796514058866,447,POST /properties/search (mysql),200,OK,search load 1-1,text,true,,288,583,1,1,http://18.216.244.164/properties/search,447,0,336
+1796514059315,173,POST /properties/search (mysql),200,OK,search load 1-1,text,true,,8646,565,1,1,http://18.216.244.164/properties/search,171,0,78
+1796514059492,181,POST /properties/search (mysql),200,OK,search load 1-1,text,true,,1364,578,1,1,http://18.216.244.164/properties/search,181,0,82
+1796514059675,183,POST /properties/search (mysql),200,OK,search load 1-1,text,true,,822,577,1,1,http://18.216.244.164/properties/search,182,0,78
+1796514059861,183,POST /properties/search (mysql),200,OK,search load 1-1,text,true,,1331,567,2,2,http://18.216.244.164/properties/search,183,0,79
+1796514059873,185,POST /properties/search (mysql),200,OK,search load 1-2,text,true,,1897,565,2,2,http://18.216.244.164/properties/search,184,0,73
+1796514060047,181,POST /properties/search (mysql),200,OK,search load 1-1,text,true,,288,577,2,2,http://18.216.244.164/properties/search,181,0,79
+1796514060059,172,POST /properties/search (mysql),200,OK,search load 1-2,text,true,,3991,566,2,2,http://18.216.244.164/properties/search,171,0,71
+1796514060229,162,POST /properties/search (mysql),200,OK,search load 1-1,text,true,,812,572,2,2,http://18.216.244.164/properties/search,162,0,77
+1796514060232,168,POST /properties/search (mysql),200,OK,search load 1-2,text,true,,9774,563,2,2,http://18.216.244.164/properties/search,168,0,75
+1796514060394,173,POST /properties/search (mysql),200,OK,search load 1-1,text,true,,6059,573,2,2,http://18.216.244.164/properties/search,171,0,74
+1796514060402,168,POST /properties/search (mysql),200,OK,search load 1-2,text,true,,5173,579,2,2,http://18.216.244.164/properties/search,168,0,74
+1796514060568,167,POST /properties/search (mysql),200,OK,search load 1-1,text,true,,10684,558,2,2,http://18.216.244.164/properties/search,166,0,73
+1796514060572,167,POST /properties/search (mysql),200,OK,search load 1-2,text,true,,288,580,2,2,http://18.216.244.164/properties/search,167,0,78
+1796514060737,176,POST /properties/search (mysql),200,OK,search load 1-1,text,true,,10982,573,2,2,http://18.216.244.164/properties/search,176,0,74
+1796514060740,178,POST /properties/search (mysql),200,OK,search load 1-2,text,true,,10883,581,1,1,http://18.216.244.164/properties/search,177,0,75
+1796514060919,158,POST /properties/search (mysql),200,OK,search load 1-2,text,true,,1879,585,1,1,http://18.216.244.164/properties/search,158,0,76
+1796514061078,165,POST /properties/search (mysql),200,OK,search load 1-2,text,true,,824,574,1,1,http://18.216.244.164/properties/search,165,0,75
+1796514061243,167,POST /properties/search (mysql),200,OK,search load 1-2,text,true,,1894,579,1,1,http://18.216.244.164/properties/search,167,0,80
+1796514061410,202,POST /properties/search (mysql),200,OK,search load 1-2,text,true,,288,578,1,1,http://18.216.244.164/properties/search,202,0,76

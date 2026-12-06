@@ -1,0 +1,18 @@
+[
+  {
+    "label": "POST /auth/login",
+    "requests": 1,
+    "avg_ms": 237.0,
+    "p95_ms": 237.0,
+    "throughput_rps": 4.219,
+    "error_rate": 0.0
+  },
+  {
+    "label": "POST /properties/search (mongo)",
+    "requests": 20,
+    "avg_ms": 182.25,
+    "p95_ms": 199.0,
+    "throughput_rps": 7.388,
+    "error_rate": 0.0
+  }
+]

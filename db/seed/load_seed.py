@@ -122,7 +122,8 @@ def main():
     db.property_search.delete_many({})
     db.property_search.insert_many([
         dict(property_id=p["property_id"], host_id=p["host_id"], title=p["title"], city=p["city"],
-             neighborhood=p["neighborhood"],latitude=p["latitude"],longitude=p["longitude"], property_type=p["property_type"], capacity=p["capacity"],
+             neighborhood=p["neighborhood"], latitude=p["latitude"], longitude=p["longitude"],
+             property_type=p["property_type"], capacity=p["capacity"],
              bedrooms=p["bedrooms"], nightly_price=p["nightly_price"], cleaning_fee=p["cleaning_fee"],
              amenities=p["amenities"], rating=p["rating"], review_count=p["review_count"], status=p["status"],
              location={"type": "Point", "coordinates": [p["longitude"], p["latitude"]]}, version=1,
