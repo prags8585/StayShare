@@ -1,0 +1,16 @@
+{
+  "url": "http://16.59.47.61",
+  "summary": {
+    "passed": 36,
+    "failed": 0
+  },
+  "six_agent_services_in_trace": true,
+  "all_containers_healthy": true,
+  "sha256": {
+    "results.json": "394e19c6bb618c41629d19a5c532b0917144595f66a7889aeb7341ac844b99ef",
+    "initial-results.json": "fe0c5aabcfa3fb240250c252b1f5be6ab9ccc5686173b5af73cf0ab58590f232",
+    "host/checklist-inspection.txt": "de7365f8ff9fdb83d97672b8dd2309aa3c796f6ae5e3e12288f21735f3c8b343",
+    "host/checklist-topics.txt": "84d6a073b62ace98d5f528a33843d49c7bea4e29a61c340f0b08dd192164d396",
+    "host/checklist-agent-logs.txt": "90687841f951c39d822752aa67a3b5a79d1f01269c261e938ab25b75f755d1df"
+  }
+}

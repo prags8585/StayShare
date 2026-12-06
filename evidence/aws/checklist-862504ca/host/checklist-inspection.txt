@@ -1,0 +1,496 @@
+NAME                                   IMAGE                                COMMAND                  SERVICE                CREATED       STATUS                        PORTS
+stayshare-aws-ai-chair-1               stayshare-aws-ai-chair               "python -m app.agent…"   ai-chair               7 hours ago   Up About a minute (healthy)   8008/tcp
+stayshare-aws-ai-explainer-1           stayshare-aws-ai-explainer           "python -m app.agent…"   ai-explainer           7 hours ago   Up About a minute (healthy)   8008/tcp
+stayshare-aws-ai-fairness-1            stayshare-aws-ai-fairness            "python -m app.agent…"   ai-fairness            7 hours ago   Up About a minute (healthy)   8008/tcp
+stayshare-aws-ai-matcher-1             stayshare-aws-ai-matcher             "python -m app.agent…"   ai-matcher             7 hours ago   Up About a minute (healthy)   8008/tcp
+stayshare-aws-ai-parser-1              stayshare-aws-ai-parser              "python -m app.agent…"   ai-parser              7 hours ago   Up About a minute (healthy)   8008/tcp
+stayshare-aws-ai-risk-1                stayshare-aws-ai-risk                "python -m app.agent…"   ai-risk                7 hours ago   Up About a minute (healthy)   8008/tcp
+stayshare-aws-ai-service-1             stayshare-aws-ai-service             "sh -c 'uvicorn app.…"   ai-service             7 hours ago   Up About a minute (healthy)   8008/tcp
+stayshare-aws-analytics-service-1      stayshare-aws-analytics-service      "sh -c 'uvicorn app.…"   analytics-service      7 hours ago   Up About a minute (healthy)   8007/tcp
+stayshare-aws-analytics-worker-1       stayshare-aws-analytics-worker       "python -m app.worker"   analytics-worker       7 hours ago   Up About a minute (healthy)   8007/tcp
+stayshare-aws-booking-service-1        stayshare-aws-booking-service        "sh -c 'uvicorn app.…"   booking-service        7 hours ago   Up About a minute (healthy)   8003/tcp
+stayshare-aws-booking-worker-1         stayshare-aws-booking-worker         "python -m app.worker"   booking-worker         7 hours ago   Up About a minute (healthy)   8003/tcp
+stayshare-aws-frontend-1               stayshare-aws-frontend               "/docker-entrypoint.…"   frontend               7 hours ago   Up About a minute (healthy)   0.0.0.0:80->80/tcp
+stayshare-aws-gateway-1                nginx:1.27-alpine                    "/docker-entrypoint.…"   gateway                7 hours ago   Up About a minute (healthy)   80/tcp
+stayshare-aws-kafka-1                  apache/kafka:3.8.0                   "/__cacert_entrypoin…"   kafka                  7 hours ago   Up About a minute (healthy)   9092/tcp
+stayshare-aws-kafka-init-1             apache/kafka:3.8.0                   "bash /create_topics…"   kafka-init             7 hours ago   Exited (0) 7 hours ago        
+stayshare-aws-messaging-service-1      stayshare-aws-messaging-service      "sh -c 'uvicorn app.…"   messaging-service      7 hours ago   Up About a minute (healthy)   8004/tcp
+stayshare-aws-mongo-1                  mongo:7                              "docker-entrypoint.s…"   mongo                  7 hours ago   Up About a minute (healthy)   27017/tcp
+stayshare-aws-mysql-1                  mysql:8.4                            "docker-entrypoint.s…"   mysql                  7 hours ago   Up About a minute (healthy)   3306/tcp, 33060/tcp
+stayshare-aws-notification-service-1   stayshare-aws-notification-service   "sh -c 'uvicorn app.…"   notification-service   7 hours ago   Up About a minute (healthy)   8006/tcp
+stayshare-aws-property-service-1       stayshare-aws-property-service       "sh -c 'uvicorn app.…"   property-service       7 hours ago   Up About a minute (healthy)   8002/tcp
+stayshare-aws-redis-1                  redis:7-alpine                       "docker-entrypoint.s…"   redis                  7 hours ago   Up About a minute (healthy)   6379/tcp
+stayshare-aws-review-service-1         stayshare-aws-review-service         "sh -c 'uvicorn app.…"   review-service         7 hours ago   Up About a minute (healthy)   8005/tcp
+stayshare-aws-user-service-1           stayshare-aws-user-service           "sh -c 'uvicorn app.…"   user-service           7 hours ago   Up About a minute (healthy)   8001/tcp
+/stayshare-aws-ai-chair-1 state=running restarts=0 health=healthy
+/stayshare-aws-ai-explainer-1 state=running restarts=0 health=healthy
+/stayshare-aws-ai-fairness-1 state=running restarts=0 health=healthy
+/stayshare-aws-ai-matcher-1 state=running restarts=0 health=healthy
+/stayshare-aws-ai-parser-1 state=running restarts=0 health=healthy
+/stayshare-aws-ai-risk-1 state=running restarts=0 health=healthy
+/stayshare-aws-ai-service-1 state=running restarts=0 health=healthy
+/stayshare-aws-analytics-service-1 state=running restarts=0 health=healthy
+/stayshare-aws-analytics-worker-1 state=running restarts=0 health=healthy
+/stayshare-aws-booking-service-1 state=running restarts=0 health=healthy
+/stayshare-aws-booking-worker-1 state=running restarts=0 health=healthy
+/stayshare-aws-frontend-1 state=running restarts=0 health=healthy
+/stayshare-aws-gateway-1 state=running restarts=0 health=healthy
+/stayshare-aws-kafka-1 state=running restarts=0 health=healthy
+/stayshare-aws-messaging-service-1 state=running restarts=0 health=healthy
+/stayshare-aws-mongo-1 state=running restarts=0 health=healthy
+/stayshare-aws-mysql-1 state=running restarts=0 health=healthy
+/stayshare-aws-notification-service-1 state=running restarts=0 health=healthy
+/stayshare-aws-property-service-1 state=running restarts=0 health=healthy
+/stayshare-aws-redis-1 state=running restarts=0 health=healthy
+/stayshare-aws-review-service-1 state=running restarts=0 health=healthy
+/stayshare-aws-user-service-1 state=running restarts=0 health=healthy
+user-service {"status":"ok","service":"user-service"}
+property-service {"status":"ok","service":"property-service"}
+booking-service {"status":"ok","service":"booking-service"}
+messaging-service {"status":"ok","service":"messaging-service"}
+review-service {"status":"ok","service":"review-service"}
+notification-service {"status":"ok","service":"notification-service"}
+analytics-service {"status":"ok","service":"analytics-service"}
+ai-service {"status":"ok","service":"ai-service"}
+properties
+253
+hosts
+65
+guests
+158
+reservations
+992
+{
+  reviews: 718,
+  events: 307,
+  tasks: 12
+}
+Topic: ai.parsed	TopicId: aps_RPTjSQSjrCuvIpsTIQ	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: ai.parsed	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: ai.parsed	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: ai.parsed	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: user.updated	TopicId: Jjau9uvVQlS-uArTRT_z3g	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: user.updated	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: user.updated	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: user.updated	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: availability.updated	TopicId: dN0QzDsMSjqLJ3pdFZqPDw	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: availability.updated	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: availability.updated	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: availability.updated	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: booking.expired	TopicId: 5QOUgWYqRxGp-VPOC7LHRQ	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: booking.expired	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: booking.expired	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: booking.expired	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: debate.round.2	TopicId: 6hORMPzQQna9iOABTnRwcQ	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: debate.round.2	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: debate.round.2	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: debate.round.2	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: property.created	TopicId: 26nl8T3aQN28yZCU1ERIgw	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: property.created	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: property.created	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: property.created	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: booking.requested	TopicId: vzhf11QNSkaA7jEvnJej3Q	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: booking.requested	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: booking.requested	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: booking.requested	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: debate.round.1	TopicId: P8Tn-RCMT0ChHeebwmc9Ew	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: debate.round.1	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: debate.round.1	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: debate.round.1	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: ai.approvals	TopicId: CnVn9-ZsSKOpDndGxfD3hA	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: ai.approvals	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: ai.approvals	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: ai.approvals	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: debate.round.0	TopicId: BiuWlebaQRGIZI7L5qrFzw	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: debate.round.0	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: debate.round.0	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: debate.round.0	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: review.responded	TopicId: oGQblmOzRwCaPbjKQkGPTA	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: review.responded	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: review.responded	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: review.responded	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: review.created	TopicId: Oj4jkcouTK2xAnClWE9q1w	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: review.created	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: review.created	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: review.created	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: user.created	TopicId: zz25Gu8fTPqlVJYEQRz9Yg	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: user.created	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: user.created	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: user.created	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: booking.declined	TopicId: I69R8WYfQ1KFX4_J47HUFg	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: booking.declined	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: booking.declined	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: booking.declined	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: dlq.events	TopicId: J4WTSI6yS5aymjqodLZpqg	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: dlq.events	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: dlq.events	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: dlq.events	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: booking.pending	TopicId: TryQ26d1RQuq-Ksob8jwIQ	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: booking.pending	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: booking.pending	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: booking.pending	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: property.viewed	TopicId: sUXl03cPTgO_uvGPrOY-cA	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: property.viewed	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: property.viewed	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: property.viewed	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: ai.requests	TopicId: k4ezSWwoR2ebg588J6D7lQ	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: ai.requests	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: ai.requests	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: ai.requests	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: property.saved	TopicId: j37LpTdMSS-NuVW_ed5IWg	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: property.saved	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: property.saved	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: property.saved	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: booking.approved	TopicId: GXS0gWNXTvWiMXv_OT4Zuw	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: booking.approved	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: booking.approved	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: booking.approved	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: property.updated	TopicId: fPiunDVlQGe7wUALLmFYEA	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: property.updated	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: property.updated	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: property.updated	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: booking.rejected	TopicId: p-7o4QDyRXG9tpU5ZOWi4Q	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: booking.rejected	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: booking.rejected	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: booking.rejected	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: booking.cancelled	TopicId: fZ89lnHUQTGsQEPMgKr3eQ	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: booking.cancelled	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: booking.cancelled	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: booking.cancelled	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: debate.explanation	TopicId: Mngpx9YaTIetKm2DS1MYbg	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: debate.explanation	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: debate.explanation	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: debate.explanation	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: property.deleted	TopicId: p5Q-tiYUS-60FBz0wdSkYg	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: property.deleted	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: property.deleted	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: property.deleted	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: debate.verdict	TopicId: 6pOt5QSYQkKz47wgprUmog	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: debate.verdict	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: debate.verdict	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: debate.verdict	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: ai.results	TopicId: YhYC4F-MSCOvTRSxIibDDQ	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: ai.results	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: ai.results	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: ai.results	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: ui.metrics	TopicId: 5-E7WrI8QsmoD_0fjyFmYw	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: ui.metrics	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: ui.metrics	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: ui.metrics	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: message.sent	TopicId: Cfpx6GU3T82tBMzZZm0vVQ	PartitionCount: 3	ReplicationFactor: 1	Configs: retention.bytes=268435456
+	Topic: message.sent	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: message.sent	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: message.sent	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: __consumer_offsets	TopicId: fM-h7DDdR0WOJhu_nFSIJw	PartitionCount: 50	ReplicationFactor: 1	Configs: compression.type=producer,cleanup.policy=compact,segment.bytes=104857600,retention.bytes=268435456
+	Topic: __consumer_offsets	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 3	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 4	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 5	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 6	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 7	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 8	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 9	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 10	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 11	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 12	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 13	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 14	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 15	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 16	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 17	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 18	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 19	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 20	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 21	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 22	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 23	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 24	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 25	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 26	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 27	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 28	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 29	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 30	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 31	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 32	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 33	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 34	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 35	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 36	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 37	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 38	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 39	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 40	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 41	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 42	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 43	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 44	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 45	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 46	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 47	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 48	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: __consumer_offsets	Partition: 49	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+
+GROUP           TOPIC              PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                   HOST            CLIENT-ID
+ai-chair        ai.parsed          1          7               7               0               ai-chair-f99607a2-27d1-4250-b3ad-45b1bac9e9fc /172.18.0.23    ai-chair
+ai-chair        ai.parsed          2          2               2               0               ai-chair-f99607a2-27d1-4250-b3ad-45b1bac9e9fc /172.18.0.23    ai-chair
+ai-chair        ai.requests        1          7               7               0               ai-chair-f99607a2-27d1-4250-b3ad-45b1bac9e9fc /172.18.0.23    ai-chair
+ai-chair        ai.requests        0          3               3               0               ai-chair-f99607a2-27d1-4250-b3ad-45b1bac9e9fc /172.18.0.23    ai-chair
+ai-chair        ai.parsed          0          3               3               0               ai-chair-f99607a2-27d1-4250-b3ad-45b1bac9e9fc /172.18.0.23    ai-chair
+ai-chair        ai.requests        2          2               2               0               ai-chair-f99607a2-27d1-4250-b3ad-45b1bac9e9fc /172.18.0.23    ai-chair
+ai-chair        debate.explanation 0          2               2               0               ai-chair-f99607a2-27d1-4250-b3ad-45b1bac9e9fc /172.18.0.23    ai-chair
+ai-chair        debate.explanation 1          4               4               0               ai-chair-f99607a2-27d1-4250-b3ad-45b1bac9e9fc /172.18.0.23    ai-chair
+ai-chair        debate.explanation 2          1               1               0               ai-chair-f99607a2-27d1-4250-b3ad-45b1bac9e9fc /172.18.0.23    ai-chair
+ai-chair        debate.round.2     0          9               9               0               ai-chair-f99607a2-27d1-4250-b3ad-45b1bac9e9fc /172.18.0.23    ai-chair
+ai-chair        debate.round.2     1          21              21              0               ai-chair-f99607a2-27d1-4250-b3ad-45b1bac9e9fc /172.18.0.23    ai-chair
+ai-chair        debate.round.0     0          9               9               0               ai-chair-f99607a2-27d1-4250-b3ad-45b1bac9e9fc /172.18.0.23    ai-chair
+ai-chair        debate.round.2     2          6               6               0               ai-chair-f99607a2-27d1-4250-b3ad-45b1bac9e9fc /172.18.0.23    ai-chair
+ai-chair        ai.approvals       1          6               6               0               ai-chair-f99607a2-27d1-4250-b3ad-45b1bac9e9fc /172.18.0.23    ai-chair
+ai-chair        debate.round.0     1          21              21              0               ai-chair-f99607a2-27d1-4250-b3ad-45b1bac9e9fc /172.18.0.23    ai-chair
+ai-chair        ai.approvals       0          3               3               0               ai-chair-f99607a2-27d1-4250-b3ad-45b1bac9e9fc /172.18.0.23    ai-chair
+ai-chair        debate.round.0     2          6               6               0               ai-chair-f99607a2-27d1-4250-b3ad-45b1bac9e9fc /172.18.0.23    ai-chair
+ai-chair        ai.approvals       2          -               0               -               ai-chair-f99607a2-27d1-4250-b3ad-45b1bac9e9fc /172.18.0.23    ai-chair
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+ai-explainer    debate.verdict  2          2               2               0               ai-explainer-81018508-970e-4add-a914-1c84b381443f /172.18.0.16    ai-explainer
+ai-explainer    debate.verdict  1          7               7               0               ai-explainer-81018508-970e-4add-a914-1c84b381443f /172.18.0.16    ai-explainer
+ai-explainer    debate.verdict  0          3               3               0               ai-explainer-81018508-970e-4add-a914-1c84b381443f /172.18.0.16    ai-explainer
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                      HOST            CLIENT-ID
+ai-fairness     ai.parsed       1          7               7               0               ai-fairness-358283c4-c83f-491b-9dfe-c9e069cf18a6 /172.18.0.13    ai-fairness
+ai-fairness     ai.parsed       2          2               2               0               ai-fairness-358283c4-c83f-491b-9dfe-c9e069cf18a6 /172.18.0.13    ai-fairness
+ai-fairness     debate.round.1  0          3               3               0               ai-fairness-358283c4-c83f-491b-9dfe-c9e069cf18a6 /172.18.0.13    ai-fairness
+ai-fairness     ai.parsed       0          3               3               0               ai-fairness-358283c4-c83f-491b-9dfe-c9e069cf18a6 /172.18.0.13    ai-fairness
+ai-fairness     debate.round.1  1          7               7               0               ai-fairness-358283c4-c83f-491b-9dfe-c9e069cf18a6 /172.18.0.13    ai-fairness
+ai-fairness     debate.round.1  2          2               2               0               ai-fairness-358283c4-c83f-491b-9dfe-c9e069cf18a6 /172.18.0.13    ai-fairness
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                     HOST            CLIENT-ID
+ai-matcher      ai.parsed       1          7               7               0               ai-matcher-1af85072-1270-4f71-a8fe-3ae5ab999e7d /172.18.0.9     ai-matcher
+ai-matcher      ai.parsed       2          2               2               0               ai-matcher-1af85072-1270-4f71-a8fe-3ae5ab999e7d /172.18.0.9     ai-matcher
+ai-matcher      debate.round.1  0          3               3               0               ai-matcher-1af85072-1270-4f71-a8fe-3ae5ab999e7d /172.18.0.9     ai-matcher
+ai-matcher      ai.parsed       0          3               3               0               ai-matcher-1af85072-1270-4f71-a8fe-3ae5ab999e7d /172.18.0.9     ai-matcher
+ai-matcher      debate.round.1  1          7               7               0               ai-matcher-1af85072-1270-4f71-a8fe-3ae5ab999e7d /172.18.0.9     ai-matcher
+ai-matcher      debate.round.1  2          2               2               0               ai-matcher-1af85072-1270-4f71-a8fe-3ae5ab999e7d /172.18.0.9     ai-matcher
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                    HOST            CLIENT-ID
+ai-parser       ai.requests     1          7               7               0               ai-parser-876d408b-02c2-4449-9657-9b3e5a64999a /172.18.0.5     ai-parser
+ai-parser       ai.requests     0          3               3               0               ai-parser-876d408b-02c2-4449-9657-9b3e5a64999a /172.18.0.5     ai-parser
+ai-parser       ai.requests     2          2               2               0               ai-parser-876d408b-02c2-4449-9657-9b3e5a64999a /172.18.0.5     ai-parser
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+ai-risk         ai.parsed       1          7               7               0               ai-risk-ccbafe3e-65df-4865-a113-850df0d40b6d /172.18.0.20    ai-risk
+ai-risk         ai.parsed       2          2               2               0               ai-risk-ccbafe3e-65df-4865-a113-850df0d40b6d /172.18.0.20    ai-risk
+ai-risk         debate.round.1  0          3               3               0               ai-risk-ccbafe3e-65df-4865-a113-850df0d40b6d /172.18.0.20    ai-risk
+ai-risk         ai.parsed       0          3               3               0               ai-risk-ccbafe3e-65df-4865-a113-850df0d40b6d /172.18.0.20    ai-risk
+ai-risk         debate.round.1  1          7               7               0               ai-risk-ccbafe3e-65df-4865-a113-850df0d40b6d /172.18.0.20    ai-risk
+ai-risk         debate.round.1  2          2               2               0               ai-risk-ccbafe3e-65df-4865-a113-850df0d40b6d /172.18.0.20    ai-risk
+GROUP                          TOPIC              PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                     HOST            CLIENT-ID
+ai-service-stream-015a79dbeece ai.parsed          1          7               7               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece ai.parsed          2          2               2               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece ai.results         2          2               2               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece ai.parsed          0          3               3               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece debate.explanation 0          2               2               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece debate.explanation 1          4               4               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece debate.verdict     2          2               2               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece debate.verdict     1          7               7               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece debate.verdict     0          3               3               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece ai.results         1          7               7               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece debate.explanation 2          1               1               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece ai.results         0          3               3               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece debate.round.2     0          9               9               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece debate.round.1     0          3               3               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece debate.round.2     1          21              21              0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece debate.round.0     0          9               9               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece debate.round.1     1          7               7               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece debate.round.2     2          6               6               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece debate.round.0     1          21              21              0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece debate.round.1     2          2               2               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+ai-service-stream-015a79dbeece debate.round.0     2          6               6               0               ai-service-a58d21f7-2f6a-48ef-979b-4ba70f45448a /172.18.0.11    ai-service
+GROUP            TOPIC                PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+analytics-worker review.created       1          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker user.created         1          5               5               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker user.updated         0          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.expired      2          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.pending      1          13              13              0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker ai.requests          1          7               7               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker ai.parsed            0          3               3               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.approved     1          2               2               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker property.updated     1          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker property.deleted     2          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.cancelled    1          4               4               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker property.deleted     1          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker availability.updated 0          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker debate.verdict       1          7               7               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.requested    0          6               6               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker debate.round.2       2          6               6               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker property.created     2          3               3               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker debate.round.1       2          2               2               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker review.responded     2          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker debate.round.0       2          6               6               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker ai.approvals         2          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker review.created       0          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker user.created         0          5               5               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.declined     0          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker ai.parsed            1          7               7               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker user.updated         1          2               2               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker dlq.events           0          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker property.viewed      0          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.pending      0          6               6               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker ai.requests          0          3               3               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.rejected     0          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker property.saved       0          2               2               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.approved     2          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker property.updated     2          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker property.deleted     0          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker debate.verdict       0          3               3               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.cancelled    2          2               2               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker debate.explanation   2          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker ai.results           0          3               3               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker message.sent         2          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker ui.metrics           0          13              13              0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.requested    1          13              13              0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.declined     1          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker message.sent         0          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker dlq.events           1          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker property.created     0          5               5               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker ai.parsed            2          2               2               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker property.viewed      1          3               3               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker property.saved       1          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker user.updated         2          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.rejected     1          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker debate.explanation   1          4               4               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker ai.results           1          7               7               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker ui.metrics           1          18              18              0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker debate.round.2       0          9               9               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker debate.round.1       0          3               3               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.requested    2          4               4               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.expired      0          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker debate.round.0       0          9               9               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker message.sent         1          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker availability.updated 2          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker ai.approvals         0          3               3               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker review.responded     0          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker user.created         2          5               5               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.declined     2          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker review.created       2          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.pending      2          4               4               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker dlq.events           2          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker property.viewed      2          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker ai.results           2          2               2               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker property.saved       2          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.approved     0          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker ai.requests          2          2               2               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker property.updated     0          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.rejected     2          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.cancelled    0          4               4               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker debate.explanation   0          2               2               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker availability.updated 1          2               2               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker debate.verdict       2          2               2               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker ui.metrics           2          14              14              0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker booking.expired      1          -               0               -               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker debate.round.2       1          21              21              0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker property.created     1          6               6               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker debate.round.1       1          7               7               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker ai.approvals         1          6               6               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker debate.round.0       1          21              21              0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+analytics-worker review.responded     1          1               1               0               analytics-worker-1bad86af-4c83-48c4-b4ad-15c998936dec /172.18.0.14    analytics-worker
+GROUP           TOPIC             PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                         HOST            CLIENT-ID
+booking-worker  booking.requested 0          6               6               0               booking-worker-7782bada-1ac1-412b-810b-8092d3edfd10 /172.18.0.15    booking-worker
+booking-worker  booking.requested 2          4               4               0               booking-worker-7782bada-1ac1-412b-810b-8092d3edfd10 /172.18.0.15    booking-worker
+booking-worker  booking.requested 1          13              13              0               booking-worker-7782bada-1ac1-412b-810b-8092d3edfd10 /172.18.0.15    booking-worker
+GROUP                             TOPIC                PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                               HOST            CLIENT-ID
+notification-service-6c5f0cae53d6 review.created       1          1               1               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 booking.declined     1          1               1               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 message.sent         0          1               1               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 booking.expired      2          -               0               -               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 booking.pending      1          13              13              0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 booking.approved     1          2               2               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 booking.rejected     1          -               0               -               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 booking.cancelled    1          4               4               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 availability.updated 0          -               0               -               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 ai.results           1          7               7               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 booking.expired      0          -               0               -               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 message.sent         1          1               1               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 availability.updated 2          -               0               -               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 review.created       0          -               0               -               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 booking.declined     2          1               1               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 review.created       2          1               1               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 booking.declined     0          1               1               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 booking.pending      2          4               4               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 booking.pending      0          6               6               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 booking.rejected     0          -               0               -               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 ai.results           2          2               2               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 booking.approved     0          1               1               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 booking.approved     2          1               1               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 booking.rejected     2          -               0               -               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 booking.cancelled    0          4               4               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 availability.updated 1          2               2               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 booking.cancelled    2          2               2               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 ai.results           0          3               3               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 booking.expired      1          -               0               -               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+notification-service-6c5f0cae53d6 message.sent         2          1               1               0               notification-service-c9719ac8-f229-48ac-8851-7edd47181e65 /172.18.0.21    notification-service
+GROUP                      TOPIC             PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+property-cache-invalidator review.created    1          1               1               0               property-service-6fe3db87-3574-4fe3-930b-3c0b33190f07 /172.18.0.18    property-service
+property-cache-invalidator review.created    0          -               0               -               property-service-6fe3db87-3574-4fe3-930b-3c0b33190f07 /172.18.0.18    property-service
+property-cache-invalidator booking.declined  2          1               1               0               property-service-6fe3db87-3574-4fe3-930b-3c0b33190f07 /172.18.0.18    property-service
+property-cache-invalidator booking.declined  1          1               1               0               property-service-6fe3db87-3574-4fe3-930b-3c0b33190f07 /172.18.0.18    property-service
+property-cache-invalidator review.created    2          1               1               0               property-service-6fe3db87-3574-4fe3-930b-3c0b33190f07 /172.18.0.18    property-service
+property-cache-invalidator booking.declined  0          1               1               0               property-service-6fe3db87-3574-4fe3-930b-3c0b33190f07 /172.18.0.18    property-service
+property-cache-invalidator booking.expired   2          -               0               -               property-service-6fe3db87-3574-4fe3-930b-3c0b33190f07 /172.18.0.18    property-service
+property-cache-invalidator booking.pending   2          4               4               0               property-service-6fe3db87-3574-4fe3-930b-3c0b33190f07 /172.18.0.18    property-service
+property-cache-invalidator booking.pending   1          13              13              0               property-service-6fe3db87-3574-4fe3-930b-3c0b33190f07 /172.18.0.18    property-service
+property-cache-invalidator booking.pending   0          6               6               0               property-service-6fe3db87-3574-4fe3-930b-3c0b33190f07 /172.18.0.18    property-service
+property-cache-invalidator booking.approved  0          1               1               0               property-service-6fe3db87-3574-4fe3-930b-3c0b33190f07 /172.18.0.18    property-service
+property-cache-invalidator booking.approved  1          2               2               0               property-service-6fe3db87-3574-4fe3-930b-3c0b33190f07 /172.18.0.18    property-service
+property-cache-invalidator booking.approved  2          1               1               0               property-service-6fe3db87-3574-4fe3-930b-3c0b33190f07 /172.18.0.18    property-service
+property-cache-invalidator booking.cancelled 0          4               4               0               property-service-6fe3db87-3574-4fe3-930b-3c0b33190f07 /172.18.0.18    property-service
+property-cache-invalidator booking.cancelled 1          4               4               0               property-service-6fe3db87-3574-4fe3-930b-3c0b33190f07 /172.18.0.18    property-service
+property-cache-invalidator booking.cancelled 2          2               2               0               property-service-6fe3db87-3574-4fe3-930b-3c0b33190f07 /172.18.0.18    property-service
+property-cache-invalidator booking.expired   1          -               0               -               property-service-6fe3db87-3574-4fe3-930b-3c0b33190f07 /172.18.0.18    property-service
+property-cache-invalidator booking.expired   0          -               0               -               property-service-6fe3db87-3574-4fe3-930b-3c0b33190f07 /172.18.0.18    property-service
+GROUP                   TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+property-rating-updater review.created  1          1               1               0               property-service-97577d3f-7e1d-421e-b731-9917b092e76d /172.18.0.18    property-service
+property-rating-updater review.created  0          -               0               -               property-service-97577d3f-7e1d-421e-b731-9917b092e76d /172.18.0.18    property-service
+property-rating-updater review.created  2          1               1               0               property-service-97577d3f-7e1d-421e-b731-9917b092e76d /172.18.0.18    property-service
+GROUP                TOPIC            PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+property-search-sync property.deleted 0          1               1               0               property-service-9546caf0-0b43-4030-82d1-926f85e4ec24 /172.18.0.18    property-service
+property-search-sync property.deleted 1          -               0               -               property-service-9546caf0-0b43-4030-82d1-926f85e4ec24 /172.18.0.18    property-service
+property-search-sync property.created 0          5               5               0               property-service-9546caf0-0b43-4030-82d1-926f85e4ec24 /172.18.0.18    property-service
+property-search-sync property.created 1          6               6               0               property-service-9546caf0-0b43-4030-82d1-926f85e4ec24 /172.18.0.18    property-service
+property-search-sync property.created 2          3               3               0               property-service-9546caf0-0b43-4030-82d1-926f85e4ec24 /172.18.0.18    property-service
+property-search-sync property.updated 1          1               1               0               property-service-9546caf0-0b43-4030-82d1-926f85e4ec24 /172.18.0.18    property-service
+property-search-sync property.updated 0          1               1               0               property-service-9546caf0-0b43-4030-82d1-926f85e4ec24 /172.18.0.18    property-service
+property-search-sync property.deleted 2          -               0               -               property-service-9546caf0-0b43-4030-82d1-926f85e4ec24 /172.18.0.18    property-service
+property-search-sync property.updated 2          -               0               -               property-service-9546caf0-0b43-4030-82d1-926f85e4ec24 /172.18.0.18    property-service
+GROUP           TOPIC             PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+user-counters   booking.cancelled 0          4               4               0               user-service-fdc8b93a-b3f2-4668-8d80-008a4957e68a /172.18.0.19    user-service
+user-counters   booking.cancelled 1          4               4               0               user-service-fdc8b93a-b3f2-4668-8d80-008a4957e68a /172.18.0.19    user-service
+user-counters   booking.declined  2          1               1               0               user-service-fdc8b93a-b3f2-4668-8d80-008a4957e68a /172.18.0.19    user-service
+user-counters   booking.declined  1          1               1               0               user-service-fdc8b93a-b3f2-4668-8d80-008a4957e68a /172.18.0.19    user-service
+user-counters   booking.declined  0          1               1               0               user-service-fdc8b93a-b3f2-4668-8d80-008a4957e68a /172.18.0.19    user-service
+user-counters   booking.expired   2          -               0               -               user-service-fdc8b93a-b3f2-4668-8d80-008a4957e68a /172.18.0.19    user-service
+user-counters   booking.pending   2          4               4               0               user-service-fdc8b93a-b3f2-4668-8d80-008a4957e68a /172.18.0.19    user-service
+user-counters   booking.pending   1          13              13              0               user-service-fdc8b93a-b3f2-4668-8d80-008a4957e68a /172.18.0.19    user-service
+user-counters   booking.cancelled 2          2               2               0               user-service-fdc8b93a-b3f2-4668-8d80-008a4957e68a /172.18.0.19    user-service
+user-counters   booking.pending   0          6               6               0               user-service-fdc8b93a-b3f2-4668-8d80-008a4957e68a /172.18.0.19    user-service
+user-counters   booking.expired   1          -               0               -               user-service-fdc8b93a-b3f2-4668-8d80-008a4957e68a /172.18.0.19    user-service
+user-counters   booking.expired   0          -               0               -               user-service-fdc8b93a-b3f2-4668-8d80-008a4957e68a /172.18.0.19    user-serviceCONTAINER ID   NAME                                   CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+b0af90c787cf   stayshare-aws-ai-chair-1               9.76%     75.02MiB / 7.594GiB   0.96%     723kB / 268kB     4.1kB / 0B        7
+22b6f5b6cc0b   stayshare-aws-ai-explainer-1           0.22%     74.47MiB / 7.594GiB   0.96%     101kB / 58.4kB    4.1kB / 0B        7
+54d8e72053a5   stayshare-aws-ai-fairness-1            0.25%     75.15MiB / 7.594GiB   0.97%     416kB / 85.2kB    49.2kB / 0B       7
+30c97b329d85   stayshare-aws-ai-matcher-1             0.28%     75.36MiB / 7.594GiB   0.97%     417kB / 87.7kB    1.7MB / 0B        7
+0e050f5e50b5   stayshare-aws-ai-parser-1              0.19%     76.89MiB / 7.594GiB   0.99%     92.1kB / 53kB     8.61MB / 0B       7
+858dea1edb54   stayshare-aws-ai-risk-1                0.24%     74.94MiB / 7.594GiB   0.96%     415kB / 84.5kB    4.1kB / 0B        7
+015a79dbeece   stayshare-aws-ai-service-1             0.35%     77.41MiB / 7.594GiB   1.00%     307kB / 173kB     750kB / 0B        10
+f2b8570ab7e0   stayshare-aws-analytics-service-1      0.12%     75.26MiB / 7.594GiB   0.97%     92.6kB / 82kB     967kB / 0B        10
+8af0d18c913a   stayshare-aws-analytics-worker-1       0.36%     66.55MiB / 7.594GiB   0.86%     726kB / 515kB     1.73MB / 0B       7
+dbdf6809cb64   stayshare-aws-booking-service-1        0.12%     77.49MiB / 7.594GiB   1.00%     50.2kB / 39.5kB   41kB / 0B         10
+8dcc6431f539   stayshare-aws-booking-worker-1         0.24%     71.11MiB / 7.594GiB   0.91%     98.7kB / 61.3kB   8.72MB / 0B       6
+0f7a6ebbcfcc   stayshare-aws-frontend-1               0.00%     10.72MiB / 7.594GiB   0.14%     265kB / 265kB     7.34MB / 4.1kB    3
+7a3869d03996   stayshare-aws-gateway-1                0.00%     4.125MiB / 7.594GiB   0.05%     280kB / 286kB     41kB / 4.1kB      3
+38dec768854f   stayshare-aws-kafka-1                  3.77%     492.9MiB / 7.594GiB   6.34%     1.49MB / 2.48MB   128MB / 7.34MB    98
+0edd54bc76e6   stayshare-aws-messaging-service-1      0.09%     96.56MiB / 7.594GiB   1.24%     6.26kB / 126B     34.8MB / 0B       6
+0ec3de5fcb89   stayshare-aws-mongo-1                  0.51%     295.7MiB / 7.594GiB   3.80%     436kB / 1.12MB    221MB / 1.24MB    83
+abc5fdd7c9d2   stayshare-aws-mysql-1                  0.37%     523.6MiB / 7.594GiB   6.73%     152kB / 737kB     89.9MB / 20.2MB   46
+6c5f0cae53d6   stayshare-aws-notification-service-1   0.35%     74.78MiB / 7.594GiB   0.96%     263kB / 166kB     45.1kB / 0B       10
+23b6b668f855   stayshare-aws-property-service-1       0.60%     78.7MiB / 7.594GiB    1.01%     584kB / 548kB     295kB / 0B        11
+5365d1778f01   stayshare-aws-redis-1                  0.39%     13.21MiB / 7.594GiB   0.17%     99.2kB / 9.19kB   10.1MB / 0B       6
+d63f40addcd8   stayshare-aws-review-service-1         0.13%     77.1MiB / 7.594GiB    0.99%     35.3kB / 24.3kB   45.1kB / 0B       10
+89e860de6fc7   stayshare-aws-user-service-1           0.36%     78.41MiB / 7.594GiB   1.01%     179kB / 124kB     283kB / 0B        11

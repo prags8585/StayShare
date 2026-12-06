@@ -2,7 +2,7 @@
 
 ## Current verified state
 
-Deployment verified: **2026-12-05**. Public application: **http://18.216.244.164**.
+Deployment verified: **2026-12-05**. Public application: **http://16.59.47.61**.
 AWS account `243396654546`, profile `data260`, region **us-east-2 (Ohio)**, project Fresh Canvas.
 Instance `i-0a883dbda9a7dbb4d`: Ubuntu 24.04, **m7i-flex.large (2 vCPU / 8 GiB)**, encrypted 80 GiB gp3.
 The free plan rejected m7i.xlarge; no account upgrade was performed.
@@ -12,7 +12,8 @@ All 22 long-running containers passed health checks; the one-shot initializer cr
 Public API verification, additional feature checks and JMeter results are saved in `evidence/aws/2026-12-05/`.
 See `AWS_DEPLOYMENT_REPORT.md` for the measured scope and operational limitations.
 
-**Automatic stop: December 5 at approximately 9:27 PM Pacific.** Data remains on encrypted EBS.
+**Server restarted for the teammate checklist; new public IP is 16.59.47.61.**
+A new three-hour stop was scheduled during this test. Data remains on encrypted EBS.
 To extend the current demonstration, SSH in and run `sudo shutdown -c`; compute then continues until stopped.
 Stopping releases this auto-assigned public address; get the new IP after starting the same instance again.
 The $55.91 balance was checked before launch, not a post-deployment billing measurement.
@@ -146,7 +147,7 @@ leaving a GPU running. Switching to a hosted model would need an explicit adapte
 On a load-generator machine with the repository virtual environment:
 
 ```bash
-.venv/bin/python deploy/aws/validate_public.py --url http://18.216.244.164
+.venv/bin/python deploy/aws/validate_public.py --url http://16.59.47.61
 ```
 
 The verifier creates its own demo host/guest/listings, tests signup/login, both search strategies, details,
@@ -235,14 +236,14 @@ Copy only the production `DEMO_PASSWORD` into a private password file on the loa
 Never put the password in screenshots, command arguments or Git. The EC2 security group does not change.
 
 ```bash
-python3 deploy/aws/jmeter_aws.py --url http://18.216.244.164 \
+python3 deploy/aws/jmeter_aws.py --url http://16.59.47.61 \
   --scenario search-mysql --threads 2 --loops 5 --password-file /private/path/demo-password
-python3 deploy/aws/jmeter_aws.py --url http://18.216.244.164 \
+python3 deploy/aws/jmeter_aws.py --url http://16.59.47.61 \
   --scenario search-mongo --threads 2 --loops 5 --password-file /private/path/demo-password
-python3 deploy/aws/jmeter_aws.py --url http://18.216.244.164 \
+python3 deploy/aws/jmeter_aws.py --url http://16.59.47.61 \
   --scenario booking --property <FRESH_JMETER_PROPERTY_ID> --threads 2 --loops 3 \
   --password-file /private/path/demo-password
-python3 deploy/aws/jmeter_aws.py --url http://18.216.244.164 \
+python3 deploy/aws/jmeter_aws.py --url http://16.59.47.61 \
   --scenario ai --threads 1 --duration 15 --password-file /private/path/demo-password
 ```
 
